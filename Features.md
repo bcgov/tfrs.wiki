@@ -1,5 +1,7 @@
 # [[Transactions]] 
 > Enables carbon credits transfers between Fuel Suppliers to be proposed, authorized, and approved. Also enables credits to be awarded by the Government to the Fuel Suppliers
+# [[Advertisements]]
+> Fuel Suppliers can use this features to post an opportunities to buy or sell credits. It would also be possible for government to post opportunities to fuel suppliers to be awarded credits.
 # [[Notifications]]
 > Permits system users to subscribe to receive email or text messages when the status of a transaction changes
 # [[REST API]]
