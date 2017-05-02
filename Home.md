@@ -16,3 +16,4 @@
 * [OpenShift Console](https://console.pathfinder.gov.bc.ca:8443/console/) (Permissions Required)
 * [Mockups Code](https://github.com/bcgov/tfrs/tree/master/mockups)
 * [Specifications for Testing](https://github.com/bcgov/tfrs/tree/master/specifications): Behaviour Driven Design
+* [Swagger API Viewer - Dev](http://tfrs-mem-tfrs-dev.pathfinder.gov.bc.ca/api/)
