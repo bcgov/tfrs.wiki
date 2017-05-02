@@ -15,3 +15,4 @@
 * Import the [YAML API Specification](https://raw.githubusercontent.com/bcgov/tfrs/master/tfrs/APISpec/TFRSswagger.yaml) Using the [Online Swagger Editor](http://editor.swagger.io/#) to View and Test the API
 * [OpenShift Console](https://console.pathfinder.gov.bc.ca:8443/console/) (Permissions Required)
 * [Mockups Code](https://github.com/bcgov/tfrs/tree/master/mockups)
+* [Specifications for Testing](https://github.com/bcgov/tfrs/tree/master/specifications): Behaviour Driven Design
