@@ -18,3 +18,8 @@
 * [Specifications for Testing](https://github.com/bcgov/tfrs/tree/master/specifications): Behaviour Driven Design
 * [Swagger API Viewer - Dev](http://tfrs-mem-tfrs-dev.pathfinder.gov.bc.ca/api/)
 * [Application Health Check](http://tfrs-mem-tfrs-dev.pathfinder.gov.bc.ca/health/)
+
+## Future Work
+* [Code Quality Scan Dashboard](#) - Here is an example: https://sonarqube.com/dashboard?id=GW_MOTI_SCHOOLBUS
+* [Testing Coverage Report](#) - This will give a report on the degree to which our application code has been tested and allow us to drill down to the lines of code that are not tested, so we can write tests for them and continually improve the code quality
+* [Application Vulnerabilities Report](#) 
