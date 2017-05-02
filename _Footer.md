@@ -1,0 +1,1 @@
+[License](https://github.com/bcgov/tfrs/blob/master/license) | [Code of Conduct](https://github.com/bcgov/tfrs/blob/master/code_of_conduct.md) | [Contributing](https://github.com/bcgov/tfrs/blob/master/contributing.md)
