@@ -1,1 +1,1 @@
-[License](https://github.com/bcgov/tfrs/blob/master/LICENSE) | [Code of Conduct](https://github.com/bcgov/tfrs/blob/master/code_of_conduct.md) | [Contributing](https://github.com/bcgov/tfrs/blob/master/contributing.md)
+[License](https://github.com/bcgov/tfrs/blob/master/LICENSE) | [Code of Conduct](https://github.com/bcgov/tfrs/blob/master/code_of_conduct.md) | [Contributing](https://github.com/bcgov/tfrs/blob/master/contributing.md) | [Open Content Assessment](https://github.com/bcgov/tfrs/blob/master/open_content_assessment.md)
