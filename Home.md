@@ -3,8 +3,8 @@
 * [[Product Features|Features]] (wiki page)
 
 ## What is the TFRS Project producing?
-* [Credit Transfer App - Dev](http://tfrs-mem-tfrs-dev.pathfinder.gov.bc.ca/): http://tfrs-mem-tfrs-dev.pathfinder.gov.bc.ca/
-* [TFRS Trello Board](https://trello.com/b/O9L8CXes/transportation-fuels-reporting-system): https://trello.com/b/O9L8CXes/transportation-fuels-reporting-system
+* [Credit Transfer App - Dev](http://tfrs-mem-tfrs-dev.pathfinder.gov.bc.ca/): pathfinder.gov.bc.ca is the default URL provided by OpenShift for the TFRS app that we deploy from our MEM-TFRS Project Environment for DEV. There is a similar pattern for TEST and PROD. However when the requested application URL is created, we will use that instead. (https://lowcarbonfuels.gov.bc.ca/)
+* [TFRS Trello Board](https://trello.com/b/O9L8CXes/transportation-fuels-reporting-system):  Contains the backlog of User Stories for the Product and the activity associated with their completion
 * [Mockups Wireframes](https://bcgov.github.io/tfrs/mockups/)
 
 ## How can I collaborate with the TFRS Team?
