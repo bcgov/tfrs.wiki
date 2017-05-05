@@ -1,6 +1,6 @@
 ## Scrum Team
 
-| --- | --- |
+| **Role** | **Name** |
 |**Product Owner**| Sean LeRoy |
 
 **Scrum Master**: Matthew Hall
