@@ -1,5 +1,5 @@
 # Feature Availability
-| **Feature** | **Status** | **Lifecycle** | **Schedule** |
+| **Feature** | **Status** | **Lifecycle** | **Scheduled** |
 | --- | --- | --- | --- |
 | REST API | Complete | Prototype | April 2017 |
 | Credit Transfer Database | Complete | Prototype | April 2017 |
@@ -16,6 +16,9 @@
 | - Government Director can approve or reject an authorized transfer | Planned | Alpha| May 2017 |
 | - Government user can award credits | Planned | Alpha| May 2017 |  
 | - All users can subscribe to an receive notifications | Planned | Alpha| May 2017 |
+| - Fuel Supplier can post an advertisement for a desired transfer | Planned | Alpha| May 2017 |
+| - Fuel Suppliers can browse credit transfer offers/ads | Planned | Alpha| May 2017 |
+| - Government Users can manage the list of Fuel Suppliers | Planned | Alpha| May 2017 |
 
 # Feature Descriptions
 ## [[Transactions]] 
