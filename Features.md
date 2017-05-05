@@ -1,5 +1,5 @@
 # Feature Availability
-| **Feature** | **Status** | **Release Lifecycle** | **Scheduled for** |
+| **Feature** | **Status** | **Lifecycle** | **Schedule** |
 | --- | --- | --- | --- |
 | REST API | Complete | Prototype | April 2017 |
 | Credit Transfer Database | Complete | Prototype | April 2017 |
@@ -9,7 +9,7 @@
 | Developer Tools for Automated Django Code Generation | Complete | Prototype | April 2017 |
 | Developer Tools for Bulk Loading of Test Data | In Progress | Prototype | May 2017 |
 | Implement Authentication and Authorization (Siteminder/WebADE) | Planned | Alpha | June 2017 |
-| _Credit Transfer User Interface Integration with API_ | | |  
+| _**Credit Transfer User Interface Integration with API**_ | | |  
 | - User Login | Planned | Alpha| May 2017 |
 | - View Fuel Supplier and Government User Dashboard  | Planned | Alpha| May 2017 |  
 | - Fuel Supplier can propose, cancel, authorize or reject a credit transfer  | Planned | Alpha| May 2017 |  
