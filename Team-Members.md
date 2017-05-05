@@ -1,6 +1,8 @@
 ## Scrum Team
-|_|_|
+
+| --- | --- |
 |**Product Owner**| Sean LeRoy |
+
 **Scrum Master**: Matthew Hall
 **Subject Matter Experts**: Jordan Kummerfield, Justin Lepitzki
 
