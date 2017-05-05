@@ -1,3 +1,23 @@
+# Feature Availability
+| **Feature** | **Status** | **Release Lifecycle** | **Scheduled for** |
+| --- | --- | --- | --- |
+| REST API | Complete | Prototype | April 2017 |
+| Credit Transfer Database | Complete | Prototype | April 2017 |
+| Automated Deployment Pipeline | Complete | Prototype | April 2017 |
+| Automated Integration Testing | Complete | Prototype | April 2017 |
+| Credit Transfer User Interface Demo | Complete | Prototype | April 2017 |
+| Developer Tools for Automated Django Code Generation | Complete | Prototype | April 2017 |
+| Developer Tools for Bulk Loading of Test Data | In Progress | Prototype | May 2017 |
+| Implement Authentication and Authorization (Siteminder/WebADE) | Planned | Alpha | June 2017 |
+| _Credit Transfer User Interface Integration with API_ | | |  
+| - User Login | Planned | Alpha| May 2017 |
+| - View Fuel Supplier and Government User Dashboard  | Planned | Alpha| May 2017 |  
+| - Fuel Supplier can propose, cancel, authorize or reject a credit transfer  | Planned | Alpha| May 2017 |  
+| - Government Director can approve or reject an authorized transfer | Planned | Alpha| May 2017 |
+| - Government user can award credits | Planned | Alpha| May 2017 |  
+| - All users can subscribe to an receive notifications | Planned | Alpha| May 2017 |
+
+# Feature Descriptions
 ## [[Transactions]] 
 > Enables carbon credits transfers between Fuel Suppliers to be proposed, authorized, and approved. Also enables credits to be awarded by the Government to the Fuel Suppliers
 ## [[Advertisements]]
