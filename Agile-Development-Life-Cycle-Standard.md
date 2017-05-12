@@ -5,53 +5,61 @@ _Evaluation of a process_
 ## Define Business Opportunity
 ### Service Design
 **Artefacts:** 
-> Business Design Canvas, 
-> User Personas, 
-> Value Proposition Canvas, 
-> Journey Map
+> Business Design Canvas,  
+> User Personas,  
+> Value Proposition Canvas,  
+> Journey Map  
 ### Conduct a Lean project
 **Artefacts:**
-> [Value Stream Map](https://en.wikipedia.org/wiki/Value_stream_mapping), 
-> [5S Plan](https://en.wikipedia.org/wiki/5S_(methodology)),
-> Continuous Improvement Target, 
-> Metrics for measuring success
+> [Value Stream Map](https://en.wikipedia.org/wiki/Value_stream_mapping),  
+> [5S Plan](https://en.wikipedia.org/wiki/5S_(methodology)),  
+> Continuous Improvement Target,   
+> Metrics for measuring success  
 ### Behavioral Insights
 **Artefacts:**
-> 
+>   
 ## Solution Ideation
-Artefacts:
-> Options, 
-> Paper Prototype Design with users, 
-> Iterate the Prototype and create a Backlog of User Stories, 
-> Feasibility
+**Artefacts:**
+> Options,   
+> Paper Prototype Design with users,   
+> Iterate the Prototype and create a Backlog of User Stories,   
+> Feasibility  
 # Inception / Warm Up Phase: Project Initiation
-- Garnering Project Support
-- Project Funding
-- Start Building the Team
-- Project Principles
-Artefacts:
-> Project Roadmap
+## Project Sponsorship
+- Garnering Project Support  
+- Project Funding  
+- Start Building the Team    
+
+**Artefacts:**
+> Project Principles  
+> Project Roadmap  
+
 ## Determine the initial architecture
 **Artefacts:**
-> Architecture Strategy
+> Architecture Strategy  
 ## DevOps Tool-chain (Prepare a Development Environment)
-- Deployment Pipeline Processes
-	- Code Compilation
-	- Integration Tests
-	- Deployment
-	- BDD Functional Tests
-	- Code Testing Coverage Report
-	- Code Complexity Analysis
-	- Code Security Scan
-	- Data Model Inspection
-- Deployment Pipeline Tools
-	- Jira/Trello
-	- Github-Git/Stash-Bitbucket
-	- Jenkins
-	- NavUnit
-	- Gradlew
-	- Sonarqube
-	- Schema Spy
+### Configure Deployment Pipeline Features
+| Feature | Notes |
+| --- | --- | 
+| github | a github webhook notifies jenkins of a commit |
+| Code Compilation | oc build is called by jenkins |
+| Integration Tests | written in python, see tests.py |
+| Deployment | oc deply called after the built image is tagged|
+| BDD Functional Tests | each test scenario template will be run, each having many test permutations |
+| Code Testing Coverage Report | will show what lines of code the tests are activating |
+| Code Complexity Analysis | an assessment of the code |
+| Code Security Scan | displays bugs and errors to be adressed |
+| Data Model Inspection | shows reports of the tables, columns, relationships, constraints |
+#### Deployment Pipeline Tools
+| Tool | Usage |
+| --- | --- |
+| Jira or Trello | Manage Product Backlog and Task completion status |
+| Github, Git or Stash, Bitbucket | Manage Source Code, documentation of code changes |
+| Jenkins | Control the pipeline flow |
+| NavUnit | Functional Testing |
+| Gradlew or Maven | Builds the software |
+| Sonarqube | Scans code for various testing purposes like test coverage, code complexity or code quality |
+| Schema Spy | Graphical inspection of the physical database as implemented |
 ## Estimate
 **Artefacts:**
 > Backlog of User Stories with story points
