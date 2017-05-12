@@ -1,7 +1,8 @@
-## **_\[DRAFT\]_**
+**_\[DRAFT\]_**
 
 # Concept Phase: Pre-Project Planning
 _Evaluation of a process_
+
 ## Define Business Opportunity
 ### Service Design
 **Artefacts:** 
@@ -9,26 +10,34 @@ _Evaluation of a process_
 > User Personas,  
 > Value Proposition Canvas,  
 > Journey Map  
+
 ### Conduct a Lean project
 **Artefacts:**
 > [Value Stream Map](https://en.wikipedia.org/wiki/Value_stream_mapping),  
 > [5S Plan](https://en.wikipedia.org/wiki/5S_(methodology)),  
 > Continuous Improvement Target,   
 > Metrics for measuring success  
+
 ### Behavioral Insights
 **Artefacts:**
 >   
+
 ## Solution Ideation
 **Artefacts:**
 > Options,   
 > Paper Prototype Design with users,   
 > Iterate the Prototype and create a Backlog of User Stories,   
 > Feasibility  
+
 # Inception / Warm Up Phase: Project Initiation
 ## Project Sponsorship
 - Garnering Project Support  
 - Project Funding  
 - Start Building the Team    
+
+## Agile DevOps Process Tools (equip team with tools)
+- Establish Team Collaboration channels (e.g. Slack)
+- Set up Documentation Repository (e.g. Github Wiki, Confluence)  
 
 **Artefacts:**
 > Project Principles  
@@ -37,19 +46,21 @@ _Evaluation of a process_
 ## Determine the initial architecture
 **Artefacts:**
 > Architecture Strategy  
+
 ## DevOps Tool-chain (Prepare a Development Environment)
 ### Configure Deployment Pipeline Features
 | Feature | Notes |
 | --- | --- | 
-| github | a github webhook notifies jenkins of a commit |
+| Merging Pull Requests | a github webhook notifies jenkins of a commit |
 | Code Compilation | oc build is called by jenkins |
 | Integration Tests | written in python, see tests.py |
 | Deployment | oc deply called after the built image is tagged|
-| BDD Functional Tests | each test scenario template will be run, each having many test permutations |
+| Functional Tests | each test scenario template will be run, each having many test permutations |
 | Code Testing Coverage Report | will show what lines of code the tests are activating |
 | Code Complexity Analysis | an assessment of the code |
 | Code Security Scan | displays bugs and errors to be adressed |
 | Data Model Inspection | shows reports of the tables, columns, relationships, constraints |
+
 #### Deployment Pipeline Tools
 | Tool | Usage |
 | --- | --- |
@@ -60,6 +71,7 @@ _Evaluation of a process_
 | Gradlew or Maven | Builds the software |
 | Sonarqube | Scans code for various testing purposes like test coverage, code complexity or code quality |
 | Schema Spy | Graphical inspection of the physical database as implemented |
+
 ## Estimate
 **Artefacts:**
 > Backlog of User Stories with story points
@@ -69,6 +81,9 @@ _Evaluation of a process_
 # Construction Iterations
 ## Requirements, Design and Development
 **Artefacts:**
+> Low Fidelity Mockups for rapid user feedback and design,  
+> High Fidelity Mockups to clarify the Definition of Done for a feature,  
+> Description of the Data, logical data model,  
 > Data Model Development (Spreadsheet for logical model), 
 > Behavior Driven Development Scenarios, (Tests)
 > Automated Code Generation (CRUD operations for all data objects, API to calls on the CRUD operations, Physical Database Models), 
@@ -77,17 +92,6 @@ _Evaluation of a process_
 > Integration Tests, 
 > Functional BDD tests
 
-## Agile DevOps Process Tools (Form a team and equip with tools)
-- Establish Team Collaboration channels (e.g. Slack)
-- Set up Documentation Repository (e.g. Github Wiki, Confluence)
-## Create Artefacts
-- Low Fidelity Mockups for rapid user feedback and design
-- High Fidelity Mockups to clarify the Definition of Done for a feature
-- Description of the Data, logical data model
-## Collect User Feedback
-# Build
-
-# Test
 
 
 Reference Materials: 
