@@ -5,26 +5,34 @@ _Evaluation of a process_
 ## Define Business Opportunity
 ### Service Design
 **Artefacts:** 
-> Business Design Canvas
-> User Personas
-> Value Proposition Canvas
+> Business Design Canvas, 
+> User Personas, 
+> Value Proposition Canvas, 
 > Journey Map
 ### Conduct a Lean project
 **Artefacts:**
-> examples...
+> [Value Stream Map](https://en.wikipedia.org/wiki/Value_stream_mapping), 
+> [5S Plan](https://en.wikipedia.org/wiki/5S_(methodology)),
+> Continuous Improvement Target, 
+> Metrics for measuring success
+### Behavioral Insights
+**Artefacts:**
+> 
 ## Solution Ideation
-- Options
-- Paper Prototype Design with users
-- Iterate the Prototype and create a Backlog of User Stories
-- Feasibility
+Artefacts:
+> Options, 
+> Paper Prototype Design with users, 
+> Iterate the Prototype and create a Backlog of User Stories, 
+> Feasibility
 # Inception / Warm Up: Project Initiation
 - Garnering Project Support
 - Project Funding
 - Start Building the Team
 - Project Principles
-- Project Roadmap
-## Determine the initial architecture
 Artefacts:
+> Project Roadmap
+## Determine the initial architecture
+**Artefacts:**
 > Architecture Strategy
 ## DevOps Tool-chain (Prepare a Development Environment)
 - Deployment Pipeline Processes
@@ -45,33 +53,23 @@ Artefacts:
 	- Sonarqube
 	- Schema Spy
 ## Estimate
-Artefacts:
+**Artefacts:**
 > Backlog of User Stories with story points
 > An initial range estimate of team velocity (story points completed per sprint, new story points added from new requirements)
 > Burn down chart using the gross and net velocity to give a date range
 
 # Construction Iterations
 ## Requirements, Design and Development
-Artefacts:
-> Data Model Development (Spreadsheet for logical model)
-> Test Driven Development Scenarios
-## Automated Code Generation
-- CRUD operations for all data objects
-- API to call on the CRUD operations
-- Physical Database Models
-## Features
-- Custom API Specification & System Functions development
-	- Credit Balances
-	- Manage Users
-	- Credit Transfers
-	- Dashboards
-	- Alerts
-- Collect User Feedback
+**Artefacts:**
+> Data Model Development (Spreadsheet for logical model), 
+> Test Driven Development Scenarios, 
+> Automated Code Generation (CRUD operations for all data objects, API to calls on the CRUD operations, Physical Database Models), 
+> Custom API Specification & System Functions development, 
+> Collect User Feedback
 
-## Prototype
 ## Agile DevOps Process Tools (Form a team and equip with tools)
-- Team Collaboration (Slack)
-- Documentation Repository (Github Wiki)
+- Establish Team Collaboration channels (e.g. Slack)
+- Set up Documentation Repository (e.g. Github Wiki, Confluence)
 ## Create Artefacts
 - Low Fidelity Mockups for rapid user feedback and design
 - High Fidelity Mockups to clarify the Definition of Done for a feature
