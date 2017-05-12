@@ -24,7 +24,7 @@ Artefacts:
 > Paper Prototype Design with users, 
 > Iterate the Prototype and create a Backlog of User Stories, 
 > Feasibility
-# Inception / Warm Up: Project Initiation
+# Inception / Warm Up Phase: Project Initiation
 - Garnering Project Support
 - Project Funding
 - Start Building the Team
@@ -62,10 +62,12 @@ Artefacts:
 ## Requirements, Design and Development
 **Artefacts:**
 > Data Model Development (Spreadsheet for logical model), 
-> Test Driven Development Scenarios, 
+> Behavior Driven Development Scenarios, (Tests)
 > Automated Code Generation (CRUD operations for all data objects, API to calls on the CRUD operations, Physical Database Models), 
 > Custom API Specification & System Functions development, 
-> Collect User Feedback
+> Collect User Feedback,
+> Integration Tests, 
+> Functional BDD tests
 
 ## Agile DevOps Process Tools (Form a team and equip with tools)
 - Establish Team Collaboration channels (e.g. Slack)
