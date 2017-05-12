@@ -1,19 +1,31 @@
 ## **_\[DRAFT\]_**
 
-# Initiation
-	
-## Service Design
-- Team Formation
-	- Project Principles
-	- Project Roadmap
-- Evaluation of a process
-	- Business Design Canvas
-	- User Personas
-	- Value Proposition Canvas
-	- Journey Map
-- Solution Ideation
+# Concept Phase: Pre-Project Planning
+_Evaluation of a process_
+## Define Business Opportunity
+### Service Design
+**Artefacts:** 
+> Business Design Canvas
+> User Personas
+> Value Proposition Canvas
+> Journey Map
+### Conduct a Lean project
+**Artefacts:**
+> examples...
+## Solution Ideation
+- Options
 - Paper Prototype Design with users
 - Iterate the Prototype and create a Backlog of User Stories
+- Feasibility
+# Inception / Warm Up: Project Initiation
+- Garnering Project Support
+- Project Funding
+- Start Building the Team
+- Project Principles
+- Project Roadmap
+## Determine the initial architecture
+Artefacts:
+> Architecture Strategy
 ## DevOps Tool-chain (Prepare a Development Environment)
 - Deployment Pipeline Processes
 	- Code Compilation
@@ -32,16 +44,17 @@
 	- Gradlew
 	- Sonarqube
 	- Schema Spy
-# Prototype
-## Agile DevOps Process Tools (Form a team and equip with tools)
-- Team Collaboration (Slack)
-- Documentation Repository (Github Wiki)
-## Create Artefacts
-- Low Fidelity Mockups for rapid user feedback and design
-- High Fidelity Mockups to clarify the Definition of Done for a feature
-- Description of the Data, logical data model
-## Collect User Feedback
-# Build
+## Estimate
+Artefacts:
+> Backlog of User Stories with story points
+> An initial range estimate of team velocity (story points completed per sprint, new story points added from new requirements)
+> Burn down chart using the gross and net velocity to give a date range
+
+# Construction Iterations
+## Requirements, Design and Development
+Artefacts:
+> Data Model Development (Spreadsheet for logical model)
+> Test Driven Development Scenarios
 ## Automated Code Generation
 - CRUD operations for all data objects
 - API to call on the CRUD operations
@@ -54,4 +67,21 @@
 	- Dashboards
 	- Alerts
 - Collect User Feedback
-		
+
+## Prototype
+## Agile DevOps Process Tools (Form a team and equip with tools)
+- Team Collaboration (Slack)
+- Documentation Repository (Github Wiki)
+## Create Artefacts
+- Low Fidelity Mockups for rapid user feedback and design
+- High Fidelity Mockups to clarify the Definition of Done for a feature
+- Description of the Data, logical data model
+## Collect User Feedback
+# Build
+
+# Test
+
+
+Reference Materials: 
+1. http://www.scaledagileframework.com/
+2. http://www.ambysoft.com/essays/agileLifecycle.html
