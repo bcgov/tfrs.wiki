@@ -20,7 +20,7 @@ _Evaluation of a process_
 
 ### Behavioral Insights
 **Artefacts:**
->   
+> Empirical evidence for change
 
 ## Solution Ideation
 **Artefacts:**
