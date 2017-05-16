@@ -1,24 +1,34 @@
 # Feature Availability
 | **Feature** | **Status** | **Lifecycle** | **Scheduled** |
 | --- | --- | --- | --- |
-| REST API | Complete | Prototype | April 2017 |
-| Credit Transfer Database | Complete | Prototype | April 2017 |
+| Developer Tools for Bulk Loading of Test Data | In Progress | Prototype | May 2017 |
+| Creating Test Data and Help Text | In Progress | Prototype | May 2017 |
+| REST API v0.2 | In Progress | Prototype | May 2017 |
+| Credit Transfer Database v0.2 | In Progress | Prototype | May 2017 |
+| Create URL lowcarbonfuels.gov.bc.ca and enable Siteminder login | In Progress | Prototype | May 2017 |
+| See Prototype User Interface through http://dev.lowcarbonfuels.gov.bc.ca | In Progress | Prototype | May 2017 |
+||||  
+| Verify Company and Address through NRS Client Service API | Planned | Alpha | June 2017 |
+| Implement Authorization (WebADE) | Planned | Alpha | June 2017 |
+| User Login | Planned | Alpha| June 2017 |
+| Manage the user accounts | Planned | Alpha| June 2017 |
+| BCeID User (Fuel Supplier) can add Contacts | Planned | Alpha | June 2017 |
+||||
+| Government user can add validated or awarded credits | Planned | Alpha| July 2017 |  
+| View Fuel Supplier and Government User Dashboard  | Planned | Alpha| July 2017 |  
+| Fuel Supplier can propose, cancel, authorize or reject a credit transfer  | Planned | Alpha| July 2017 |  
+| Government Director can approve or reject an authorized transfer | Planned | Alpha| July 2017 |
+||||
+| All users can subscribe to an receive notifications | Planned | Alpha| August 2017 |
+| Fuel Supplier can post an advertisement for a desired transfer | Planned | Alpha| August 2017 |
+| Fuel Suppliers can browse credit transfer offers/ads | Planned | Alpha| August 2017 |
+||||
+| REST API v0.1 | Complete | Prototype | April 2017 |
+| Credit Transfer Database v0.1 | Complete | Prototype | April 2017 |
 | Automated Deployment Pipeline | Complete | Prototype | April 2017 |
 | Automated Integration Testing | Complete | Prototype | April 2017 |
 | Credit Transfer User Interface Demo | Complete | Prototype | April 2017 |
 | Developer Tools for Automated Django Code Generation | Complete | Prototype | April 2017 |
-| Developer Tools for Bulk Loading of Test Data | In Progress | Prototype | May 2017 |
-| Implement Authentication and Authorization (Siteminder/WebADE) | Planned | Alpha | June 2017 |
-| _**Credit Transfer User Interface Integration with API**_ | | |  
-| - User Login | Planned | Alpha| May 2017 |
-| - View Fuel Supplier and Government User Dashboard  | Planned | Alpha| May 2017 |  
-| - Fuel Supplier can propose, cancel, authorize or reject a credit transfer  | Planned | Alpha| May 2017 |  
-| - Government Director can approve or reject an authorized transfer | Planned | Alpha| May 2017 |
-| - Government user can award credits | Planned | Alpha| May 2017 |  
-| - All users can subscribe to an receive notifications | Planned | Alpha| May 2017 |
-| - Fuel Supplier can post an advertisement for a desired transfer | Planned | Alpha| May 2017 |
-| - Fuel Suppliers can browse credit transfer offers/ads | Planned | Alpha| May 2017 |
-| - Government Users can manage the list of Fuel Suppliers | Planned | Alpha| May 2017 |
 
 # Feature Descriptions
 ## [[Transactions]] 
