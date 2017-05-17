@@ -5,12 +5,12 @@
 | Credit Transfer User Interface Demo v0.2 | In Progress | Prototype | May 2017 |
 | Developer Tools for Bulk Loading of Test Data | In Progress | Prototype | May 2017 |
 | Creating Test Data and Help Text | In Progress | Prototype | May 2017 |
+| **Regenerate Back-End Code and API, plus code refactoring** |||
 | REST API v0.2 | In Progress | Prototype | May 2017 |
 | Credit Transfer Database v0.2 | In Progress | Prototype | May 2017 |
-| Create URL lowcarbonfuels.gov.bc.ca and enable Siteminder login | In Progress | Prototype | May 2017 |
-| See Prototype User Interface through http://dev.lowcarbonfuels.gov.bc.ca | In Progress | Prototype | May 2017 |
 ||||  
 | **User Management and Roles** |||
+| enable Siteminder login through dev.lowcarbonfuels.gov.bc.ca | In Progress | Prototype | May 2017 |
 | Verify Company and Address through NRS Client Service API | Planned | Alpha | June 2017 |
 | Implement Authorization (WebADE) | Planned | Alpha | June 2017 |
 | User Login | Planned | Alpha| June 2017 |
@@ -29,6 +29,7 @@
 | Fuel Suppliers can browse credit transfer offers/ads | Planned | Alpha| August 2017 |
 ||||
 | **COMPLETED** |||
+| See Prototype User Interface through http://dev.lowcarbonfuels.gov.bc.ca | Complete | Prototype | May 2017 |
 | REST API v0.1 | Complete | Prototype | April 2017 |
 | Credit Transfer Database v0.1 | Complete | Prototype | April 2017 |
 | Automated Deployment Pipeline | Complete | Prototype | April 2017 |
