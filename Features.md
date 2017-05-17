@@ -11,11 +11,11 @@
 ||||  
 | **User Management and Roles** |||
 | enable Siteminder login through dev.lowcarbonfuels.gov.bc.ca | In Progress | Prototype | May 2017 |
-| Verify Company and Address through NRS Client Service API | Planned | Alpha | June 2017 |
-| Implement Authorization (WebADE) | Planned | Alpha | June 2017 |
-| User Login | Planned | Alpha| June 2017 |
+| User authentication and authorization (local) | Planned | Alpha | June 2017 |
 | Manage the user accounts | Planned | Alpha| June 2017 |
-| BCeID User (Fuel Supplier) can add Contacts | Planned | Alpha | June 2017 |
+| BCeID User (Fuel Supplier) can add Contacts | Planned | Alpha | July 2017 |
+| Verify Company and Address through NRS Client Service API | Planned | Alpha | Aug 2017 |
+| Implement Authorization (WebADE) | Planned | Alpha | Aug 2017 |
 ||||
 | **Credit Transactions** |||
 | Government user can add validated or awarded credits | Planned | Alpha| July 2017 |  
