@@ -1,15 +1,13 @@
 **_\[DRAFT\]_**
 
 # Concept Phase: Pre-Project Planning
-_Evaluation of a process_
-
 ## Define Business Opportunity
 ### Service Design
 **Artefacts:** 
 > Business Design Canvas,  
 > User Personas,  
 > Value Proposition Canvas,  
-> Journey Map  
+> Journey Map (_evaluation of a process_)
 
 ### Conduct a Lean project
 **Artefacts:**
@@ -18,7 +16,7 @@ _Evaluation of a process_
 > Continuous Improvement Target,   
 > Metrics for measuring success  
 
-### Behavioral Insights
+### Behavioural Insights
 **Artefacts:**
 > Empirical evidence for change
 
@@ -35,9 +33,9 @@ _Evaluation of a process_
 - Project Funding  
 - Start Building the Team    
 
-## Agile DevOps Process Tools (equip team with tools)
-- Establish Team Collaboration channels (e.g. Slack)
-- Set up Documentation Repository (e.g. Github Wiki, Confluence)  
+## Agile DevOps Processes and Tools
+- Establish Team Collaboration channels (e.g. Slack channel on https://devopspathfinder.gov.bc.ca)
+- Set up Documentation Repository (e.g. Public: Github Wiki on your code repository, Private: Confluence)  
 
 **Artefacts:**
 > Project Principles  
