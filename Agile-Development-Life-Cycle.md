@@ -75,8 +75,9 @@ _Evaluation of a process_
 ## Estimate
 **Artefacts:**
 > Backlog of User Stories with story points  
-> An initial range estimate of team velocity (story points completed per sprint, new story points added from new requirements)   
+> An initial range estimate of team [[velocity|glossary]]     
 > Burn down chart using the gross and net velocity to give a date range
+> Time, Budget and Scope report capability
 
 # Construction Iterations
 ## Requirements, Design, Development and Testing
