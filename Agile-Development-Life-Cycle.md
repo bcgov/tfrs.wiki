@@ -74,24 +74,23 @@ _Evaluation of a process_
 
 ## Estimate
 **Artefacts:**
-> Backlog of User Stories with story points
-> An initial range estimate of team velocity (story points completed per sprint, new story points added from new requirements)
+> Backlog of User Stories with story points  
+> An initial range estimate of team velocity (story points completed per sprint, new story points added from new requirements)   
 > Burn down chart using the gross and net velocity to give a date range
 
 # Construction Iterations
-## Requirements, Design and Development
+## Requirements, Design, Development and Testing
 **Artefacts:**
 > Low Fidelity Mockups for rapid user feedback and design,  
 > High Fidelity Mockups to clarify the Definition of Done for a feature,  
 > Description of the Data, logical data model,  
-> Data Model Development (Spreadsheet for logical model), 
-> Behavior Driven Development Scenarios, (Tests)
-> Automated Code Generation (CRUD operations for all data objects, API to calls on the CRUD operations, Physical Database Models), 
-> Custom API Specification & System Functions development, 
-> Collect User Feedback,
-> Integration Tests, 
-> Functional BDD tests
-
+> Data Model Development (Spreadsheet for logical model),  
+> Behavior Driven Development Scenarios, (Tests)  
+> Automated Code Generation (CRUD operations for all data objects, API to calls on the CRUD operations, Physical Database Models),  
+> Custom API Specification & System Functions development,  
+> Collect User Feedback,  
+> Integration Tests,  
+> Functional BDD tests  
 
 
 Reference Materials: 
