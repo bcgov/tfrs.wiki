@@ -75,7 +75,7 @@ _Evaluation of a process_
 ## Estimate
 **Artefacts:**
 > Backlog of User Stories with story points  
-> An initial range estimate of team [[velocity|glossary]]     
+> An initial range estimate of team velocity     
 > Burn down chart using the gross and net velocity to give a date range
 > Time, Budget and Scope report capability
 
@@ -97,3 +97,4 @@ _Evaluation of a process_
 Reference Materials: 
 1. http://www.scaledagileframework.com/
 2. http://www.ambysoft.com/essays/agileLifecycle.html
+3. [[Agile-Resources]]
