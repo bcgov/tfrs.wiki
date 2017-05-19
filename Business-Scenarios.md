@@ -12,3 +12,5 @@
 |approve a credit transfer|gov director|transaction summary|
 |create a transaction to add credits to a fuel supplier|gov analyst|new transaction|
 |approve a transaction to add credits to a fuel supplier|gov director|new transaction| 
+|view full list of users/companies transactions|fuel supplier|account activity|
+|view full list of all transactions|gov director, gov analyst|account activity| 
