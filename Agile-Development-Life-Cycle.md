@@ -3,13 +3,17 @@
 # Concept Phase: Pre-Project Planning
 ## Define Business Opportunity
 ### Service Design
+Purpose: to conduct research with users about their services
 **Artefacts:** 
+The follow artefacts can be used to assist you in achieving the purpose of this activity
+> Research Plan
 > Business Design Canvas,  
 > User Personas,  
 > Value Proposition Canvas,  
 > Journey Map (_evaluation of a process_)
 
 ### Conduct a Lean project
+Purpose: <tbd>
 **Artefacts:**
 > [Value Stream Map](https://en.wikipedia.org/wiki/Value_stream_mapping),  
 > [5S Plan](https://en.wikipedia.org/wiki/5S_(methodology)),  
@@ -22,9 +26,9 @@
 
 ## Solution Ideation
 **Artefacts:**
-> Options,   
-> Paper Prototype Design with users,   
-> Iterate the Prototype and create a Backlog of User Stories,   
+> Options   
+> Paper Prototype Design with users   
+> Iterate the Prototype and create a Backlog of User Stories   
 > Feasibility  
 
 # Inception / Warm Up Phase: Project Initiation
@@ -35,7 +39,7 @@
 
 ## Agile DevOps Processes and Tools
 - Establish Team Collaboration channels (e.g. Slack channel on https://devopspathfinder.gov.bc.ca)
-- Set up Documentation Repository (e.g. Public: Github Wiki on your code repository, Private: Confluence)  
+- Set up Documentation Repository (e.g. Public: Github Wiki on your code repository, Private: Confluence, SharePoint)  
 
 **Artefacts:**
 > Project Principles  
@@ -84,10 +88,9 @@
 > High Fidelity Mockups to clarify the Definition of Done for a feature,  
 > Description of the Data, logical data model,  
 > Data Model Development (Spreadsheet for logical model),  
-> Behavior Driven Development Scenarios, (Tests)  
+> Behavior Driven Development (BDD) Scenarios, (Tests)  
 > Automated Code Generation (CRUD operations for all data objects, API to calls on the CRUD operations, Physical Database Models),  
 > Custom API Specification & System Functions development,  
-> Collect User Feedback,  
 > Integration Tests,  
 > Functional BDD tests  
 
