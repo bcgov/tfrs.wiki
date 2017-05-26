@@ -2,16 +2,22 @@
 _A Guided Approach for DevOps Teams_
 
 # Purpose
-Use this guide for the following:
+This guide intends to provide the following functionality:
+## Project Context
 * Give context to your development team for how you are implementing agile for your project
-* Learn how to use the various methodologies
+## A Toolkit
+> There are tools that can be used to produce better project outcomes. Learning how, when, where and why to use them will help your team mature and be successful. 
 * Find advice on where in the development of your product you may benefit from the use of a methodology
 * Identify the purposes for using the various activities in a methodology and what you can achieve or produce from it
-* Inform on the sequence of activities in agile product development
 * Visualize the link between methodologies and the various phases of the agile development life cycle
 * Match method operations to desired outcomes
-* Suggest templates, tools, processes, and standards that can support the production of valueable working code
+## Process
+> While there is value in being able to do things in any order your team may want to do them in, certain steps if done first will help inform the team and establish guiding facts that future efforts will benefit from. 
+* Describe the sequence of activities in agile product development 
+* Suggest templates, tools, processes, and standards that can support the production of valuable working code
 * Demonstrate the alignment of various artefacts to the outcome required by the project
+
+
 
 # Concept Phase: Pre-Project Planning
 ## Define Business Opportunity
