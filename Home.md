@@ -9,7 +9,7 @@ TFRS is a web application being built to support the [Low Carbon Fuels Program](
      - Enabling Solutions (Technology)
      - Consumers (Users)
 * The product is tracking the tasks and issues currently using the tool [Trello](https://trello.com/b/O9L8CXes/transportation-fuels-reporting-system):  This contains the backlog of User Stories for the Product and the activity associated with their completion
-* Mockups or Wireframes that have been produced are stored here: (https://bcgov.github.io/tfrs/mockups/)
+* Mockups or Wireframes that have been produced can be viewed here: (https://cloudcompass.mybalsamiq.com/projects/tfrs/grid)
 * As part of this project the team is contributing to the development of a DevOps deployment pipeline as well as an [Agile Software Development Life-Cycle](https://github.com/bcgov/agile-sdlc/wiki) approach that works for BC Government scrum teams.
 
 ## How can I collaborate with the TFRS Team?
