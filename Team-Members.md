@@ -5,9 +5,12 @@
 |**Product Owner**| Sean LeRoy |
 |**Scrum Master**| [Matthew Hall](https://devopspathfinder.slack.com/messages/@matthewhall78/)|
 |**Subject Matter Experts**| Jordan Kummerfield, Justin Lepitzki|
-|**DevOps Specialists**|[Calvin Louie](https://devopspathfinder.slack.com/messages/@calvin.louie/), [Raj Persram](https://devopspathfinder.slack.com/messages/@raj/), [Shea Phillips](https://devopspathfinder.slack.com/messages/@sheaphillips/) |
-|**Development Team**| TBD |
-|**Community Contribution**|[Ryan McCue](https://devopspathfinder.slack.com/messages/@rymccue/), [George Walker](https://devopspathfinder.slack.com/messages/@gwalker/), [Stephen Curran](https://devopspathfinder.slack.com/messages/@swcurran/), [Derek Marley](https://devopspathfinder.slack.com/messages/@derekmarley/)|
+|**UX Researcher**| [Brian Finn](https://devopspathfinder.slack.com/messages/@brianf) |
+|**UX Designer**| [tbd](https://devopspathfinder.slack.com/messages/C4J9ST4F3) |
+|**DevOps Specialist**|[Kuan Fan](https://devopspathfinder.slack.com/messages/@kuan)|
+|**Front End Developer**| [Raj Persram](https://devopspathfinder.slack.com/messages/@raj/) |
+|**Full Stack Developer**| [tbd](https://devopspathfinder.slack.com/messages/C4J9ST4F3) |
+|**Community Contribution**|[Ryan McCue - Back End Dev](https://devopspathfinder.slack.com/messages/@rymccue/), [Shea Phillips - DevOps](https://devopspathfinder.slack.com/messages/@sheaphillips/), [George Walker - DevOps & Back End Dev](https://devopspathfinder.slack.com/messages/@gwalker/), [Stephen Curran - Agile Coach, Wireframes, and Developer](https://devopspathfinder.slack.com/messages/@swcurran/), [Derek Marley, DevOps and Test Automation](https://devopspathfinder.slack.com/messages/@derekmarley/), [Jeffrey McNally-Dawes - Back End Dev](https://devopspathfinder.slack.com/messages/@jeffmcnd), [Kieran Summerfeldt - Front End Dev](https://devopspathfinder.slack.com/messages/@kiesum)| 
 
 ## Leadership Team
 | **Role** | **Name** |
