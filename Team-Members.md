@@ -9,7 +9,7 @@
 |**UX Designer**| [tbd](https://devopspathfinder.slack.com/messages/C4J9ST4F3) |
 |**DevOps Specialist**|[Kuan Fan](https://devopspathfinder.slack.com/messages/@kuan)|
 |**Front End Developer**| [Raj Persram](https://devopspathfinder.slack.com/messages/@raj/) |
-|**Full Stack Developer**| [tbd](https://devopspathfinder.slack.com/messages/C4J9ST4F3) |
+|**Full Stack Developer**| [Daine Trinidad](https://devopspathfinder.slack.com/messages/@daine) |
 |**Community Contribution**|[Ryan McCue - Back End Dev](https://devopspathfinder.slack.com/messages/@rymccue/)|  
 ||[Shea Phillips - DevOps](https://devopspathfinder.slack.com/messages/@sheaphillips/)|  
 ||[George Walker - DevOps & Back End Dev](https://devopspathfinder.slack.com/messages/@gwalker/)|  
