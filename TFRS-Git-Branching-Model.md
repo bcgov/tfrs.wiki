@@ -18,6 +18,7 @@ The documentation introduces the Git branching model used by TFRS team to manage
     - The goal of having release branch is to allow developers continue to develop their features and still able to merge to master.
     - A new pipeline is created to checkout/build/deploy to test and prod environment. Bug fixes on release branch need to be merged to master once release branched is published to prod officially.
     - Release branches are long lived branches and kept for release history
-    - TFRS project is still at early development stage. If need to use release branch is still under discussion.
+
+TFRS project is still at early development stage. If need to use release branch is still under discussion.
 
 
