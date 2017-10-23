@@ -13,6 +13,7 @@ The documentation introduces the Git branching model used by TFRS team to manage
     - Before pull request is merged to master, code review should have been done.
 
 ## Release Naming conversion (TBD)
+    - May refer to https://www.drupal.org/node/1015226
 
 ## Future Consideration
 * Release Branch
