@@ -12,6 +12,8 @@ The documentation introduces the Git branching model used by TFRS team to manage
     - Unit test should be always to run on feature branch before raised the pull request to merge to master.
     - Before pull request is merged to master, code review should have been done.
 
+## Release Naming conversion (TBD)
+
 ## Future Consideration
 * Release Branch
     - Release branch is created from master when the project is basically ready to release.
