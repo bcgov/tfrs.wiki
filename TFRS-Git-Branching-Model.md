@@ -5,7 +5,7 @@ The documentation introduces the Git branching model used by TFRS team to manage
 
 ## Git Branching  
 * Master branch  
-    - Master branch is the main branch all other branches are created from. TFRS pipeline operations are ased on the master branch.  
+    - Master branch is the main branch all other branches are created from. TFRS pipeline operations are based on the master branch.  
 * Feature Branch  
     - Each developer creates the feature branch when starts to work on a new functionality.  
     - Feature branch is short lived branch. Once the feature is developed, tested and merged to master, it should be removed from Git repository
