@@ -11,6 +11,8 @@ The documentation introduces the Git branching model used by TFRS team to manage
     - Feature branch is short lived branch. Once the feature is developed, tested and merged to master, it should be removed from Git repository
     - Unit test should be always to run on feature branch before raised the pull request to merge to master.
     - Before pull request is merged to master, code review should have been done.
+
+## Future Consideration
 * Release Branch
     - Release branch is created from master when the project is basically ready to release.
     - The goal of having release branch is to allow developers continue to develop their features and still able to merge to master.
