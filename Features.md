@@ -10,10 +10,10 @@
 | Implement Authorization (WebADE) | Planned | v1.x | Aug 2018 |
 ||||
 | **Credit Transactions** |||
-| Government user can add validated or awarded credits | Planned | v0.0.3-alpha| Dec 2017 |  
+| Government user can add validated or awarded credits | In Progress | v0.0.3-alpha| Dec 2017 |  
 | View Fuel Supplier and Government User Dashboard  | Planned | v0.0.4-Alpha| Jan 2018|  
-| Fuel Supplier can create, save, edit, view, propose, accept, rescind or reject a credit transfer  | Planned | v0.0.3-Alpha| Dec 2017 |  
-| Government Director can approve or reject a transfer | Planned | v0.0.3-Alpha| Dec 2017 |
+| Fuel Supplier can create, save, edit, view, propose, accept, rescind or reject a credit transfer  | In Progress | v0.0.3-Alpha| Dec 2017 |  
+| Government Director can approve or reject a transfer | In Progress | v0.0.3-Alpha| Dec 2017 |
 ||||
 | **Subscription and Notifications for Credit Transfers** |||
 | All users can subscribe to an receive notifications | Planned | v1.x| Aug 2018|
