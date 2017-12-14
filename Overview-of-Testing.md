@@ -2,7 +2,7 @@
 [BBD Stack](https://github.com/BCDevOps/BBDStack/)  
 [SonarQube](http://sonarqube-tfrs-tools.pathfinder.gov.bc.ca/)  
 [BootLint](https://github.com/twbs/bootlint#in-the-browser)  
-[AChecker](https://achecker.ca/checker/index.php): A tool recommended on the [BC Government Accessibility] (https://www2.gov.bc.ca/gov/content/home/accessibility) page  
+[AChecker](https://achecker.ca/checker/index.php): A tool recommended on the [BC Government Accessibility](https://www2.gov.bc.ca/gov/content/home/accessibility) page  
 
 # Implementation
 ## SonarQube 
