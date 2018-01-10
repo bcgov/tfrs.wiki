@@ -31,7 +31,8 @@
 * verifying completion of Data Classification
 * verifying generation of schema documentation 
 
-
+# Initializing data
+* [Development Phase: Loading the initial TFRS users](https://github.com/bcgov/tfrs/wiki/Development-Phase:-Loading-the-initial-TFRS-users)
 
 
 ## Footnotes
