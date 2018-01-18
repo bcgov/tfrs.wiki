@@ -24,6 +24,10 @@
 ### Deploy to Prod
 'Add description'
 
+# Completed Pipeline Enhancements
+* verified deployment
+* advanced image tagging 
+* Integrate unit test and code coverage report to Jenkins for each build
 
 # Future Pipeline Enhancements
 * additional Functional Testing
