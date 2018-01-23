@@ -21,7 +21,6 @@ TFRS is a web application being built to support the [Low Carbon Fuels Program](
 * [OpenShift Console](https://console.pathfinder.gov.bc.ca:8443/console/) (Permission Required, need to be in the BCGOV and BCDevOps github organizations.  You can request access through [slack](https://devopspathfinder.slack.com/messages/C42F5AW6S/details/))
 * Wireframes:
     * [HTML Mockups directory on Git](https://github.com/bcgov/tfrs/tree/master/mockups)
-    * use [https://bcgov.github.io/tfrs/mockups/ to view them publicly](https://bcgov.github.io/tfrs/mockups/Master.html)
     * [Mockups - Balsamiq Wireframes on Cloudcompass](https://cloudcompass.mybalsamiq.com/projects/tfrs/grid)
     * [Mockups - Balsamiq Source versions on Sharepoint](https://spc-mem.gov.bc.ca/TFRS/DevOps/Forms/AllItems.aspx?RootFolder=%2FTFRS%2FDevOps%2Fwireframe%20archive%2FBalsamiq%20source})
     * [V1 PDFs](https://cloudcompass.mybalsamiq.com/projects/tfrs/grid)
