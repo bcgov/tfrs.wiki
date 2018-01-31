@@ -22,8 +22,8 @@ TFRS is a web application being built to support the [Low Carbon Fuels Program](
 * Wireframes:
     * [HTML Mockups directory on Git](https://github.com/bcgov/tfrs/tree/master/mockups)
     * [Mockups - Balsamiq Wireframes on Cloudcompass](https://cloudcompass.mybalsamiq.com/projects/tfrs/grid)
-    * [Mockups - Balsamiq Source versions on Sharepoint](https://spc-mem.gov.bc.ca/TFRS/DevOps/Forms/AllItems.aspx?RootFolder=%2FTFRS%2FDevOps%2Fwireframe%20archive%2FBalsamiq%20source})
-    * [V1 PDFs](https://cloudcompass.mybalsamiq.com/projects/tfrs/grid)
+    * [Mockups - Balsamiq Source versions on Sharepoint](https://spc-mem.gov.bc.ca/TFRS/DevOps/Forms/AllItems.aspx})
+    * [V1 PDFs](https://cloudcompass.mybalsamiq.com/projects/tfrs/grid). Go to: wireframe archive - Balsamiq source.
     * [V2 PDFs](https://github.com/bcgov/tfrs/blob/brian-22-Wireframes/mockups/Wireframe/TFRS%20-%20Wireframe%20-%20CreditTransfers%20-%20v2.xlsx.pdf)
 * [Style Guide](https://bcgov.github.io/tfrs/mockups/Master.html)
 * [Specifications for Testing](https://github.com/bcgov/tfrs/tree/master/specifications): Behaviour Driven Design
