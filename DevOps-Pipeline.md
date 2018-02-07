@@ -16,15 +16,19 @@ At this stage, the TFRS build process is triggered to checkout the application s
 ### Deploy to Dev
 The Dev deployment process is triggered at this stage. The application is deployed on Dev environment according to the deployment config.
 ### Functional Test on Dev
-This is an integration test stage, a set of predefined functional test cases are run to validation the application deployed on Dev environment. All the functions such as Authentication, Authorization, user/role management and all TFRS business functions are validated during this test. A report is generated.
+This is an integration test stage, a set of predefined functional test cases are run to validation the application deployed on Dev environment. All the functions such as Authentication, Authorization, user/role management and all TFRS business functions are validated during this test. A report is generated and put in Jenkins to show the results of the testing. All functional tests have to pass in order to proceed to next stage.
 ### Deploy to Test
-'Add description'
+Once all above stages pass, the application is deployed on Test environment.
 ### Deploy to Prod
-'Add description'
+The last stage deploys the application on Prod environment.
 
 # Completed Pipeline Enhancements
-* verified deployment
-* advanced image tagging 
+* Jenkins upgrade to allow multiple pipelines creation
+* Pipeline triggering every night during quiet time
+* Extract Unit Test from build stage to independent stage
+* Run functional test in bddstack container
+* verified deployment to make sure test running against correct release
+* advanced image tagging to simplify tagging process and save image storage
 * Integrate unit test and code coverage report to Jenkins for each build
 
 # Future Pipeline Enhancements
