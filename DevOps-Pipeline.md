@@ -12,11 +12,11 @@ TFRS Unit Test is the first stage in the pipeline. It includes the isolated test
 ### Quality Check
 Sonarqube is used by Quality Check stage to give TFRS ability to run continuous inspection of code quality. It performs automatic reviews with static code analysis to detect bugs, code smells, security vulnerabilities and etc. The up-to-date quality check information is here http://sonarqube-tfrs-tools.pathfinder.gov.bc.ca/
 ### Build
-At this stage, the TFRS build process is triggered to checkout the backend source code from GitHub to the base Openshift Python and starts to build the TFRS backend image. The image is then put to TFRS image stream to be used by dev, test and prod environment.
+At this stage, the TFRS build process is triggered to checkout the application source code from GitHub to the base Openshift Python and starts to build the TFRS application image. The image is then put to TFRS image stream to be used by dev, test and prod environment.
 ### Deploy to Dev
-'Add description'
-### Validation
-'Add description'
+The Dev deployment process is triggered at this stage. The application is deployed on Dev environment according to the deployment config.
+### Functional Test on Dev
+This is an integration test stage, a set of predefined functional test cases are run to validation the application deployed on Dev environment. All the functions such as Authentication, Authorization, user/role management and all TFRS business functions are validated during this test. A report is generated.
 ### Deploy to Test
 'Add description'
 ### Deploy to Prod
