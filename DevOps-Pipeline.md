@@ -8,7 +8,7 @@
 # TFRS Pipeline Implementation
 ## Stages
 ### Unit Test
-'add description'
+TFRS Unit Test is the first stage in the pipeline. It includes the isolated tests for Python Api code and runs in a Python pod managed by Kubernetes. When runs the unit tests, a code coverage report is created as well. The report shows how many percentages of the code are covered by the unit test cases. The number is about 91% at the moment of updating this wiki which is quite high.
 ### Static Code Analysis
 'Add description'
 ### Code Quality Check
