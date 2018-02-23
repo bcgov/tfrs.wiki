@@ -2,14 +2,14 @@ There are four Openshift projects currently. The backup and restore become impor
 
 # TFRS OpenShift projects backup and restore
 ## Backup
-The backup scripts and projects configuration are stored in tfrs GirHub repo under tfrs/openshift/template folder.
+The backup scripts and projects configuration are stored in TFRS GitHub repo under tfrs/openshift/template folder.
 ### Backup Scripts
-For each project, the backup includes build config, deployment config, services, routes, pipelines, image streams, rolebindings, service accounts, pvcs and configmaps.
+For each project, the backup includes build config, deployment config, services, routes, pipelines, image streams, rolebindings, service accounts, pvcs and configmaps. The backup scripts are listed as below:
 * tools/export-mem-tfrs-tools.cmd exports tools project to yaml files
 * tools/export-mem-tfrs-dev.cmd exports dev project to yaml files
 * tools/export-mem-tfrs-test.cmd exports test project to yaml files
 * tools/export-mem-tfrs-prod.cmd exports prod project to yaml files
-The scripts should run periodically and the output yaml files need to be pushed to GitHub.
+
 ### Backup Content
 Example of backup files under dev folder:
 * mem-tfrs-dev-project.yaml includes project configuration
@@ -26,11 +26,13 @@ Commands of restore dev project from backup files
 * oc create -f mem-tfrs-dev-serviceaccount.yaml
 * oc create -f mem-tfrs-dev-pvc.yaml
 * oc create -f mem-tfrs-dev-configmap.yaml
+## Note
+The secrets are not backed up yet as they are not supposed to be GitHub.
 # Future enhancement 
-Create Jenkins job to backup the projects and push into GitHub Repo periodically and automatically.
-Create application data backup and restore process and exercise in a Sandbox project.
-Create restore process for restoring the projects from template backups.
- 
+* Create Jenkins job to backup the projects and push into GitHub Repo periodically and automatically.
+* Create application data backup and restore process and exercise in a Sandbox project.
+* Create restore process for restoring the projects from template backups.
+* Export Secrets and backup them into password safe software.
 # Referenced Material
 https://docs.openshift.com/container-platform/3.6/admin_guide/backup_restore.html#project-backup
 
