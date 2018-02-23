@@ -1,6 +1,6 @@
 There are four Openshift projects currently. The backup and restore become important. Backup the projects periodically will help the team to restore the projects in case of the platform lose the projects under critical situation.
 
-# TFRS OpenShift projects backup
+# TFRS OpenShift projects backup and restore
 ## Backup
 The backup scripts and projects configuration are stored in tfrs GirHub repo under tfrs/openshift/template folder.
 ### Backup Scripts
@@ -15,14 +15,24 @@ Example of backup files under dev folder:
 * mem-tfrs-dev-project.yaml includes project configuration
 * mem-tfrs-dev-rolebindings.yaml includes role bindings
 * mem-tfrs-dev-serviceaccount.yaml includes service accounts
-* mem-tfrs-dev-pvc.yaml include pvcs
+* mem-tfrs-dev-pvc.yaml include persistent volume claims
 * mem-tfrs-dev-configmap.yaml include configmaps
-* mem-tfrs-dev-template.yaml includes configmap,rolebinding,pvc,bc,dc,service and route in template.
+* mem-tfrs-dev-template.yaml includes configmap,rolebinding,pvc,bc,dc,service and route in template. 
 ## Restore
-
-## Referenced Material
+Commands of restore dev project from backup files
+* oc new-project mem-tfrs-dev
+* oc create -f mem-tfrs-dev-project.yaml
+* oc create -f mem-tfrs-dev-rolebindings.yaml
+* oc create -f mem-tfrs-dev-serviceaccount.yaml
+* oc create -f mem-tfrs-dev-pvc.yaml
+* oc create -f mem-tfrs-dev-configmap.yaml
+# Future enhancement 
+Create Jenkins job to backup the projects and push into GitHub Repo periodically and automatically.
+Create application data backup and restore process and exercise in a Sandbox project.
+Create restore process for restoring the projects from template backups.
+ 
+# Referenced Material
 https://docs.openshift.com/container-platform/3.6/admin_guide/backup_restore.html#project-backup
-## Future enhancement 
 
 
 
