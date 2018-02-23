@@ -5,8 +5,9 @@ After application goes live production. A back out plan should be in place in ca
 * Recreate Strategy
 
 ##Things to consider
-N-1 Compatibility
-Release/Feature flag
-Graceful Termination
-A/B Deployment
-Maintenance page
+* N-1 Compatibility
+* Release/Feature flag
+* Graceful Termination
+* A/B Deployment
+* Maintenance page
+* blue-green deployment strategy:  implement more complex checks of the application (such as sending real user workloads to the new instance),
