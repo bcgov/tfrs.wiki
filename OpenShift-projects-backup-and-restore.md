@@ -11,7 +11,7 @@ For each project, the backup includes build config, deployment config, services,
 * tools/export-mem-tfrs-prod.cmd exports prod project to yaml files
 
 ### Backup Content
-Example of backup files under dev folder:
+Example of backup files for dev project:
 * mem-tfrs-dev-project.yaml includes project configuration
 * mem-tfrs-dev-rolebindings.yaml includes role bindings
 * mem-tfrs-dev-serviceaccount.yaml includes service accounts
@@ -19,15 +19,15 @@ Example of backup files under dev folder:
 * mem-tfrs-dev-configmap.yaml include configmaps
 * mem-tfrs-dev-template.yaml includes configmap,rolebinding,pvc,bc,dc,service and route in template. 
 ## Restore
-Commands of restore dev project from backup files
+Commands of restore dev project from backup yaml files
 * oc new-project mem-tfrs-dev
 * oc create -f mem-tfrs-dev-project.yaml
 * oc create -f mem-tfrs-dev-rolebindings.yaml
 * oc create -f mem-tfrs-dev-serviceaccount.yaml
 * oc create -f mem-tfrs-dev-pvc.yaml
-* oc create -f mem-tfrs-dev-configmap.yaml
-## Note
-The secrets are not backed up yet as they are not supposed to be GitHub.
+* oc create -f mem-tfrs-dev-configmap.yaml  
+
+Note: The secrets are not backed up as they are not supposed to be GitHub.
 # Future enhancement 
 * Create Jenkins job to backup the projects and push into GitHub Repo periodically and automatically.
 * Create application data backup and restore process and exercise in a Sandbox project.
