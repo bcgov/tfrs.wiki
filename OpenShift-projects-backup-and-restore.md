@@ -32,7 +32,7 @@ Note: The secrets are not backed up as they are not supposed to be GitHub.
 * Create Jenkins job to backup the projects and push into GitHub Repo periodically and automatically.
 * Create application data backup and restore process and exercise in a Sandbox project.
 * Create restore process for restoring the projects from template backups.
-* Export Secrets and backup them into password safe software.
+* Exported Secrets into password safe file. They need to be stored at a shared/secure location.
 # Referenced Material
 https://docs.openshift.com/container-platform/3.6/admin_guide/backup_restore.html#project-backup
 
