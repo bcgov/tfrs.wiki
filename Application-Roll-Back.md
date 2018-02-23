@@ -27,7 +27,7 @@ Database backup before applying new deployment
 ## Blue/Green Deployment
 * Need new release can work with old release at same time.
 * Existing and running deployment config is green(on v1 image) 
-* Green Service uses the the pods create by green config
+* Green Service uses the pods created by green config
 * Existing route is using existing green service
 * Create the blue deployment config uses v2 image
 * Create Blue Service to use blue deployment config
@@ -35,7 +35,18 @@ Database backup before applying new deployment
 * Switch the route to use Blue service.
 * Stop the green pods and delete the Green deployment config
 
+##A/B Deployment
+* Need new release can work with old release at same time.
+* Existing and running deployment config is A(on v1 image) 
+* Existing A Service uses the pods created by A config
+* Existing route is using existing A service
+* Create the B deployment config uses v2 image
+* Create B Service to use blue deployment config
+* Fully test B version through B service
+* Add the B service to exiting Route to let the route use both service A and B.
+* Update the route apply weight 90 on service A and weight 10 on service B so that the traffics can be split accordingly among A and B.
+* Watch the B version to make sure it works as expected. Then update the weight to service B to 100 and lower the weight of service A to 0.
+* Finally remove service A from route and shutdown A pods.
 
-A/B Deployment . 
 One Route can use 2 services, one service uses pods of current running version which is A version, the other service uses pods of new release which is B version. Give weights on the two services.
 
