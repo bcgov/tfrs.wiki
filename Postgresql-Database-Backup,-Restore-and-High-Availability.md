@@ -1,30 +1,37 @@
 # Database Maintenance
 ## Routine Vacumming
-The autovacuum daemon and manual Vacumming
-The autovacuum daemon, if enabled, will automatically issue ANALYZE commands whenever the content of a table has changed sufficiently
-/var/lib/pgsql/data/userdata/postgresql.conf
-Vacuum maintains a visibility map for each table to keep track of which pages contain only tuples that are known to be visible to all active transactions 
-Preventing Transaction ID Wraparound Failures
-VACUUM: standard VACUUM and VACUUM FULL
-VACUUM FULL can reclaim more disk space but runs much more slowly, requires exclusive lock on the table it is working on
-standard form of VACUUM can run in parallel with production database operations
+* Autovacuum daemon
+If enabled, will automatically issue ANALYZE commands whenever the content of a table has changed sufficiently
+* Manual Vacumming
+    * Standard vacuum: Autovacuum daemon runs it in parallel with production database operations
+    * Full Vacuum: it can reclaim more disk space but runs much more slowly, requires exclusive lock on the table it is working on
 
 ## Routine Reindexing
+
 ## Log File Maintenance
 
 # Backup and Restore
 ## SQL Dump -- preferred
-pg_dump tfrs > outfile
-psql --set ON_ERROR_STOP=on --single-transaction tfrs < infile
+* Dump database: pg_dump tfrs > outfile
+* Restore database psql --set ON_ERROR_STOP=on --single-transaction tfrs < infile
 
 ## File System Level Backup 
-run rsync while database is running
-run rsync --checksum after database is shut down, --checksum can only copy the changed files so that can reduce the database down time.
+* Run rsync while * database is running
+* Run rsync --checksum after database is shut down, --checksum can only copy the changed files so that can reduce the database down time.  
 
-pg_basebackup tool to create a base backup
 
 ## Continuous Archiving and Point-in-Time Recovery (PITR)
 PostgreSQL maintains a write ahead log (WAL) in the pg_xlog/ subdirectory of the cluster's data directory. The log records every change made to the database's data files. This log exists primarily for crash-safety purposes: if the system crashes, the database can be restored to consistency by "replaying" the log entries made since the last checkpoint.
+* pg_basebackup tool to create a base backup
+    * full_page_writes set to be on
+change wal_level=archive
+change archive_mode=on
+update postgres user password same as userXYK
+change max_wal_senders=5
+change archive_command='test ! -f /postgresql-backup/walbackup/%f && cp %p /postgresql-backup/walbackup/%f'
+base backup command: pg_basebackup -h localhost -D /postgresql-backup/basebackup
+
+
 
 # High Availability - (not required at the moment of writing this document)
 Log-Shipping Standby Servers: Continuous archiving can be used to create a high availability (HA) cluster configuration with one or more standby servers ready to take over operations if the primary server fails. This capability is widely referred to as warm standby or log shipping.
