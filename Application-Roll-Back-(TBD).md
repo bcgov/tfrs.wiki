@@ -4,7 +4,7 @@ After application goes live production. A back out plan should be in place in ca
 * Rolling Strategy
 * Recreate Strategy
 
-##Things to consider
+## Things to consider
 * N-1 Compatibility
 * Release/Feature flag
 * Graceful Termination
@@ -22,8 +22,6 @@ Recreate Deployment
 * When you do not support having new and old versions of your application code running at the same time.
 * When you want to use a RWO volume, which is not supported being shared between multiple replicas.
 
-Database backup before applying new deployment
-
 ## Blue/Green Deployment
 * Need new release can work with old release at same time.
 * Existing and running deployment config is green(on v1 image) 
@@ -35,7 +33,7 @@ Database backup before applying new deployment
 * Switch the route to use Blue service.
 * Stop the green pods and delete the Green deployment config
 
-##A/B Deployment
+## A/B Deployment
 * Need new release can work with old release at same time.
 * Existing and running deployment config is A(on v1 image) 
 * Existing A Service uses the pods created by A config
