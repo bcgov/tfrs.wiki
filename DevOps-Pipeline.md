@@ -11,6 +11,9 @@
 TFRS Unit Test is the first stage in the pipeline. It includes the isolated tests for Python Api code and runs in a Python pod managed by Kubernetes. When runs the unit tests, a code coverage report is created as well. The report shows how many percentages of the code are covered by the unit test cases. The number is about 91% at the moment of updating this wiki which is quite high.
 ### Quality Check
 Sonarqube is used by Quality Check stage to give TFRS ability to run continuous inspection of code quality. It performs automatic reviews with static code analysis to detect bugs, code smells, security vulnerabilities and etc. The up-to-date quality check information is here http://sonarqube-tfrs-tools.pathfinder.gov.bc.ca/
+### Security Vulnerabilities Test
+The OWASP Zed Attack Proxy (ZAP) automatically finds security vulnerabilities in web applications and a Zap report is created in Jenkins after the scan completes.
+
 ### Build
 At this stage, the TFRS build process is triggered to checkout the application source code from GitHub to the base Openshift Python and starts to build the TFRS application image. The image is then put to TFRS image stream to be used by dev, test and prod environment.
 ### Deploy to Dev
