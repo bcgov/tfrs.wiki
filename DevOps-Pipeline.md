@@ -44,18 +44,12 @@ The last stage deploys the application on Prod environment.
 * [Development Phase: Loading the initial TFRS users](https://github.com/bcgov/tfrs/wiki/Development-Phase:-Loading-the-initial-TFRS-users)
 
 # TFRS links:
-## Dev TFRS application URL
-http://dev-lowcarbonfuels.pathfinder.bcgov
-## Dev TFRS Backend Api Specification URL
-http://api-bypass-mem-tfrs-dev.pathfinder.gov.bc.ca/api/doc
-## Dev SchemaSpy URL
-http://schema-spy-mem-tfrs-dev.pathfinder.gov.bc.ca 
-## Sonarqube URL
-https://sonarqube-mem-tfrs-tools.pathfinder.gov.bc.ca/projects?sort=-analysis_date
-## Jenkins URL
-https://jenkins-mem-tfrs-tools.pathfinder.gov.bc.ca 
-## ZAP Security scan URL
-https://jenkins-mem-tfrs-tools.pathfinder.gov.bc.ca/job/mem-tfrs-tools-zap-pipeline/
+* Dev TFRS application URL  http://dev-lowcarbonfuels.pathfinder.bcgov
+* Dev TFRS Backend Api Specification URL  http://api-bypass-mem-tfrs-dev.pathfinder.gov.bc.ca/api/doc
+* Dev SchemaSpy URL  http://schema-spy-mem-tfrs-dev.pathfinder.gov.bc.ca 
+* Sonarqube URL  https://sonarqube-mem-tfrs-tools.pathfinder.gov.bc.ca/projects
+* Jenkins URL  https://jenkins-mem-tfrs-tools.pathfinder.gov.bc.ca 
+* ZAP Security scan URL  https://jenkins-mem-tfrs-tools.pathfinder.gov.bc.ca/job/mem-tfrs-tools-zap-pipeline/
 
 
 ## Footnotes
