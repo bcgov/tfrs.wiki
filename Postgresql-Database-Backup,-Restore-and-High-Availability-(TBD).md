@@ -12,8 +12,20 @@ If enabled, will automatically issue ANALYZE commands whenever the content of a 
 
 # Backup and Restore
 ## SQL Dump -- preferred
-* Dump database: pg_dump tfrs > outfile
-* Restore database psql --set ON_ERROR_STOP=on --single-transaction tfrs < infile
+1. Backup On Pod of dc\postgresql 
+* Mount storage postgresql-backup-cns to /postgresql-backup
+* run "pg_dump tfrs  | gzip > /postgresql-backup/tfrs.gz"
+2. Recover On Pod of dc\postgresql-standby
+* Mount  storage postgresql-backup-cns to /postgresql-backup
+* Run “psql -c drop database tfrs”
+* Run “psql -c create database tfrs"
+* Run "gunzip -c /postgresql-backup/tfrs.gz | psql tfrs”
+* Scale dc/tfrs down to zero
+* Update postgresql service to select pods postgresql-standby
+* Scale dc/tfrs from 0 to 1
+* Test dev login, you should see the up-to-date transactions
+
+
 
 ## File System Level Backup 
 * Run rsync while * database is running
