@@ -35,13 +35,14 @@ If enabled, will automatically issue ANALYZE commands whenever the content of a 
 ## Continuous Archiving and Point-in-Time Recovery (PITR)
 PostgreSQL maintains a write ahead log (WAL) in the pg_xlog/ subdirectory of the cluster's data directory. The log records every change made to the database's data files. This log exists primarily for crash-safety purposes: if the system crashes, the database can be restored to consistency by "replaying" the log entries made since the last checkpoint.
 * pg_basebackup tool to create a base backup
-    * full_page_writes set to be on
-change wal_level=archive
-change archive_mode=on
-update postgres user password same as userXYK
-change max_wal_senders=5
-change archive_command='test ! -f /postgresql-backup/walbackup/%f && cp %p /postgresql-backup/walbackup/%f'
-base backup command: pg_basebackup -h localhost -D /postgresql-backup/basebackup
+* Update postgresql.conf
+** full_page_writes set to be on
+** change wal_level=archive
+** change archive_mode=on
+** update postgres user password same as userXYK
+** change max_wal_senders=5
+** change archive_command='test ! -f /postgresql-backup/walbackup/%f && cp %p /postgresql-backup/walbackup/%f'
+** base backup command: pg_basebackup -h localhost -D /postgresql-backup/basebackup
 
 
 
