@@ -1,31 +1,28 @@
-# Database Maintenance
-## Routine Vacumming
-* Autovacuum daemon
-If enabled, will automatically issue ANALYZE commands whenever the content of a table has changed sufficiently
-* Manual Vacumming
-    * Standard vacuum: Autovacuum daemon runs it in parallel with production database operations
-    * Full Vacuum: it can reclaim more disk space but runs much more slowly, requires exclusive lock on the table it is working on
-
-## Routine Reindexing
-
-## Log File Maintenance
-
 # Backup and Restore
-## SQL Dump -- preferred
-1. Backup On Pod of dc\postgresql 
+Postgresql provides various backup and restore options. After explore all of them, we choose the following two solutions:
+* SQL Dump backup and restore
+* Continuous Archiving and Point-in-Time Recovery (PITR)
+## SQL Dump backup and restore
+1. Backup on the pod of dc\postgresql 
+* Create a gluster file cns storage postgresql-backup-cns with at least 5G
 * Scale dc/tfrs down to zero
-* Mount storage postgresql-backup-cns to /postgresql-backup
-* run "pg_dump tfrs  | gzip > /postgresql-backup/tfrs.gz"
-* Scale dc\postgresql  down to zero
-2. Recover On Pod of dc\postgresql-standby
-* make sure the pod of dc\postgresql-standby is running
-* Mount  storage postgresql-backup-cns to /postgresql-backup
-* Run “psql -c drop database tfrs”
-* Run “psql -c create database tfrs"
-* Run "gunzip -c /postgresql-backup/tfrs.gz | psql tfrs”
-* Update postgresql service to select pods postgresql-standby
-* Scale dc/tfrs from 0 to 1 so that tfrs is connected to dc\postgresql-standby
-* Test dev login, you should see the up-to-date transactions
+* Mount storage postgresql-backup-cns to /postgresql-backup for dc\postgresql and roll out the change
+* Login the pod of dc\postgresql 
+    * Run "pg_dump tfrs  | gzip > /postgresql-backup/SQLDump/tfrs-<DateTime>.gz"
+2. Recover on the pod of dc\postgresql-standby
+* Mount storage postgresql-backup-cns to /postgresql-backup for dc\postgresql-standby and roll out the change
+* Run "psql -c drop database tfrs" to remove the existing tfrs database on standby server
+* Run "psql -c create database tfrs" to create a new tfrs database on standby server
+* Run "gunzip -c /postgresql-backup/SQLDump/tfrs-<DateTime>.gz | psql tfrs"
+3. Switch postgresql to postgresql-standby
+* Scale down dc/tfrs to 0
+* Scale down dc/posgresql to 0
+* Open service postgresql yaml file
+    * update selector -> name to from postgresql to postgresql-standby
+    * after saving the yaml file and verify the server is using the pod of dc/postgresql-standby
+* Scale up dc/posgresql to 1
+* Scale up dc/tfrs to 1 
+* Test login to make sure you can see the up to date credit trades.
 
 ## File System Level Backup 
 * Run rsync while * database is running
