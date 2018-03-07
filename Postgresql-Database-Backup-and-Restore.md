@@ -4,8 +4,8 @@ Postgresql provides various backup and restore options. After exploring all of t
 * Continuous Archiving and Point-in-Time Recovery (PITR)
 ## SQL Dump backup and restore
 1. Backup on the pod of dc\postgresql 
-* Create a gluster file cns storage postgresql-backup-cns with at least 5G
 * Scale dc/tfrs down to zero
+* Create a gluster file cns storage postgresql-backup-cns with at least 5G
 * Mount storage postgresql-backup-cns to /postgresql-backup for dc\postgresql and roll out the change
 * Login the pod of dc\postgresql 
     * Run "pg_dump tfrs  | gzip > /postgresql-backup/SQLDump/tfrs-<DateTime>.gz"
@@ -54,8 +54,9 @@ The recovery has two steps including base backup restore and applying WAL log fi
     * verify the userdata/postgresql.conf is renamed to be userdata/postgresql.done
     * rsh to the pod of dc/postgresql-standby, connect to tfrs database and verify if the credit_trade table has the up to date records as the original one
 # Switch TFRS to use standby database
-* Scale down dc/tfrs to 0
-* Scale down dc/posgresql to 0
+After the standby database has been recovered from master database. Here are the steps to have the standby database in working order with tfrs backend application:
+* Scale down dc/tfrs to 0 (this should be done already)
+* Scale down dc/posgresql to 0 (this should be done already)
 * Open service postgresql yaml file
     * update selector -> name from postgresql to postgresql-standby
     * after saving the yaml file and verify the server is using the pod of dc/postgresql-standby
@@ -72,34 +73,3 @@ This is the third option of backup. It backups the entire file system which is /
 * Run rsync while * database is running
 * Run rsync --checksum after database is shut down, --checksum can only copy the changed files so that can reduce the database down time.  
 Note, this option hasn't been tested a the time of writing this document.
-
-
-
-
-
-# Database Performance Monitoring
-## The Statistics Collectors
-https://www.postgresql.org/docs/9.5/static/monitoring-stats.html
-select * from pg_stat_activity;
-select * from pg_stat_replication;
-select * from pg_stat_ssl;
-select * from pg_stat_archiver;
-select * from pg_stat_bgwriter;
-select * from pg_stat_database;
-select * from pg_stat_database_conflicts;
-select * from pg_stat_all_tables;
-select * from pg_stat_all_indexes;
-select * from pg_statio_all_tables;
-select * from pg_statio_all_indexes;
-select * from pg_statio_all_sequences;
-select * from pg_stat_user_functions;
-select * from Per-Backend Statistics;
-Table 27-16. Additional Statistics Functions
-Table 27-17. Per-Backend Statistics Functions
-
-## Viewing Locks
-command pg_locks: https://www.postgresql.org/docs/9.5/static/view-pg-locks.html
-
-check_postgres is available for monitoring database health and reporting unusual conditions. check_postgres integrates with Nagios and MRTG, but can be run standalone too.
-
-# Referenced Material
