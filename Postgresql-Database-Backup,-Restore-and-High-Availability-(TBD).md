@@ -52,10 +52,9 @@ restore_command = 'cp /postgresql-backup/walbackup/%f %p'
 sh-4.2$ ls -l recovery.conf 
 -rw-rw-rw-. 1 1000220000 root 58 Mar  6 20:11 recovery.conf
 
-
-
 ## Reference Material
 * https://www.youtube.com/watch?v=WZps_MYYvV8
+* https://www.youtube.com/watch?v=-3gs-akUg-g
 
 
 
