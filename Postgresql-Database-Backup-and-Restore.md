@@ -44,14 +44,28 @@ PostgreSQL maintains a write ahead log (WAL) in the pg_xlog directory. The log r
         * run "SELECT pg_stop_backup()"
     * Make sure /postgresql-backup/basebackup has the base backup tar file
     * Make sure /postgresql-backup/walbackup include the logs files transferred from /var/lib/pgsql/data/usrdata/pg_xlog folder.
+### Point-in-Time Recovery (PITR)
+The recovery has two steps including base backup restore and applying WAL log files.
+* Base backup restore
+    * scale down pod of dc/postgresql-standby to 0
+    * run "debug dc/postgresql-standby"
+        * cd to /var/lib/pgsql/data and remove the directory userdata
+        * extract the basebackup to current folder by running command "tar -xvf /postgresql-backup/basebackup/tfrs-<datatime>.tar ."
+        * remove all files in userdata/pg_xlog filer but keep the archive_status folder
+        * if the pod of dc/posgresql folder /var/lib/pgsql/data/pg_xlog contains log files, copy them to /postgresql-backup and then copy them to here. This way, we can have the up to date transaction logs files which didn't get a chance to be archived.
+* Applying WAL log files on top of base backup
+    * still on the debug pod "debug dc/postgresql-standby"
+        * create a file called recovery.conf under /var/lib/pgsql/data folder. 
+             * the file contains one line "restore_command='cp /postgresql-backup/walbackup/%f %p'". The command will copy all archived transaction logs over to /var/lib/pgsql/data/pg_xlog folder.
+             * make sure this file has same ownership of other files under same fold. also it it better to run command "chmod 666 recovery.conf" to grant read and write permission for others.
+        * open file userdata/postgresql.conf file, update archive_command='test ! -f /postgresql-backup/walbackup/%f && cp %p /postgresql-backup/walbackup-standby/%f' and save the file.
+* kick off the recovery
+    * scale down pod of dc/postgresql-standby to 0 and up back to one
+    * verify the userdata/postgresql.conf is renamed to be userdata/postgresql.done
+    * rsh to the pod of dc/postgresql-standby, connect to tfrs database and verify if the credit_trade table has the up to date records as the original one
 
-### Restore
-rsh to pod of dc/postgresql-standby and run "debug dc/postgresql-standby"
-scale down pod of dc/postgresql-standby to 0
-sh-4.2$ cat recovery.conf 
-restore_command = 'cp /postgresql-backup/walbackup/%f %p'
-sh-4.2$ ls -l recovery.conf 
--rw-rw-rw-. 1 1000220000 root 58 Mar  6 20:11 recovery.conf
+        
+
 
 ## Reference Material
 * https://www.youtube.com/watch?v=WZps_MYYvV8
