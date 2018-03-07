@@ -1,5 +1,5 @@
 # Backup and Restore
-Postgresql provides various backup and restore options. After explore all of them, we choose the following two solutions:
+Postgresql provides various backup and restore options. After exploring all of them, we choose the following two solutions for TFRS project:
 * SQL Dump backup and restore
 * Continuous Archiving and Point-in-Time Recovery (PITR)
 ## SQL Dump backup and restore
@@ -26,17 +26,25 @@ Postgresql provides various backup and restore options. After explore all of the
 * Test login to make sure you can see the up to date credit trades.
 
 ## Continuous Archiving and Point-in-Time Recovery (PITR)
-### Backup
-PostgreSQL maintains a write ahead log (WAL) in the pg_xlog/ subdirectory of the cluster's data directory. The log records every change made to the database's data files. This log exists primarily for crash-safety purposes: if the system crashes, the database can be restored to consistency by "replaying" the log entries made since the last checkpoint.
-* pg_basebackup tool to create a base backup
-* Update postgresql.conf
-* full_page_writes set to be on
-..* change wal_level=archive
-..* change archive_mode=on
-..* update postgres user password same as userXYK
-..* change max_wal_senders=5
-..* change archive_command='test ! -f /postgresql-backup/walbackup/%f && cp %p /postgresql-backup/walbackup/%f'
-* base backup command: pg_basebackup -h localhost -D /postgresql-backup/basebackup
+PostgreSQL maintains a write ahead log (WAL) in the pg_xlog directory. The log records every change made to the database.  This logs exist primarily for crash-safety purposes: if the system crashes, the database can be restored to consistency by "replaying" the log entries made since the last checkpoint.
+### Continuous Archiving
+* Create a gluster file cns storage postgresql-backup-cns with at least 5G
+* Scale dc/tfrs down to zero
+* Mount storage postgresql-backup-cns to /postgresql-backup for dc\postgresql and roll out the change
+* Login the pod of dc\postgresql
+    * Update postgresql.conf
+        * open and change wal_level=archive
+        * open and change archive_mode=on
+        * open and change max_wal_senders=3
+        * open and change archive_command='test ! -f /postgresql-backup/walbackup/%f && cp %p /postgresql-backup/walbackup/%f'
+    * Scale dc/postgresql down to 0, wait 10 seconds and scale it up to 1. Make sure /var/lib/pgsql/data/usrdata/pg_xlog contains log files.
+    * run "psql tfrs" command to connect to database
+        * run "SELECT pg_start_backup('<backup-datetime>')"
+        * outside of psql env, run the command "cd /var/lib/pgsql/data; tar -cvf userdata /postgresql-backup/basebackup/tfrs-<datatime>.tar"
+        * run "SELECT pg_stop_backup()"
+    * Make sure /postgresql-backup/basebackup has the base backup tar file
+    * Make sure /postgresql-backup/walbackup include the logs files transferred from /var/lib/pgsql/data/usrdata/pg_xlog folder.
+
 ### Restore
 rsh to pod of dc/postgresql-standby and run "debug dc/postgresql-standby"
 scale down pod of dc/postgresql-standby to 0
