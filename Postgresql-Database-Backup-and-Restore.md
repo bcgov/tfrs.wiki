@@ -1,7 +1,7 @@
 # Backup and Restore
 Postgresql provides various backup and restore options. After exploring all of them, we choose the following two solutions for TFRS project:
 * SQL Dump backup and restore
-* Continuous Archiving and Point-in-Time Recovery (PITR)
+* Continuous Archiving and Point-in-Time Recovery (PITR)  
 Here are the common parts for bith solutions:
 * master postgresql is the pod of dc\postgresql
 * standby postgresql is the pod of dc\postgresql-standby
