@@ -83,3 +83,17 @@ This is the third option of backup. It backups the entire file system which is [
 * Run rsync while * database is running
 * Run rsync --checksum after database is shut down, --checksum can only copy the changed files so that can reduce the database down time.  
 Note, this option hasn't been tested a the time of writing this document.
+# Sample Postgresql Corruption Messages
+## Could not locate a valid checkpoint record
+018-03-09 20:35:37 UTC LOG:  invalid primary checkpoint record  
+2018-03-09 20:35:37 UTC LOG:  invalid secondary checkpoint record  
+2018-03-09 20:35:37 UTC PANIC:  could not locate a valid checkpoint record  
+2018-03-09 20:35:37 UTC postgresFATAL:  the database system is starting up  
+2018-03-09 20:35:38 UTC postgresFATAL:  the database system is starting up  
+2018-03-09 20:35:39 UTC postgresFATAL:  the database system is starting up  
+2018-03-09 20:35:40 UTC postgresFATAL:  the database system is starting up  
+2018-03-09 20:35:41 UTC postgresFATAL:  the database system is starting up  
+2018-03-09 20:35:42 UTC postgresFATAL:  the database system is starting up  
+2018-03-09 20:35:43 UTC postgresFATAL:  the database system is starting up  
+2018-03-09 20:35:44 UTC LOG:  startup process (PID 22) was terminated by signal 6: Aborted  
+2018-03-09 20:35:44 UTC LOG:  aborting startup due to startup process failure  
