@@ -39,4 +39,11 @@ location / {
     gzip_types      *;  
 }  
 
-##
+## SiteMinder Headers (TBD)
+What are SiteMinder Headers received?
+
+## Application Handling (TBD)
+How application handle the authentication and authorization?
+
+## Database Models (TBD)
+What are the related database tables?
