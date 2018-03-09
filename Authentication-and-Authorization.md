@@ -29,14 +29,14 @@ lowcarbonfuels.gov.bc.ca        142.34.241.30
     * api	http://prod-lowcarbonfuels.pathfinder.bcgov/api
 
 ## Nginx settings
-Only serve /, don't serve /api
-location / {
-    root   /tmp/app/dist;
-    index  index.html index.htm;
-    try_files $uri $uri/ /index.html;
-    gzip            on;
-    gzip_min_length 1000;
-    gzip_types      *;
-}
+Only serve /, don't serve /api  
+location / {  
+    root   /tmp/app/dist;  
+    index  index.html index.htm;  
+    try_files $uri $uri/ /index.html;  
+    gzip            on;  
+    gzip_min_length 1000;  
+    gzip_types      *;  
+}  
 
 ##
