@@ -53,9 +53,12 @@ Relogin the application to verify if the roll back is successful.
 ### oc command
 oc rollout undo dc/[deoployment config] --to-revision=[the release number]  
 If the --to-revision is not specified, system will roll back to previous successful release.
-### Comments
-When roll back backend release, be very careful if the release contains data model migrations. If it has, we require run the roll back process in dev environment first before apply the new release on prod. 
-Always take a full database baseline backup before apply the new release to prod.
+### Backend rollback
+The complexity of the backend rollback is caused by data migration. First of all, this type of rollback can be successfully done. But we need to pay additional attention when go through the process. The followings are recommended:
+* Make the migration more granular. It means better to have more migration files. Don't try to do complicated migrations within one migration file.
+* Try to reduce the dependencies between migration files or make it properly ordered. For example, adding the index on the column should be after addinbg the column
+* Practise the rollback process on dev first to make sure it can pass. Then start the production deployment.
+* Always take a full database baseline backup before apply the any new release to prod.
 
 
 
