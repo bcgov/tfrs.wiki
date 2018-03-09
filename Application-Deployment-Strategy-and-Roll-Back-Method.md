@@ -51,8 +51,10 @@ Choose the deployment and choose the previous release number
 Click the Roll Back button and choose "deployment strategy" option.
 Relogin the application to verify if the roll back is successful.
 ### oc command
-oc rollout undo dc/[deoployment config] --to-revision=[the release number]  
+* oc rollout undo dc/[deoployment config] --to-revision=[the release number]  
 If the --to-revision is not specified, system will roll back to previous successful release.
+* oc set triggers dc/[deoployment config] —auto
+During the roll back, the trigger is disabled, this command brings the trigger back so that if there is a image change, it still can be deployed.
 ### Backend rollback
 The complexity of the backend rollback is caused by data migration. First of all, this type of rollback can be successfully done and it is confirmed by a testing conducted on our dev environment. But we still need to pay additional attention when go through the process. The followings are recommended:
 * Make the migration more granular. It means better to have more migration files. Don't try to do complicated migrations within one migration file.
