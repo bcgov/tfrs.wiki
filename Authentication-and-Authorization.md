@@ -8,14 +8,14 @@ lowcarbonfuels.gov.bc.ca        142.34.241.30
 
 ## Reverse Proxy Settings
 * Dev:
-    * ProxyPass /  http://dev-lowcarbonfuels.pathfinder.bcgov/
-    * ProxyPassReverse / http://dev-lowcarbonfuels.pathfinder.bcgov/
+    * ProxyPass  http://dev-lowcarbonfuels.pathfinder.bcgov/
+    * ProxyPassReverse http://dev-lowcarbonfuels.pathfinder.bcgov/
 * Test:
-    * ProxyPass /  http://test-lowcarbonfuels.pathfinder.bcgov/
-    * ProxyPassReverse / http://test-lowcarbonfuels.pathfinder.bcgov/
+    * ProxyPass  http://test-lowcarbonfuels.pathfinder.bcgov/
+    * ProxyPassReverse  http://test-lowcarbonfuels.pathfinder.bcgov/
 * Prod:
-    * ProxyPass /  http://lowcarbonfuels.pathfinder.bcgov/
-    * ProxyPassReverse / http://lowcarbonfuels.pathfinder.bcgov/
+    * ProxyPass  http://lowcarbonfuels.pathfinder.bcgov/
+    * ProxyPassReverse  http://lowcarbonfuels.pathfinder.bcgov/
 
 ## Openshift Routes
 * Dev:
