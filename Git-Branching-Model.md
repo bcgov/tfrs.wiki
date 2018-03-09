@@ -3,14 +3,19 @@
 ## Description  
 The documentation introduces the Git branching model used by TFRS team to manage the development code.  
 
-## Git Branching  
-* Master branch  
-    - Master branch is the main branch all other branches are created from. TFRS pipeline operations are based on the master branch.  
+## Git Branching 
 * Feature Branch  
-    - Each developer creates the feature branch when starts to work on a new functionality.  
+    - Each developer creates the feature branch from develop branch when starts to work on a new functionality.  
     - Feature branch is short lived branch. Once the feature is developed, tested and merged to master, it should be removed from Git repository
     - Unit test should be always to run on feature branch before raised the pull request to merge to master.
-    - Before pull request is merged to master, code review should have been done.
+    - Before pull request is merged to develop, code review should have been done.
+* Develop Branch
+    - All feature branches are from develop branch and end with it. 
+    - The code changes on develop branch need to be merged to master when reach a milestone.
+    - Full set of tests will run against develop branch on develop pipeline
+* Master branch  
+    - Develop branch is merged to master branch periodically. TFRS master pipeline operations are based on the master branch.  
+
 
 ## Release Naming Conversion (TBD)
 * May refer to https://www.drupal.org/node/1015226  
