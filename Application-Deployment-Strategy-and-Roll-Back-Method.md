@@ -1,5 +1,3 @@
-After application goes live production. A back out plan should be in place in case of new deployment failed for any reason and application should be restored to previous release.
-
 ## Openshift Platform deployment strategy
 * Rolling Strategy
     * When you want to take no downtime during an application update.  
@@ -8,8 +6,9 @@ After application goes live production. A back out plan should be in place in ca
     * When you must run migrations or other data transformations before your new code starts.
     * When you do not support having new and old versions of your application code running at the same time.
     * When you want to use a RWO volume, which is not supported being shared between multiple replicas.
+* TFRS chooses Recreate Strategy and add the Python data model migrations in the mid lifecycle hook.
 
-## Things to consider
+## Things to consider for the deployment method
 ### N-1 Compatibility
 Each release is backward compatible with previous release. It means two release can run at same time without any damages to the system.
 * Release/Feature flag
@@ -42,4 +41,23 @@ Each release is backward compatible with previous release. It means two release 
 * Watch the B version to make sure it works as expected. Then update the weight to service B to 100 and lower the weight of service A to 0.
 * Finally remove service A from route and shutdown A pods.
 note: one Route can use 2 services, one service uses pods of current running version which is A version, the other service uses pods of new release which is B version. Give weights on the two services.
+### TFRS option for the deployment method
+TFRS chooses simple recreate strategy with N-1 Compatibility and a feature flag function (not implemented yet). When the the feature flag is turned off, the new added features will not to be rolled out. They are rolled out only when the feature flag is turned on.
+
+## Frontend/Backend deployment rollback
+When frontend deployment needs to be rolled back we can choose Openshift Console to roll back the release or use oc command line
+### Openshift Console
+Choose the deployment and choose the previous release number
+Click the Roll Back button and choose "deployment strategy" option.
+Relogin the application to verify if the roll back is successful.
+### oc command
+oc rollout undo dc/[deoployment config] --to-revision=[the release number]  
+If the --to-revision is not specified, system will roll back to previous successful release.
+### Comments
+When roll back backend release, be very careful if the release contains data model migrations. If it has, we require run the roll back process in dev environment first before apply the new release on prod. 
+Always take a full database baseline backup before apply the new release to prod.
+
+
+
+
 
