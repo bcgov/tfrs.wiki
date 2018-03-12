@@ -57,11 +57,8 @@ location / {
     * Smgov-Useremail “First.Last@gmail.com";
     * Smgov-UserDisplayName “First Last";
 
-## Application Handling (TBD)
-How application handle the authentication and authorization?
-* Authentication.py
-
-
+## Application Handling
+Here is [Authentication handling](https://github.com/bcgov/tfrs/blob/develop/docs/system/auth.md)
 
 ## Database Models (TBD)
 What are the related database tables?
