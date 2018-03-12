@@ -2,9 +2,9 @@
 Each of team members have three BCeID users on BCeID Test server. Each user is mapped to a different role.
 
 ## DNS Settings
-dev.lowcarbonfuels.gov.bc.ca    142.34.241.25
-test.lowcarbonfuels.gov.bc.ca   142.34.241.29
-lowcarbonfuels.gov.bc.ca        142.34.241.30
+* dev.lowcarbonfuels.gov.bc.ca    142.34.241.25
+* test.lowcarbonfuels.gov.bc.ca   142.34.241.29
+* lowcarbonfuels.gov.bc.ca        142.34.241.30
 
 ## Reverse Proxy Settings
 * Dev:
