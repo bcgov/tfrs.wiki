@@ -39,11 +39,29 @@ location / {
     gzip_types      *;  
 }  
 
-## SiteMinder Headers (TBD)
-What are SiteMinder Headers received?
+## SiteMinder Headers
+* location /api
+    * Sm-UniversalId "[idir or bceid name]";
+    * Smgov-Userguid "1111-306c-4b0c-a614-11111";
+    * Sm-Authdirname "IDIR";
+    * Smgov-USERTYPE "Internal";
+    * Smgov-Useremail "first.last@gov.bc.ca";
+    * Smgov-UserDisplayName "first, last CSNR:EX";
+
+* location /api-business
+    * Sm-UniversalId "[idir or bceid name]";
+    * Smgov-Userguid “343-aa81-47d9-90a1-4333333";
+    * Smgov-BusinessLegalName "TFRS Biz Test";
+    * Smauth-Businesslegalname "TFRS Biz Test";
+    * Smgov-Businessguid “45355-345c-4c8f-996e-55555";
+    * Smgov-Useremail “First.Last@gmail.com";
+    * Smgov-UserDisplayName “First Last";
 
 ## Application Handling (TBD)
 How application handle the authentication and authorization?
+* Authentication.py
+
+
 
 ## Database Models (TBD)
 What are the related database tables?
