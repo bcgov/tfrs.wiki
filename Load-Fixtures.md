@@ -23,5 +23,5 @@ $ python manage.py loaddata credit_trade_statuses credit_trade_types organizatio
 **Load test data fixtures**
 
 ```
-$ python manage.py loaddata organization_balance_gov test_credit_trades test_organization_fuel_suppliers test_organization_balances test_users
+$ python manage.py loaddata organization_balance_gov test_credit_trades test_organization_balances test_users
 ```
