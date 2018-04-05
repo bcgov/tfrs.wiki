@@ -1,0 +1,26 @@
+**On postgres**
+
+```
+DROP SCHEMA public CASCADE;
+CREATE SCHEMA public;
+
+GRANT ALL ON SCHEMA public TO postgres;
+GRANT ALL ON SCHEMA public TO public;
+```
+
+**On the server**
+
+```
+$ python manage.py migrate
+```
+
+**Load data**
+
+```
+$ python manage.py loaddata credit_trade_statuses credit_trade_types organization_actions_types organization_government organization_statuses organization_types organization_fuel_suppliers
+```
+
+
+```
+$ python manage.py loaddata organization_balance_gov test_credit_trades test_organization_fuel_suppliers test_organization_balances test_users
+```
