@@ -34,15 +34,14 @@ PostgreSQL maintains write ahead logs (WAL) in the pg_xlog directory. The logs r
         * open and change wal_level=archive
         * open and change archive_mode=on
         * open and change max_wal_senders=3
-        * open and change log_min_duration_statement=30000
-        * open and change archive_command='test ! -f /postgresql-backup/walbackup/%f && cp %p /postgresql-backup/walbackup/%f'
+        * open and change archive_command='test ! -f /postgresql-backup/walbackup/[env]/%f && cp %p /postgresql-backup/walbackup/[env]/%f'
     * Scale master down to 0, wait 10 seconds and scale it up to 1. Make sure /var/lib/pgsql/data/usrdata/pg_xlog contains log files.
     * run "psql tfrs" command to connect to database
         * run "SELECT pg_start_backup('[backup-datetime]')"
-        * outside of psql env, run the command "cd /var/lib/pgsql/data; tar -cvf userdata /postgresql-backup/basebackup/tfrs-[datatime].tar"
+        * open another terminal (don't quit pgsql session) to run the command "cd /var/lib/pgsql/data; tar --ignore-failed-read -cf userdata /postgresql-backup/basebackup/[env]/tfrs-[env]-[datatime].tar"
         * run "SELECT pg_stop_backup()"
-    * Make sure /postgresql-backup/basebackup having the base backup tar file
-    * Make sure /postgresql-backup/walbackup having the logs files transferred from [pgdatahome]/pg_xlog folder.
+    * Make sure /postgresql-backup/basebackup/[env] having the base backup tar file
+    * Make sure /postgresql-backup/walbackup/[env] having the logs files transferred from [pgdatahome]/pg_xlog folder.
 ### Point-in-Time Recovery (PITR)
 The recovery has two steps including base backup restore and applying WAL log files.
 * Base backup restore
