@@ -14,12 +14,13 @@ GRANT ALL ON SCHEMA public TO public;
 $ python manage.py migrate
 ```
 
-**Load data**
+**Load core fixtures**
 
 ```
 $ python manage.py loaddata credit_trade_statuses credit_trade_types organization_actions_types organization_government organization_statuses organization_types organization_fuel_suppliers
 ```
 
+**Load test data fixtures**
 
 ```
 $ python manage.py loaddata organization_balance_gov test_credit_trades test_organization_fuel_suppliers test_organization_balances test_users
