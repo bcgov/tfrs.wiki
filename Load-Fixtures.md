@@ -29,5 +29,18 @@ $ python manage.py loaddata credit_trade_statuses credit_trade_types organizatio
 **Load test data fixtures**
 
 ```
-$ python manage.py loaddata organization_balance_gov test_credit_trades test_organization_balances test_users
+$ python manage.py loaddata organization_balance_gov test_credit_trades test_organization_balances
+```
+
+**Load our tfrs users fixtures**   
+upload the test_tfrs_users.json to the server pod under .../api/fixtures folder, the file only contains tfrs users  
+
+```
+$ python manage.py loaddata test_tfrs_users
+```
+
+**Load test users fixtures**
+
+```
+$ python manage.py loaddata test_users
 ```
