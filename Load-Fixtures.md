@@ -1,5 +1,7 @@
 **Veirfy if need to scale down the tfrs pod**
 
+**Veirfy if need to turn off archive mode on Postgresql**
+
 **On postgres**
 
 ```
