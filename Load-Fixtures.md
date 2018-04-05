@@ -2,6 +2,8 @@
 
 **Veirfy if need to turn off archive mode on Postgresql**
 
+**Veirfy if need to run tfrs pipeline to checkout new code**
+
 **On postgres**
 
 ```
