@@ -39,8 +39,8 @@ upload the test_tfrs_users.json to the server pod under .../api/fixtures folder,
 $ python manage.py loaddata test_tfrs_users
 ```
 
-**Load test users fixtures**
-
+**Load test users fixtures**  
+Note: the pk is set to null, so the id fields will be added automatically by incremental order
 ```
 $ python manage.py loaddata test_users
 ```
