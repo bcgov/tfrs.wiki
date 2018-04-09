@@ -38,7 +38,7 @@ PostgreSQL maintains write ahead logs (WAL) in the pg_xlog directory. The logs r
     * Scale master down to 0, wait 10 seconds and scale it up to 1. Make sure /var/lib/pgsql/data/userdata/pg_xlog contains log files.
     * run "psql tfrs" command to connect to database
         * run "SELECT pg_start_backup('[backup-datetime]')"
-        * open another terminal (don't quit pgsql session) to run the command "cd /var/lib/pgsql/data; tar --ignore-failed-read -cf userdata /postgresql-backup/basebackup/[env]/tfrs-[env]-[datatime].tar"
+        * open another terminal (don't quit pgsql session) to run the command "cd /var/lib/pgsql/data; tar --ignore-failed-read -cf /postgresql-backup/basebackup/[env]/tfrs-[env]-[datatime].tar userdata"
         * run "SELECT pg_stop_backup()"
     * Make sure /postgresql-backup/basebackup/[env] having the base backup tar file
     * Make sure /postgresql-backup/walbackup/[env] having the logs files transferred from [pgdatahome]/pg_xlog folder.
