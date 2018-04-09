@@ -18,18 +18,18 @@ $ python manage.py migrate
 
 ### Load 1: core fixtures
 ```
-$ python manage.py loaddata credit_trade_statuses credit_trade_types organization_actions_types organization_government organization_statuses organization_types organization_fuel_suppliers
+$ python manage.py loaddata credit_trade_statuses credit_trade_types organization_actions_types organization_government organization_statuses organization_types organization_fuel_suppliers organization_balance_gov
 ```
 
-### Load 2: test data fixtures
-```
-$ python manage.py loaddata organization_balance_gov test_credit_trades test_organization_balances
-```
-
-### Load 3: our tfrs users fixtures 
+### Load 2: our tfrs users fixtures 
 Note: upload the test_tfrs_users.json to the server pod under .../api/fixtures folder, the file only contains tfrs users and it isn't in Git repo  
 ```
 $ python manage.py loaddata test_tfrs_users
+```
+
+### Load 3: test data fixtures
+```
+$ python manage.py loaddata test_credit_trades test_organization_balances
 ```
 
 ### Load 4: test users fixtures
@@ -42,7 +42,7 @@ $ python manage.py loaddata test_users
 Run Load 1, 2, 3 and 4
 
 ## Test
-Run Load 1, 2, 3 and 4
+Run Load 1 and 2 only
 
 ## Prod
-Run Load 1 only
+Run Load 1 and 2 only
