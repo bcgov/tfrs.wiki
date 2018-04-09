@@ -40,24 +40,18 @@ PostgreSQL maintains write ahead logs (WAL) in the pg_xlog directory. The logs r
         * run "SELECT pg_start_backup('[backup-datetime]')"
         * open another terminal (don't quit pgsql session) to run the command "cd /var/lib/pgsql/data; tar --ignore-failed-read -cf /postgresql-backup/basebackup/[env]/tfrs-[env]-[datatime].tar userdata"
         * run "SELECT pg_stop_backup()"
-    * Make sure /postgresql-backup/basebackup/[env] having the base backup tar file
-        * for example:
-```
--rw-------. 1 1000230000 root 16777216 Apr  9 21:56 000000010000000000000006
--rw-------. 1 1000230000 root      299 Apr  9 21:56 000000010000000000000006.00000028.backup
--rw-------. 1 1000230000 root 16777216 Apr  9 21:56 000000010000000000000007
--rw-------. 1 1000230000 root 16777216 Apr  9 21:51 000000010000000000000008
-```
-    * Make sure /postgresql-backup/walbackup/[env] having the logs files transferred from [pgdatahome]/pg_xlog folder.
-        * for example:
-```
--rw-------. 1 1000230000 2178 16777216 Apr  9 21:46 000000010000000000000002
--rw-------. 1 1000230000 2178 16777216 Apr  9 21:47 000000010000000000000003
--rw-------. 1 1000230000 2178 16777216 Apr  9 21:47 000000010000000000000004
--rw-------. 1 1000230000 2178 16777216 Apr  9 21:51 000000010000000000000005
--rw-------. 1 1000230000 2178 16777216 Apr  9 21:56 000000010000000000000006
--rw-------. 1 1000230000 2178      299 Apr  9 21:56 000000010000000000000006.00000028.backup
-```  
+    * Make sure /postgresql-backup/basebackup/[env] having the base backup tar file, for example:  
+-rw-------. 1 1000230000 root 16777216 Apr  9 21:56 000000010000000000000006  
+-rw-------. 1 1000230000 root      299 Apr  9 21:56 000000010000000000000006.00000028.backup  
+-rw-------. 1 1000230000 root 16777216 Apr  9 21:56 000000010000000000000007  
+-rw-------. 1 1000230000 root 16777216 Apr  9 21:51 000000010000000000000008  
+    * Make sure /postgresql-backup/walbackup/[env] having the logs files transferred from [pgdatahome]/pg_xlog folder, for example:  
+-rw-------. 1 1000230000 2178 16777216 Apr  9 21:46 000000010000000000000002  
+-rw-------. 1 1000230000 2178 16777216 Apr  9 21:47 000000010000000000000003  
+-rw-------. 1 1000230000 2178 16777216 Apr  9 21:47 000000010000000000000004  
+-rw-------. 1 1000230000 2178 16777216 Apr  9 21:51 000000010000000000000005  
+-rw-------. 1 1000230000 2178 16777216 Apr  9 21:56 000000010000000000000006  
+-rw-------. 1 1000230000 2178      299 Apr  9 21:56 000000010000000000000006.00000028.backup  
 
 ### Point-in-Time Recovery (PITR)
 The recovery has two steps including base backup restore and applying WAL log files.
