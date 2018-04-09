@@ -18,7 +18,7 @@ Postgresql provides various backup and restore options. After exploring all of t
 ### Backup on master
 * Scale dc/tfrs down to zero
 * Login master
-    * Run command "pg_dump tfrs | gzip > /postgresql-backup/SQLDump/tfrs-[DateTime].gz"
+    * Run command "pg_dump tfrs | gzip > /postgresql-backup/SQLDump/test/tfrs-[DateTime].gz"
 ### Recover on standby
 * Login standby
     * Run "psql -c drop database tfrs" to remove the existing tfrs database on standby server
