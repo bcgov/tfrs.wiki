@@ -13,20 +13,23 @@ The documentation introduces the Git branching model used by TFRS team to manage
     - All feature branches are from develop branch and end with it. 
     - The code changes on develop branch need to be merged to master when reach a milestone.
     - Full set of tests will run against develop branch on develop pipeline
+    - develop branch is deployed on dev
 * Master branch  
     - Develop branch is merged to master branch periodically. TFRS master pipeline operations are based on the master branch.  
+    - master branch is deployed on test and prod
 
 
 ## Release Naming Conversion (TBD)
 * May refer to https://www.drupal.org/node/1015226  
 
-## Future Consideration
-* Release Branch
-    - Release branch is created from master when the project is basically ready to release.
-    - The goal of having release branch is to allow developers continue to develop their features and still able to merge to master.
-    - A new pipeline is created to checkout/build/deploy to test and prod environment. Bug fixes on release branch need to be merged to master once release branched is published to prod officially.
+## Release v0.1.0
+    - Develop branch is merged to master at Apr 17, 2018
+    - Release v0.1.0 is branched from develop at same time
+    - Develop branch is deployed on dev before merging to master and passed the test
+    - Master branch is deployed on test and prod after the merging
+    - All defect fixes for the release will be based on the release branch
+    - The defect fixes on release branch will be merged to master and deployed on test and further prod. Once they are on prod, a PR needs to be raised to merge them to develop in order to carry the changes forward.
+    - The features belong to next release can be merged to develop branch after the release v0.1.0 branch created
     - Release branches are long lived branches and kept for release history
-
-TFRS project is still at early development stage. If need to use release branch is still under discussion.
 
 
