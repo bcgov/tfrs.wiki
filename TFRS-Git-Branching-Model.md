@@ -29,11 +29,5 @@ The documentation introduces the Git branching model used by TFRS team to manage
 ## Release v0.1.0
     - Develop branch is merged to master at Apr 17, 2018
     - Release v0.1.0 is branched from develop at same time
-    - Develop branch is deployed on dev before merging to master and passed the test
-    - Master branch is deployed on test and prod after the merging
-    - All defect fixes for the release will be based on the release branch
-    - The defect fixes on release branch will be merged to master and deployed on test and further prod. Once they are on prod, a PR needs to be raised to merge them to develop in order to carry the changes forward.
-    - The features belong to next release can be merged to develop branch after the release v0.1.0 branch created
-    - Release branches are long lived branches and kept for release history
 
 
