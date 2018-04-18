@@ -26,9 +26,6 @@ The documentation introduces the Git branching model used by TFRS team to manage
     - Unit test should always run on feature branch on developer's local environment before being merged to develop.
     - Before merging to develop, code review should have been conducted.
 
-## Release Naming Conversion (TBD)
-* May refer to https://www.drupal.org/node/1015226  
-
 ## Release v0.1.0
     - Develop branch is merged to master at Apr 17, 2018
     - Release v0.1.0 is branched from develop at same time
