@@ -1,6 +1,6 @@
 
 ## Description  
-The documentation introduces the Git branching model used by TFRS team to manage the development code.  
+The documentation introduces the Git branching model used by TFRS team to manage development and deployment.  
 
 ## Git Branching 
 * Master Branch
