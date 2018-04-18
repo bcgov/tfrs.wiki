@@ -32,3 +32,6 @@ The documentation introduces the Git branching model used by TFRS team to manage
 ## Release Tracking Documentation
 https://github.com/bcgov/tfrs-docs/tree/master/release-tracking
 
+## Referenced Material
+http://nvie.com/posts/a-successful-git-branching-model/
+
