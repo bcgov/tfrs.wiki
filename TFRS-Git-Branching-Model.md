@@ -1,4 +1,3 @@
-# TFRS Git Branching Model  
 
 ## Description  
 The documentation introduces the Git branching model used by TFRS team to manage the development code.  
