@@ -29,4 +29,6 @@ The documentation introduces the Git branching model used by TFRS team to manage
     - Develop branch is merged to master at Apr 17, 2018
     - Release v0.1.0 is branched from develop at same time
 
+## Release Tracking Documentation
+https://github.com/bcgov/tfrs-docs/tree/master/release-tracking
 
