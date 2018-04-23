@@ -62,7 +62,7 @@ The recovery has two steps including base backup restore and applying WAL log fi
         * restore the basebackup to current folder by running command "tar -xvf /postgresql-backup/basebackup/tfrs-[datatime].tar ."
         * remove all files in userdata/pg_xlog folder but keep the archive_status folder
         * if the master folder [pgdatahome]/pg_xlog contains log files, copy them to /postgresql-backup and then copy them to here. This way, we can have the up to date transaction logs which didn't get a chance to be archived.
-* Applying log files on top of base backup
+* Apply log files on top of base backup
     * still on the debug pod "debug dc/postgresql-standby"
         * create a file called recovery.conf under [pgdatahome] folder. 
              * the file contains one line "restore_command='cp /postgresql-backup/walbackup/%f %p'". The command will copy all archived transaction logs over to [pgdatahome]/pg_xlog folder.
@@ -85,10 +85,6 @@ After the standby database has been recovered from master database. Here are the
 * Scale up dc/tfrs to 1 
 * At this point, the standby database has been created from backup. It is ready to be connected by TFRS backend.
 * Test login to make sure you can see the up to date credit trades.
-# Referenced Material
-* https://www.postgresql.org/docs/9.5/static/backup.html
-* https://www.youtube.com/watch?v=WZps_MYYvV8
-* https://www.youtube.com/watch?v=-3gs-akUg-g
 # File System Level Backup 
 This is the third option of backup. It backups the entire file system which is [pgdatahome]
 * Run rsync while * database is running
@@ -108,3 +104,7 @@ Note, this option hasn't been tested a the time of writing this document.
 2018-03-09 20:35:43 UTC postgresFATAL:  the database system is starting up  
 2018-03-09 20:35:44 UTC LOG:  startup process (PID 22) was terminated by signal 6: Aborted  
 2018-03-09 20:35:44 UTC LOG:  aborting startup due to startup process failure  
+# Referenced Material
+* https://www.postgresql.org/docs/9.5/static/backup.html
+* https://www.youtube.com/watch?v=WZps_MYYvV8
+* https://www.youtube.com/watch?v=-3gs-akUg-g
