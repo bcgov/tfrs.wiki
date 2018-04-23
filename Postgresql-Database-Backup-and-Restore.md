@@ -2,7 +2,7 @@
 Postgresql provides various backup and restore options. After exploring all of them, we choose the following two solutions for TFRS project:
 * SQL Dump backup and restore
 * Continuous Archiving and Point-in-Time Recovery (PITR)
-## Common domain names for both solutions
+### Common domain names for both solutions
 * master postgresql is the pod of dc\postgresql
 * standby postgresql is the pod of dc\postgresql-standby
 * [pgdatahome] is /var/lib/pgsql/data/userdata
@@ -73,7 +73,7 @@ The recovery has two steps including base backup restore and applying WAL log fi
     * verify the [pgdatahome]/postgresql.conf is renamed to be [pgdatahome]/postgresql.done
     * check if there are errors under /var/lib/pgsql/data/userdata/pg_log
     * rsh to the standby, connect to tfrs database and verify if the credit_trade table has the up to date records as the original one
-# Switch TFRS to use standby database
+## Switch TFRS to use standby database
 After the standby database has been recovered from master database. Here are the steps to have the standby database in working order with tfrs backend application:
 * Scale down dc/tfrs to 0 (this should be done already)
 * Scale down master to 0 (this should be done already)
