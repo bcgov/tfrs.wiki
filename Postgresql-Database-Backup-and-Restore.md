@@ -18,7 +18,7 @@ Postgresql provides various backup and restore options. After exploring all of t
 ### Backup on master
 * Scale dc/tfrs down to zero
 * Login master
-    * Run command "pg_dump tfrs | gzip > /postgresql-backup/SQLDump/test/tfrs-[DateTime].gz"
+    * Run command "pg_dump tfrs | gzip > /postgresql-backup/SQLDump/[env]/tfrs-[DateTime].gz"
 ### Recover on standby
 * Login standby
     * Run "psql -c drop database tfrs" to remove the existing tfrs database on standby server
@@ -59,7 +59,7 @@ The recovery has two steps including base backup restore and applying WAL log fi
     * scale down both master and slave to 0
     * run "debug dc/postgresql-standby"
         * cd to /var/lib/pgsql/data and remove the directory userdata
-        * restore the basebackup to current folder by running command "tar -xvf /postgresql-backup/basebackup/tfrs-<datatime>.tar ."
+        * restore the basebackup to current folder by running command "tar -xvf /postgresql-backup/basebackup/tfrs-[datatime].tar ."
         * remove all files in userdata/pg_xlog folder but keep the archive_status folder
         * if the master folder [pgdatahome]/pg_xlog contains log files, copy them to /postgresql-backup and then copy them to here. This way, we can have the up to date transaction logs which didn't get a chance to be archived.
 * Applying log files on top of base backup
