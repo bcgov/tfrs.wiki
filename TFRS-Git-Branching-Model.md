@@ -18,7 +18,6 @@ The documentation introduces the Git branching model used by TFRS team to manage
     - After the release branch is created, all defect fixes for the release will be committed to it. Meanwhile, the features belong to next release can start to be merged to develop branch.
     - The defect fixes on the release branch need to be merged to master branch in order to deploy on test and prod. Once the fixes are on prod, they need to be merged to develop branch in order to bring them forward otherwise the changes will be lost.
     - Release branch is long lived branch in order to keep the history.
-    - Only release branch is allowed to merge to master.
 * Feature Branch  
     - Each developer creates the feature branch from develop branch when start to work on a new functionality.  
     - Feature branch is short lived branch. Once the feature is developed, tested and merged to develop branch, it should be removed from Git repository.
