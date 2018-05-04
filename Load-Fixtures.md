@@ -18,7 +18,8 @@ $ python manage.py migrate
 
 ### Load 1: core fixtures
 ```
-$ python manage.py loaddata credit_trade_statuses credit_trade_types organization_actions_types organization_government organization_statuses organization_types organization_fuel_suppliers organization_balance_gov credittradezeroreason compliance_periods organization_vancouver_island_propane_services
+$ python manage.py loaddata credit_trade_statuses credit_trade_types organization_actions_types organization_government organization_statuses organization_types organization_fuel_suppliers organization_balance_gov credittradezeroreason compliance_periods 
+$ python manage.py loaddata organization_vancouver_island_propane_services
 ```
 
 ### Load 2: our tfrs users fixtures 
