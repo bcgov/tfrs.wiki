@@ -8,14 +8,23 @@
 ## Create storage
 * Create postgresql-staging-cns storage
 
+## Bring down the postgresql database
+
 ## Create DC/postgresql-staging
 * Create DC/postgresql-staging and mountpostgresql-backup-cns to it
+* Use the secret tfrs-postgresql-staging for environment variable
 
 ## Copy the prod SQL Dump file to staging 
 * oc rsync [local drive] [pod name]:[path to the dump file] 
 
-## run following command to restore staging database from prod dump file
-DROP SCHEMA public CASCADE;
-CREATE SCHEMA public;
-GRANT ALL ON SCHEMA public TO postgres;
-GRANT ALL ON SCHEMA public TO public;
+## Run following command to restore staging database from prod dump file
+* psql tfrs
+* #DROP SCHEMA public CASCADE;
+* #CREATE SCHEMA public;
+* #GRANT ALL ON SCHEMA public TO postgres;
+* #GRANT ALL ON SCHEMA public TO public;
+* quit psql
+* pg_dump tfrs | gzip > /postgresql-backup/SQLDump/prod/tfrs-[DateTime].gz'
+
+## Update the selector of postgresql service to choose postgresql-staging
+
