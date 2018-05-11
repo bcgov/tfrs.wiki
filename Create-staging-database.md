@@ -1,7 +1,9 @@
+# On Prod
 ## Backup prod database
 * SQL Dump to backup prod postgresql database: run command "pg_dump tfrs | gzip > /postgresql-backup/SQLDump/prod/tfrs-[DateTime].gz"
 * Copy the above database dump to local drive "oc rsync [pod name]:[path to the dump file] [local drive]"
 
+# On Test
 ## Create the secret for staging database on test
 * Create secret tfrs-postgresql-staging which contains same content as prod secret tfrs-postgresql
 
