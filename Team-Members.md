@@ -6,10 +6,12 @@
 |**Scrum Master**| [Matthew Hall](https://devopspathfinder.slack.com/messages/@matthewhall78/)|
 |**Subject Matter Experts**| Jordan Kummerfield|
 |**UX Researcher**| [Brian Finn](https://devopspathfinder.slack.com/messages/@brianf) |
-|**UX Designer**| [tbd](https://devopspathfinder.slack.com/messages/C4J9ST4F3) |
 |**DevOps Specialist**|[Kuan Fan](https://devopspathfinder.slack.com/messages/@kuan)|
-|**Front End Developer**| [Raj Persram](https://devopspathfinder.slack.com/messages/@raj/) |
-|**Full Stack Developer**| [Daine Trinidad](https://devopspathfinder.slack.com/messages/@daine) |
+|**UX Designer**| [Raj Persram](https://devopspathfinder.slack.com/messages/@raj/) |
+|**Full Stack Developer**| [Richard Tan](https://devopspathfinder.slack.com/messages/@richard) |
+|**Full Stack Developer**| [Robert Johnstone](https://devopspathfinder.slack.com/messages/) | *NEW
+|**Full Stack Developer**| [Julian Subda](https://devopspathfinder.slack.com/messages/) | *NEW
+|**Full Stack Developer**| [Daine Trinidad](https://devopspathfinder.slack.com/messages/@daine) | (on leave)
 |**Community Contribution**|[Ryan McCue - Back End Dev](https://devopspathfinder.slack.com/messages/@rymccue/)|  
 ||[Shea Phillips - DevOps](https://devopspathfinder.slack.com/messages/@sheaphillips/)|  
 ||[George Walker - DevOps & Back End Dev](https://devopspathfinder.slack.com/messages/@gwalker/)|  
@@ -23,5 +25,5 @@
 | --- | --- |
 |**Program Director**| Michael Rensing|
 |**Branch Executive Director**| Dan Green|
-|**Senior Business Portfolio Manager**| Catherine Chernoff|
+|**A/Director, Agile and Digital Services**| Catherine Chernoff|
 |**Natural Resource Sector CIO**| Denise Rossander|
