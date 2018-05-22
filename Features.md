@@ -1,3 +1,6 @@
+# Available Features
+[See Github Releases](https://github.com/bcgov/tfrs/releases)
+
 # New Features Planned
 | **Milestone** | **Features** | **Status** | **Release** | **Scheduled** |
 | --- | --- | --- | --- | --- |
@@ -18,9 +21,6 @@
 | |A Government Director can provide a decision on PVR transactions | backlog | v0.4.x | Oct 2018|
 | **Secure Document Upload** |multiple|backlog|v1.x.x|Date tbd|
 | **User Management Overhaul** |multiple|backlog|v1.x.x|Date tbd|
-
-# Available Features
-[See Github Releases](https://github.com/bcgov/tfrs/releases)
 
 # Feature Buckets
 ## [[Transactions]] 
