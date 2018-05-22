@@ -1,8 +1,6 @@
 # New Features Planned
 | **Milestone** | **Features** | **Status** | **Release** | **Scheduled** |
 | --- | --- | --- | --- | --- |
-| **Feature Name** |||||
-| |<description: > | <Sprint Status: backlog/sprint backlog/in progress/done> | <target-version: > | <timeframe: > |
 | **Balances and Transactions Available to Company** |||||
 | |A company can view the list of their transactions | done | v0.2.0 | June 2018 |
 | |A company can view the transaction details | done | v0.2.0 | June 2018 |
