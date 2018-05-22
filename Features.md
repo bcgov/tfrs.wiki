@@ -1,49 +1,37 @@
-# Feature Availability
+# New Features Planned
 | **Milestone** | **Features** | **Status** | **Release** | **Scheduled** |
 | --- | --- | --- | --- | --- |
-| **User Management and Roles** ||||
-| |enable Siteminder login through dev.lowcarbonfuels.gov.bc.ca | In Progress | v0.0.3-Alpha | Dec 2017 |
-| |User authorization| Planned | v0.0.4-Alpha | Jan 2018 |
-|| Manage the user accounts | Planned |MVP| Feb 2018 |
-| |BCeID User (Fuel Supplier) can add Contacts | Planned | v0.0.4-Alpha | Jan 2018 |
-|| Verify Company and Address through NRS Client Service API | Planned | v1.x | Aug 2018 |
-| |Implement Authorization (WebADE) | Planned | v1.x | Aug 2018 |
-|||||
-| **Credit Transactions** ||||
-| |Government user can add validated or awarded credits | In Progress | v0.0.3-alpha| Dec 2017 |  
-| |View Fuel Supplier and Government User Dashboard  | Planned | v0.0.4-Alpha| Jan 2018|  
-| |Fuel Supplier can create, save, edit, view, propose, accept, rescind or reject a credit transfer  | In Progress | v0.0.3-Alpha| Dec 2017 |  
-| |Government Director can approve or reject a transfer | In Progress | v0.0.3-Alpha| Dec 2017 |
-|||||
-| **Subscription and Notifications for Credit Transfers** ||||
-|| All users can subscribe to an receive notifications | Planned | v1.x| Aug 2018|
-| |Fuel Supplier can post an advertisement for a desired transfer | Planned | v1.x| Aug 2018 |
-|||||
-| **COMPLETED** ||||
-| **front end prototype and Scope of Project** ||||
-| |Credit Transfer User Interface Demo v0.2 |Completed| Prototype | Aug 2017 |
-| |Developer Tools for Bulk Loading of Test Data | Completed | Prototype | Aug 2017 |
-| |Creating Test Data and Help Text | Completed | Prototype | Aug 2017 |
-| **Regenerate Back-End Code and API, plus code refactoring** ||||
-| |REST API v0.2 | Completed | Prototype | Aug 2017 |
-| |Credit Transfer Database v0.2 | Completed | Prototype | Aug 2017 |
-| |See Prototype User Interface through http://dev.lowcarbonfuels.gov.bc.ca | Complete | Prototype | May 2017 |
-| |REST API v0.1 | Complete | Prototype | April 2017 |
-| |Credit Transfer Database v0.1 | Complete | Prototype | April 2017 |
-| |Automated Deployment Pipeline | Complete | Prototype | April 2017 |
-| |Automated Integration Testing | Complete | Prototype | April 2017 |
-| |Credit Transfer User Interface Demo v0.1 | Complete | Prototype | April 2017 |
-| |Developer Tools for Automated Django Code Generation | Complete | Prototype | April 2017 |
+| **Feature Name** |||||
+| |<description: > | <Sprint Status: backlog/sprint backlog/in progress/done> | <target-version: > | <timeframe: > |
+| **Balances and Transactions Available to Company** |||||
+| |A company can view the list of their transactions | done | v0.2.0 | June 2018 |
+| |A company can view the transaction details | done | v0.2.0 | June 2018 |
+| |A company can view their low carbon fuel credit balance | done | v0.2.0 | June 2018 |
+| **Companys can complete Credit Transfers** |||||
+| |A company can submit and sign off on a credit transfer proposal | done | v0.3.0 | July 2018 |
+| |A company can accept and sign off on a credit transfer proposal that was submitted to them | done | v0.3.0 | July 2018 |
+| |A company can rescind a previously submitted or accepted credit transfer proposal | done | v0.3.0 | July 2018 |
+| |A government analyst can provide recommendation for decision to approve a credit transfer proposal | backlog | v0.3.x | Aug 2018 |
+| |A Government Director can approve or decline a credit transfer proposal | backlog | v0.3.x | Aug 2018 |
+| |A Government Director can approve or decline a credit transfer proposal | backlog | v0.3.x | Aug 2018 |
+| |System can separately track cancelled, rescinded and refused credit transfer proposals | backlog | v0.3.x | Aug 2018 |
+| **Automated Approval Process for Part 3 Awards, Validations and Reductions (PVR) transactions** |||||
+| |A Government Analyst can provide a recommendation for a decision on PVR transactions | backlog | v0.4.x | Oct 2018|
+| |A Government Director can provide a decision on PVR transactions | backlog | v0.4.x | Oct 2018|
+| **Secure Document Upload** |multiple|backlog|v1.x.x|Date tbd|
+| **User Management Overhaul** |multiple|backlog|v1.x.x|Date tbd|
 
-# Feature Descriptions
+# Available Features
+[See Github Releases](https://github.com/bcgov/tfrs/releases)
+
+# Feature Buckets
 ## [[Transactions]] 
-> Enables carbon credits transfers between Fuel Suppliers to be proposed, authorized, and approved. Also enables credits to be awarded by the Government to the Fuel Suppliers
-## [[Advertisements]]
-> Fuel Suppliers can use this features to post an opportunities to buy or sell credits. It would also be possible for government to post opportunities to fuel suppliers to be awarded credits.
+> Carbon credits transfers between Fuel Suppliers to be proposed, authorized, and approved. 
+> PVR (*Part 3 Awards*, *Validations* of credits from the supply of fuel, and credit *Reductions*) transactions
 ## [[Notifications]]
 > Permits system users to subscribe to receive email or text messages when the status of a transaction changes
 ## [[REST API]]
-> Provide a means to GET(select existing records), PUSH(create new records), PUT(update records) and DELETE information from the Database. It supports all systems interactions with the Database.
+> It supports all systems interactions with the Database.
 ## [[Authorization]]
 > Create and manage users, roles, and permissions.  This may include integration with WEBADE.
 ## [[User Management]]
