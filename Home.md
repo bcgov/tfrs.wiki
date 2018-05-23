@@ -35,7 +35,7 @@ TFRS is a web application being built to support the [Low Carbon Fuels Program](
 * Import the [YAML API Specification](https://raw.githubusercontent.com/bcgov/tfrs/master/APISpec/TFRSswagger.yaml) Using the [Online Swagger Editor](http://editor.swagger.io/#) to View and Test the API
 * [OpenShift Console](https://console.pathfinder.gov.bc.ca:8443/console/) (Permission Required, need to be in the BCGOV and BCDevOps github organizations.  You can request access through [slack](https://devopspathfinder.slack.com/messages/C42F5AW6S/details/))
 * Wireframes:
-    * [HTML Mockups directory on Git](https://github.com/bcgov/tfrs/tree/master/mockups)
+    * [HTML Mockups directory on Git](https://github.com/bcgov/tfrs-docs/tree/master/docs/mockups)
     * [Mockups - Balsamiq Wireframes on Cloudcompass](https://cloudcompass.mybalsamiq.com/projects/tfrs/grid)
     * [Balsamiq Source versions on Sharepoint](https://spc-mem.gov.bc.ca/TFRS/DevOps). Go to: wireframe archive - Balsamiq source.
     * [V1 PDFs](https://cloudcompass.mybalsamiq.com/projects/tfrs/grid)
@@ -45,9 +45,7 @@ TFRS is a web application being built to support the [Low Carbon Fuels Program](
 * [TFRS-Dev Browsable API](http://dev.lowcarbonfuels.gov.bc.ca/api/doc) allows for users to manual interact with the system through this human friendly html output.
 * [Application Health Check](http://dev.lowcarbonfuels.gov.bc.ca/health/)
 * Sharepoint site: https://spc-mem.gov.bc.ca/tfrs/SitePages/Home.aspx
-
-## Future Work
-* [Code Quality Scan Dashboard](#) - Here is an example: https://sonarqube.com/dashboard?id=GW_MOTI_SCHOOLBUS
-* [Testing Coverage Report](#) - This will give a report on the degree to which our application code has been tested and allow us to drill down to the lines of code that are not tested, so we can write tests for them and continually improve the code quality
-* [Application Vulnerabilities Report](#) 
-* automated redeployment of the schema spy
+* [Code Quality Scan Dashboard](https://sonarqube-mem-tfrs-tools.pathfinder.gov.bc.ca/projects?sort=-analysis_date)
+* [Testing Coverage Report](https://sonarqube-mem-tfrs-tools.pathfinder.gov.bc.ca/projects?sort=-analysis_date) - This will give a report on the degree to which our application code has been tested and allow us to drill down to the lines of code that are not tested, so we can write tests for them and continually improve the code quality
+* [Application Vulnerabilities Report](https://sonarqube-mem-tfrs-tools.pathfinder.gov.bc.ca/projects?sort=-analysis_date) 
+* automated redeployment of the schema spy (in progress)
