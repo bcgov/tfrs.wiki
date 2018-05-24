@@ -4,17 +4,17 @@ The documentation introduces the Git branching model used by TFRS team to manage
 
 ## Git Branching 
 * Master Branch
-    - Master branch is deployed on test and prod. It will NOT be deployed on dev.
+    - Master branch is deployed on test and prod. It is never be deployed on dev.
     - Master branch accepts PRs from release branches. The changes in the PR should be merged to develop branches after they are deployed on prod.
     - Master branch accepts PRs from develop branch when a new release ready to deploy on test and prod. Right after the merge, the new release branch needs to be created from develop branch in order to track the release.
 * Develop Branch
     - Develop branch is deployed on dev only.
-    - All feature branches are from develop branch and end with it after being merged to develop. 
+    - All feature branches are from develop branch and ends after being merged to develop. 
     - The code changes on develop branch need to be merged to master when a new release is ready to deploy on test and prod. Right after the merge, the new release branch needs to be created from develop branch. 
     - Full set of tests will run against develop branch on dev
 * Release Branch
     - Release branch is created from develop branch when the release is ready to be deployed on test for client testing and further to be deploy on prod
-    - Release branch is NOT deployed at any environments. It holds the release code only.
+    - Release branch is NOT deployed at any environment. It holds the release code only.
     - After the release branch is created, all defect fixes for the release will be committed to it. Meanwhile, the features belong to next release can start to be merged to develop branch.
     - The defect fixes on the release branch need to be merged to master branch in order to deploy on test and prod. Once the fixes are on prod, they need to be merged to develop branch in order to bring them forward otherwise the changes will be lost.
     - Release branch is long lived branch in order to keep the history.
@@ -27,6 +27,14 @@ The documentation introduces the Git branching model used by TFRS team to manage
 ## Release v0.1.0
     - Develop branch is merged to master at Apr 17, 2018
     - Release v0.1.0 is branched from develop at same time
+
+## Release v0.2.0
+    - Compare release-v0.1.0 with master, they should NOT have difference
+    - Tag master in case to keep a backup
+    - Create release-v0.2.0 branch from develop 
+    - Cretes pull request from release-v0.2.0 to merge it to master
+    - kick off master pipelines to deploy on test
+    
 
 ## Release Tracking Documentation
 https://github.com/bcgov/tfrs-docs/tree/master/release-tracking
