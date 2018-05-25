@@ -25,20 +25,26 @@ The documentation introduces the Git branching model used by TFRS team to manage
     - Before merging to develop, code review should have been conducted.
 
 ## Release v0.1.0
-    - Develop branch is merged to master at Apr 17, 2018
-    - Release v0.1.0 is branched from develop at same time
+* Develop branch is merged to master at Apr 17, 2018
+* Release v0.1.0 is branched from develop at same time
 
 ## Release v0.2.0
-    - Compare release-v0.1.0 with master, they should NOT have difference
-    - Tag master in case to keep a backup
-    - Create release-v0.2.0 branch from develop 
-    - Cretes pull request from release-v0.2.0 to merge it to master
-    - kick off master pipelines to deploy on test
+* Compare release-v0.1.0 with master, they should NOT have any differences
+* Create release-v0.2.0 branch from develop 
+* freeze the release-v0.1.0 branch by creating tag freeze-v0.1.0 and remove release-v0.1.0 branch later on
+* Tag master to keep a backup
+```
+git tag -a -m "Backup tag before merge release-v0.2.0 to master" master-final-v0.1.0  
+git push origin master-final-v0.1.0
+```    
+* Cretes pull request from release-v0.2.0 to merge it to master
+* kick off master pipelines to deploy on test
+* remove rele
     
 
 ## Release Tracking Documentation
-https://github.com/bcgov/tfrs-docs/tree/master/release-tracking
+* https://github.com/bcgov/tfrs-docs/tree/master/release-tracking
 
 ## Referenced Material
-http://nvie.com/posts/a-successful-git-branching-model/
+* http://nvie.com/posts/a-successful-git-branching-model/
 
