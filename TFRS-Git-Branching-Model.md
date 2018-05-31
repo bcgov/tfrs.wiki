@@ -31,17 +31,18 @@ The documentation introduces the Git branching model used by TFRS team to manage
 ## Release v0.2.0
 * Compare release-v0.1.0 with master, they should NOT have any differences
 * Create release-v0.2.0 branch from develop 
-* freeze the release-v0.1.0 branch by creating tag freeze-v0.1.0 and remove release-v0.1.0 branch later on
+* freeze the release-v0.1.0 branch by creating tag freeze-v0.1.0
 * Tag master to keep a backup
 ```
 git tag -a -m "Backup tag before merge release-v0.2.0 to master" master-final-v0.1.0  
 git push origin master-final-v0.1.0
 ```    
-* Cretes pull request from release-v0.2.0 to merge it to master
+* Create pull request from release-v0.2.0 to merge it to master
 * Create data dump for test database before deploying on test
 * Create data dump for prod database before deploying on prod
 * kick off master pipelines to deploy on test
-* remove rele
+* kick off master pipelines to deploy on prod after product owner confirms
+* remove release v0.1.0 branch
     
 
 ## Release Tracking Documentation
