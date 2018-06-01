@@ -42,7 +42,7 @@ location / {
 ## SiteMinder Headers
 * location /api
     * Sm-UniversalId "[idir or bceid name]";
-    * Smgov-Userguid "1111-306c-4b0c-a614-11111";
+    * Smgov-Userguid "xxxxxx";
     * Sm-Authdirname "IDIR";
     * Smgov-USERTYPE "Internal";
     * Smgov-Useremail "first.last@gov.bc.ca";
@@ -50,10 +50,10 @@ location / {
 
 * location /api-business
     * Sm-UniversalId "[idir or bceid name]";
-    * Smgov-Userguid “343-aa81-47d9-90a1-4333333";
+    * Smgov-Userguid “xxxxxxxxxx";
     * Smgov-BusinessLegalName "TFRS Biz Test";
     * Smauth-Businesslegalname "TFRS Biz Test";
-    * Smgov-Businessguid “45355-345c-4c8f-996e-55555";
+    * Smgov-Businessguid “xxxxx";
     * Smgov-Useremail “First.Last@gmail.com";
     * Smgov-UserDisplayName “First Last";
 
