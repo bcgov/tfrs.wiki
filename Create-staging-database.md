@@ -1,25 +1,30 @@
-# On Prod
-## Backup prod database
+## On Prod
+### Backup prod database
 * Login prod postgresql pod and run command "pg_dump tfrs | gzip > /postgresql-backup/SQLDump/prod/tfrs-[DateTime].gz"
 * Copy the above database dump to local drive "oc rsync [pod name]:[path to the dump file] [local drive]"
 
-# On Test
-## Create the secret for staging database on test
+## On Test
+### Create the secret for staging database on test
 * Create secret tfrs-postgresql-staging which contains same content as prod secret tfrs-postgresql
 
-## Create storage
+### Create storage
 * Create postgresql-staging-cns storage
 
-## Bring down the postgresql database
+### Bring down the postgresql database
 
-## Create DC/postgresql-staging
+### Create DC/postgresql-staging
 * Create DC/postgresql-staging and mountpostgresql-backup-cns to it
 * Use the secret tfrs-postgresql-staging for environment variable
 
-## Copy the prod SQL Dump file to staging 
+### Copy the prod SQL Dump file to staging 
 * oc rsync [local drive] [pod name]:[path to the dump file] 
 
-## Run following command to restore staging database from prod dump file
+### Verify Django migration table contents
+* Test either has same release deployed as prod, or one or a couple ahead.
+* If we don't run deployment on test, only duplicate prod database to test, there should be no migration happening.
+* Further verification may be needed.
+
+### Run following command to restore staging database from prod dump file
 * psql tfrs
 * #DROP SCHEMA public CASCADE;
 * #CREATE SCHEMA public;
@@ -28,5 +33,5 @@
 * quit psql
 * run command 'gunzip -c /postgresql-backup/SQLDump/tfrs-[DateTime].gz | psql tfrs'
 
-## Update the selector of postgresql service to choose postgresql-staging
+### Update the selector of postgresql service to choose postgresql-staging
 
