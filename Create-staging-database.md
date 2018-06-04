@@ -26,7 +26,7 @@
 * #GRANT ALL ON SCHEMA public TO postgres;
 * #GRANT ALL ON SCHEMA public TO public;
 * quit psql
-* pg_dump tfrs | gzip > /postgresql-backup/SQLDump/prod/tfrs-[DateTime].gz'
+* run command 'gunzip -c /postgresql-backup/SQLDump/tfrs-[DateTime].gz | psql tfrs'
 
 ## Update the selector of postgresql service to choose postgresql-staging
 
