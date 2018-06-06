@@ -47,7 +47,7 @@ $ python manage.py loaddata test_users
 ```
 
 ## Dev
-Run Load 1, 2, 3 and 4
+Run Load 1, 2, 3, 4 and 5
 
 ## Test
 Run Load 1, 2 and 3 only
