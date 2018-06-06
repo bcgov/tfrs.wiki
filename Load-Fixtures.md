@@ -26,6 +26,9 @@ $ python manage.py loaddata organization_vancouver_island_propane_services
 Note: upload the test_tfrs_users.json to the server pod under .../api/fixtures folder, the file only contains tfrs users and it isn't in Git repo  
 ```
 $ python manage.py loaddata test_tfrs_users
+$ python manage.py loaddata test_organization_for_basic_bceid
+$ python manage.py loaddata test_users_basic_bceid
+$ python manage.py loaddata users_roles
 ```
 
 ### Load 3: test data fixtures
