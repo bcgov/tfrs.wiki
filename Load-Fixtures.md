@@ -26,17 +26,21 @@ $ python manage.py loaddata organization_vancouver_island_propane_services
 Note: upload the test_tfrs_users.json to the server pod under .../api/fixtures folder, the file only contains tfrs users and it isn't in Git repo  
 ```
 $ python manage.py loaddata test_tfrs_users
-$ python manage.py loaddata test_organization_for_basic_bceid
-$ python manage.py loaddata test_users_basic_bceid
 $ python manage.py loaddata users_roles
 ```
 
-### Load 3: test data fixtures
+### Load 3: test bceid fixtures 
+```
+$ python manage.py loaddata test_organization_for_basic_bceid
+$ python manage.py loaddata test_users_basic_bceid
+```
+
+### Load 4: test data fixtures
 ```
 $ python manage.py loaddata test_credit_trades test_organization_balances
 ```
 
-### Load 4: test users fixtures
+### Load 5: test users fixtures
 Note: the pk is set to null in test_users.json, so the id fields will be added automatically by incremental order
 ```
 $ python manage.py loaddata test_users
@@ -46,7 +50,7 @@ $ python manage.py loaddata test_users
 Run Load 1, 2, 3 and 4
 
 ## Test
-Run Load 1 and 2 only
+Run Load 1, 2 and 3 only
 
 ## Prod
 Run Load 1 and 2 only
