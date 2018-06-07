@@ -48,7 +48,8 @@ $ python manage.py loaddata test_users_basic_bceid
 
 ### Load 4: test data fixtures
 ```
-$ python manage.py loaddata test_credit_trades test_organization_balances
+$ python manage.py loaddata test_credit_trades \
+test_organization_balances
 ```
 
 ### Load 5: test users fixtures
