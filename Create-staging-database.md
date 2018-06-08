@@ -35,3 +35,5 @@
 
 ### Update the selector of postgresql service to choose postgresql-staging
 
+### Update the DATABASE_USER and DATABASE_PASSWORD in tfrs DC Environment to use tfrs-postgresql-staging secret
+
