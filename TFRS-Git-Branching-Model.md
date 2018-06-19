@@ -61,6 +61,14 @@ git push origin master-final-v0.1.0
 * kick off master pipelines to deploy on prod after product owner confirms
 * remove release v0.1.0 branch
     
+## Release v0.3.0
+* Pull request to merge commits in developers' repo to develop branch. Use GitHub Squash Commit to confirm the merge and the new commit comment uses the pull request name, also could include other info in the details of the comment.
+* Pull request to merge develop to master. Do NOT use squash commit to merge, just normal merge. This way Git can bring all commits from develop to master to keep a history.
+* Pull request to merge changes from develop's repo into release branch. Squash the commit when approve the merge.
+* For defect fixes on release branch, pull request to bring them into release branch. The way to approve is squash commit. Meanwhile same changes need to be brought into develop branch. Use Pull Request and use squash commit to approve it.
+* Pull request to bring changes in release to master, the way to approve the PR is Rebase Merge.
+
+
 ## Each Sprint
 * Do squash commit when merge from developer branches into develop branch
 * Rebase master on develop branch to bring all commits in develop into master
