@@ -70,9 +70,9 @@ git push origin master-final-v0.1.0
 
 
 ## Each Sprint
-* Do squash commit when merge from developer branches into develop branch
-* Rebase master on develop branch to bring all commits in develop into master
-* Delete develop branch and recreate from master
+* Before sprint review, merge all changes to develop branch
+* After sprint review, recreate develop branch from master.
+* Whenever changes committed to release branch. Rebase master on release branch right away.
 
 
 ## Release Tracking Documentation
