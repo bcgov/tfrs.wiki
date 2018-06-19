@@ -4,20 +4,37 @@ The documentation introduces the Git branching model used by TFRS team to manage
 
 ## Git Branching 
 * Master Branch
+    - Master branch is the place to store changes from develop and release branch
+    - Master branch is NOT going to deploy on any environment
+    - Master branch is rebased on top of release branch in order to bring the changes in release branch in. This is done once the commits(on release branch) are deployed on Prod.
+    - Master branch accepts PR to merge from developer. The way to confirm the merge is just Confirm and Merge on Pull Request.
+``` 
+The followings are deprecated    
     - Master branch is deployed on test and prod. It is never be deployed on dev.
     - Master branch accepts PRs from release branches. The changes in the PR should be merged to develop branches after they are deployed on prod.
     - Master branch accepts PRs from develop branch when a new release ready to deploy on test and prod. Right after the merge, the new release branch needs to be created from develop branch in order to track the release.
+```
 * Develop Branch
-    - Develop branch is deployed on dev only.
+    - Develop branch is deployed on dev only. 
+    - Develop branch is merged to master and gets recreated after each sprint planning
+    - Full set of tests will run against develop branch on dev
+``` 
+The followings are deprecated   
     - All feature branches are from develop branch and ends after being merged to develop. 
     - The code changes on develop branch need to be merged to master when a new release is ready to deploy on test and prod. Right after the merge, the new release branch needs to be created from develop branch. 
-    - Full set of tests will run against develop branch on dev
+```
 * Release Branch
+    - Release branch is created from master branch when the release is ready to be deployed on test for client testing and further to be deploy on prod
+    - Release branch is deployed at test and prod environment
+    - After the release branch is created, all defect fixes for the release will be committed to it. Meanwhile, the features belong to next release can start to be merged to develop branch.
+``` 
+The followings are deprecated  
     - Release branch is created from develop branch when the release is ready to be deployed on test for client testing and further to be deploy on prod
     - Release branch is NOT deployed at any environment. It holds the release code only.
     - After the release branch is created, all defect fixes for the release will be committed to it. Meanwhile, the features belong to next release can start to be merged to develop branch.
     - The defect fixes on the release branch need to be merged to master branch in order to deploy on test and prod. Once the fixes are on prod, they need to be merged to develop branch in order to bring them forward otherwise the changes will be lost.
     - Release branch is long lived branch in order to keep the history.
+```
 * Feature Branch  
     - Each developer creates the feature branch from develop branch when start to work on a new functionality.  
     - Feature branch is short lived branch. Once the feature is developed, tested and merged to develop branch, it should be removed from Git repository.
@@ -44,6 +61,11 @@ git push origin master-final-v0.1.0
 * kick off master pipelines to deploy on prod after product owner confirms
 * remove release v0.1.0 branch
     
+## Each Sprint
+* Do squash commit when merge from developer branches into develop branch
+* Rebase master on develop branch to bring all commits in develop into master
+* Delete develop branch and recreate from master
+
 
 ## Release Tracking Documentation
 * https://github.com/bcgov/tfrs-docs/tree/master/release-tracking
