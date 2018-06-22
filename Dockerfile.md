@@ -1,8 +1,8 @@
 # Purpose
-<describe the purpose of having a dockerfile.>
+`describe the purpose of having a dockerfile.`
 
 # Usage
-<described how to use it, including any commands to run or software dependencies.>
+`described how to use it, including any commands to run or software dependencies`
 
 # Reference
-<list any reference materials used.>
+`list any reference materials used.`
