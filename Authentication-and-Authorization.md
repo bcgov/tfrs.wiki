@@ -58,7 +58,8 @@ location / {
     * Smgov-UserDisplayName “First Last";
 
 ## Application Handling
-Here is [Authentication handling](https://github.com/bcgov/tfrs/blob/develop/docs/system/auth.md)
+
 
 ## Database Models (TBD)
-What are the related database tables?
+See here: https://github.com/bcgov/tfrs/tree/master/backend/api/models  
+Models with "roles", "permissions", or "users" in the name are involved in Authorization
