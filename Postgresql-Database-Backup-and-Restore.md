@@ -10,7 +10,7 @@ Postgresql provides various backup and restore options. We choose the following 
 * Create gluster file cns storage postgresql-backup-cns RWX (Read-Write-Many) with at least 5G 
 * Mount above storage to /postgresql-backup on master
 * Mount above storage to /postgresql-backup on standby
-* Create the following folder under /postgresql-backup
+* Create the following folders under /postgresql-backup
     * SQLDump, include the SQLDump files named like tfrs-[DateTime].gz
     * basebackup, include the base backup files name tfrs-<datatime>.tar
     * walbackup, include archived transaction log files from master /var/lib/pgsql/data/userdata/pg_xlog
