@@ -1,15 +1,16 @@
 # Backup and Restore
-Postgresql provides various backup and restore options. After exploring all of them, we choose the following two solutions for TFRS project:
+Postgresql provides various backup and restore options. We choose the following two solutions for TFRS project:
 * SQL Dump backup and restore
 * Continuous Archiving and Point-in-Time Recovery (PITR)
 ### Common domain names for both solutions
-* master postgresql is the pod of dc\postgresql
-* standby postgresql is the pod of dc\postgresql-standby
+* Master Postgresql is the pod of dc\postgresql
+* Standby Postgresql is the pod of dc\postgresql-standby
 * [pgdatahome] is /var/lib/pgsql/data/userdata
-* create gluster file cns storage postgresql-backup-cns RWX (Read-Write-Many) with at least 5G 
-* mount above storage to /postgresql-backup on master
-* mount above storage to /postgresql-backup on standby
-* create the following folder under /postgresql-backup
+### Create storage and mount to master and standby
+* Create gluster file cns storage postgresql-backup-cns RWX (Read-Write-Many) with at least 5G 
+* Mount above storage to /postgresql-backup on master
+* Mount above storage to /postgresql-backup on standby
+* Create the following folder under /postgresql-backup
     * SQLDump, include the SQLDump files named like tfrs-[DateTime].gz
     * basebackup, include the base backup files name tfrs-<datatime>.tar
     * walbackup, include archived transaction log files from master /var/lib/pgsql/data/userdata/pg_xlog
@@ -26,7 +27,7 @@ Postgresql provides various backup and restore options. After exploring all of t
     * Run "gunzip -c /postgresql-backup/SQLDump/tfrs-[DateTime].gz | psql tfrs"
     * Connect to tfrs database and verify the credit_trade table having up to date records as master
 ## Continuous Archiving and Point-in-Time Recovery (PITR)
-PostgreSQL maintains write ahead logs (WAL) in the pg_xlog directory. The logs record every change made to the database.  These logs exist primarily for crash-safety purposes: if the system crashes, the database can be restored to consistency by "replaying" the log entries made since the last checkpoint.
+PostgreSQL maintains write ahead logs (WAL) in the pg_xlog directory. The logs record every change made to the database.  These logs exist primarily for crash-safety purpose: if the system crashes, the database can be restored to consistency by "replaying" the log entries made since the last checkpoint.
 ### Continuous Archiving
 * Scale dc/tfrs down to zero
 * Login master
