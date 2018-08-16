@@ -15,6 +15,7 @@ Postgresql provides various backup and restore options. We choose the following 
     * basebackup, include the base backup files name tfrs-<datatime>.tar
     * walbackup, include archived transaction log files from master /var/lib/pgsql/data/userdata/pg_xlog
     * walbackup-standby, include archived transaction log files from standby /var/lib/pgsql/data/userdata/pg_xlog
+    * notes: if any above names need to include release number, please do
 ## SQL Dump backup and restore
 ### Backup on master
 * Scale dc/tfrs down to zero
