@@ -48,4 +48,4 @@ TFRS is a web application being built to support the [Low Carbon Fuels Program](
 * [Code Quality Scan Dashboard](https://sonarqube-mem-tfrs-tools.pathfinder.gov.bc.ca/projects?sort=-analysis_date)
 * [Testing Coverage Report](https://sonarqube-mem-tfrs-tools.pathfinder.gov.bc.ca/projects?sort=-analysis_date) - This will give a report on the degree to which our application code has been tested and allow us to drill down to the lines of code that are not tested, so we can write tests for them and continually improve the code quality
 * [Application Vulnerabilities Report](https://sonarqube-mem-tfrs-tools.pathfinder.gov.bc.ca/projects?sort=-analysis_date) 
-* [Automated redeployment of the schema spy](https://github.com/bcgov/tfrs/wiki/TFRS-Automated-SchemaSpy-Deployment-Update)
+* [Automated redeployment of the schema spy]https://github.com/bcgov/tfrs/wiki/TFRS-Automated-SchemaSpy-Deployment)
