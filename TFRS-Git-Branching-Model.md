@@ -47,6 +47,7 @@ The followings are deprecated
 * Create backend/Jenkinsfile-prod and frontend /Jenkinsfile-prod
 * Re-use image stream client-angular-app, client and tfrs
 * Backup database
+* Consolidate the releases from v0.3.1.12 to v1.0.0
 * Deploy v1.0.0-hotfix to prod through the two new pipelines
 * After application is deployed on prod, rebase master on v1.0.0-hotfix.
 
