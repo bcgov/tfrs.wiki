@@ -49,6 +49,11 @@ The followings are deprecated
 * Backup database
 * Consolidate the releases from v0.3.1.12 to v1.0.0
 * Deploy v1.0.0-hotfix to prod through the two new pipelines
+    * stop client pods
+    * kick off prod-tfrs-pipeline
+    * apply consolidated scripts
+    * kick off prod-client-pipeline
+    * start client pods
 * After application is deployed on prod, rebase master on v1.0.0-hotfix.
 
 ## Release v0.1.0
