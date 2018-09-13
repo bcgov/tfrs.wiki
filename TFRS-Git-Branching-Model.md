@@ -41,6 +41,15 @@ The followings are deprecated
     - Unit test should always run on feature branch on developer's local environment before being merged to develop.
     - Before merging to develop, code review should have been conducted.
 
+## How to deploy hostfix to prod, ex. v1.0.0-hotfix
+* Create v1.0.0-hotfix from tag v1.0.0. Master is already on v1.0.2 release
+* Create client-prod-angular-app-build, client-prod, tfrs-prod, prod-client-pipeline and prod-tfrs-pipeline in OpenShift mem-tfrs-tools project
+* Create backend/Jenkinsfile-prod and frontend /Jenkinsfile-prod
+* Re-use image stream client-angular-app, client and tfrs
+* Backup database
+* Deploy v1.0.0-hotfix to prod through the two new pipelines
+* After application is deployed on prod, rebase master on v1.0.0-hotfix.
+
 ## Release v0.1.0
 * Develop branch is merged to master at Apr 17, 2018
 * Release v0.1.0 is branched from develop at same time
