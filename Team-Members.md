@@ -11,10 +11,11 @@
 |**DevOps Specialist**|[Kuan Fan](https://devopspathfinder.slack.com/messages/@kuan)|
 |**UX Designer**| [Raj Persram](https://devopspathfinder.slack.com/messages/@raj/) |
 |**Full Stack Developer**| [Richard Tan](https://devopspathfinder.slack.com/messages/@richard) |
-|**Full Stack Developer**| [Robert Johnstone](https://devopspathfinder.slack.com/messages/) | *NEW
-|**Full Stack Developer** (previous)| [Julian Subda](https://devopspathfinder.slack.com/messages/) | *NEW
-|**Full Stack Developer**| [Daine Trinidad](https://devopspathfinder.slack.com/messages/@daine) | (on leave)
-|**Community Contribution**|[Ryan McCue - Back End Dev](https://devopspathfinder.slack.com/messages/@rymccue/)|  
+|**Full Stack Developer**| [Robert Johnstone](https://devopspathfinder.slack.com/messages/) - Quartech |
+|**Full Stack Developer** (previous)| [Julian Subda](https://devopspathfinder.slack.com/messages/) |
+|**Full Stack Developer**| [Daine Trinidad](https://devopspathfinder.slack.com/messages/@daine) (on leave) | 
+|**Community Contribution**| [Nick Phura](https://devopspathfinder.slack.com/messages/@U99499W3E) - Quartech|
+||[Ryan McCue - Back End Dev](https://devopspathfinder.slack.com/messages/@rymccue/)|  
 ||[Shea Phillips - DevOps](https://devopspathfinder.slack.com/messages/@sheaphillips/)|  
 ||[George Walker - DevOps & Back End Dev](https://devopspathfinder.slack.com/messages/@gwalker/)|  
 ||[Stephen Curran - Agile Coach, Wireframes, and Developer](https://devopspathfinder.slack.com/messages/@swcurran/)|  
