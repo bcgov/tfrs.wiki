@@ -14,7 +14,7 @@
 |**Full Stack Developer**| [Robert Johnstone](https://devopspathfinder.slack.com/messages/) - Quartech |
 |**Full Stack Developer** (previous)| [Julian Subda](https://devopspathfinder.slack.com/messages/) |
 |**Full Stack Developer**| [Daine Trinidad](https://devopspathfinder.slack.com/messages/@daine) (on leave) | 
-|**Community Contribution**| [Nick Phura](https://devopspathfinder.slack.com/messages/@U99499W3E) - Quartech|
+|**Community Contribution**| [Nick Phura - Developer, Test Automation](https://devopspathfinder.slack.com/messages/@U99499W3E) - Quartech|
 ||[Ryan McCue - Back End Dev](https://devopspathfinder.slack.com/messages/@rymccue/)|  
 ||[Shea Phillips - DevOps](https://devopspathfinder.slack.com/messages/@sheaphillips/)|  
 ||[George Walker - DevOps & Back End Dev](https://devopspathfinder.slack.com/messages/@gwalker/)|  
