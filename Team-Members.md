@@ -6,7 +6,8 @@
 |**Product Owner** (previous)| Sean LeRoy |
 |**Scrum Master**| [Matthew Hall](https://devopspathfinder.slack.com/messages/@matthewhall78/)|
 |**Subject Matter Experts**| Jordan Kummerfield|
-|**UX Researcher**| [Brian Finn](https://devopspathfinder.slack.com/messages/@brianf) |
+|**UX Researcher**| [Kailee Douglas](https://devopspathfinder.slack.com/messages/@UCGFZFSDS) |
+|**UX Researcher** (previous)| [Brian Finn](https://devopspathfinder.slack.com/messages/@brianf) |
 |**DevOps Specialist**|[Kuan Fan](https://devopspathfinder.slack.com/messages/@kuan)|
 |**UX Designer**| [Raj Persram](https://devopspathfinder.slack.com/messages/@raj/) |
 |**Full Stack Developer**| [Richard Tan](https://devopspathfinder.slack.com/messages/@richard) |
