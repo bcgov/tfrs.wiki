@@ -3,6 +3,7 @@
 | **Role** | **Name** |
 | --- | --- |
 |**Product Owner**| [Justin Lepitzki](https://devopspathfinder.slack.com/messages/C4J9ST4F3/) |
+|**Product Owner** (previous)| Sean LeRoy |
 |**Scrum Master**| [Matthew Hall](https://devopspathfinder.slack.com/messages/@matthewhall78/)|
 |**Subject Matter Experts**| Jordan Kummerfield|
 |**UX Researcher**| [Brian Finn](https://devopspathfinder.slack.com/messages/@brianf) |
