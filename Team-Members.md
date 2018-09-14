@@ -12,7 +12,7 @@
 |**UX Designer**| [Raj Persram](https://devopspathfinder.slack.com/messages/@raj/) |
 |**Full Stack Developer**| [Richard Tan](https://devopspathfinder.slack.com/messages/@richard) |
 |**Full Stack Developer**| [Robert Johnstone](https://devopspathfinder.slack.com/messages/) | *NEW
-|**Full Stack Developer**| [Julian Subda](https://devopspathfinder.slack.com/messages/) | *NEW
+|**Full Stack Developer** (previous)| [Julian Subda](https://devopspathfinder.slack.com/messages/) | *NEW
 |**Full Stack Developer**| [Daine Trinidad](https://devopspathfinder.slack.com/messages/@daine) | (on leave)
 |**Community Contribution**|[Ryan McCue - Back End Dev](https://devopspathfinder.slack.com/messages/@rymccue/)|  
 ||[Shea Phillips - DevOps](https://devopspathfinder.slack.com/messages/@sheaphillips/)|  
