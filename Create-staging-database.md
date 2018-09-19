@@ -25,13 +25,16 @@
 * Further verification may be needed.
 
 ### Run following command to restore staging database from prod dump file
-* psql tfrs
-* #DROP SCHEMA public CASCADE;
-* #CREATE SCHEMA public;
-* #GRANT ALL ON SCHEMA public TO postgres;
-* #GRANT ALL ON SCHEMA public TO public;
-* quit psql
-* run command 'gunzip -c /postgresql-backup/SQLDump/prod/tfrs-[DateTime].gz | psql tfrs'
+```
+psql tfrs
+DROP SCHEMA public CASCADE;
+CREATE SCHEMA public;
+GRANT ALL ON SCHEMA public TO postgres;
+GRANT ALL ON SCHEMA public TO public;
+\q
+```
+run command 
+```gunzip -c /postgresql-backup/SQLDump/prod/tfrs-[DateTime].gz | psql tfrs```
 
 ### Update the selector of postgresql service to choose postgresql-staging
 
