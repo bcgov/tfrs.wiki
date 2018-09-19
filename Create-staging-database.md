@@ -13,11 +13,11 @@
 ### Bring down the postgresql database
 
 ### Create DC/postgresql-staging
-* Create DC/postgresql-staging and mountpostgresql-backup-cns to it
+* Create DC/postgresql-staging and mount postgresql-backup-cns to it
 * Use the secret tfrs-postgresql-staging for environment variable
 
 ### Copy the prod SQL Dump file to staging 
-* oc rsync [local drive] [pod name]:[path to the dump file] 
+* oc rsync [local drive] [pod name]:/postgresql-backup/SQLDump/prod
 
 ### Verify Django migration table contents
 * Test either has same release deployed as prod, or one or a couple ahead.
@@ -31,7 +31,7 @@
 * #GRANT ALL ON SCHEMA public TO postgres;
 * #GRANT ALL ON SCHEMA public TO public;
 * quit psql
-* run command 'gunzip -c /postgresql-backup/SQLDump/tfrs-[DateTime].gz | psql tfrs'
+* run command 'gunzip -c /postgresql-backup/SQLDump/prod/tfrs-[DateTime].gz | psql tfrs'
 
 ### Update the selector of postgresql service to choose postgresql-staging
 
