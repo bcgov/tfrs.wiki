@@ -31,6 +31,10 @@ DROP SCHEMA public CASCADE;
 CREATE SCHEMA public;
 GRANT ALL ON SCHEMA public TO postgres;
 GRANT ALL ON SCHEMA public TO public;
+DROP SCHEMA tfrs_audit CASCADE;
+CREATE SCHEMA tfrs_audit;
+GRANT ALL ON SCHEMA tfrs_audit TO postgres;
+GRANT ALL ON SCHEMA tfrs_audit TO public;
 \q
 ```
 run command 
