@@ -12,3 +12,8 @@ SchemaSpy is part of TFRS pipeline, once the application is deployed successfull
 #### Prod
 * [TFRS PROD public Schema](https://schema-spy-public-mem-tfrs-prod.pathfinder.gov.bc.ca)
 * [TFRS PROD tfrs-audit Schema](https://schema-spy-audit-mem-tfrs-prod.pathfinder.gov.bc.ca)
+
+## Database Comments
+Django Rest Framework has no way to insert comments into the postgresql database. To overcome this our team built an extension to the DRF.  
+https://github.com/bcgov/ldf_drf_db_comments  
+This module is built in support of the [Living Documentation Framework](https://github.com/bcgov/agile-sdlc/living-documentation)
