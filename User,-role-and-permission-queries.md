@@ -33,7 +33,6 @@ Inner join user_role ur on u.id=ur.user_id
 Group by u.id 
 Having count(u.id)>1);
 
-### Reference:
-* https://stackoverflow.com/questions/5706437/whats-the-difference-between-inner-join-left-join-right-join-and-full-join
+### SQL Reference:
 * https://www.codeproject.com/Articles/33052/Visual-Representation-of-SQL-Joins
 
