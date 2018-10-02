@@ -34,6 +34,6 @@ Group by u.id
 Having count(u.id)>1);
 
 ### Reference:
-//https://stackoverflow.com/questions/5706437/whats-the-difference-between-inner-join-left-join-right-join-and-full-join
-//https://www.codeproject.com/Articles/33052/Visual-Representation-of-SQL-Joins
+* https://stackoverflow.com/questions/5706437/whats-the-difference-between-inner-join-left-join-right-join-and-full-join
+* https://www.codeproject.com/Articles/33052/Visual-Representation-of-SQL-Joins
 
