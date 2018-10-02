@@ -1,4 +1,4 @@
-User, role and permission queries
+## User, role and permission queries
 
 ### List all users
 select * from public.user;
