@@ -18,7 +18,7 @@ inner join role_permission rp on r.id=rp.role_id
 inner join permission p on rp.permission_id=p.id 
 where u.username='<user_name>';
 
-### find role permissions for each role
+### Find role permissions for each role
 select  r.id as role_id, r.name as role_name , rp.id as permission_id, p.code as permission_code, p.name as permission_name
 from role_permission rp
 Inner join permission p on rp.permission_id=p.id 
