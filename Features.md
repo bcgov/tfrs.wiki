@@ -16,9 +16,9 @@
 | |A Government Director can approve or decline a credit transfer proposal | backlog | v0.3.x | Aug 2018 |
 | |A Government Director can approve or decline a credit transfer proposal | backlog | v0.3.x | Aug 2018 |
 | |System can separately track cancelled, rescinded and refused credit transfer proposals | backlog | v0.3.x | Aug 2018 |
-| **Automated Approval Process for Part 3 Awards, Validations and Reductions (PVR) transactions** |||||
-| |A Government Analyst can provide a recommendation for a decision on PVR transactions | backlog | v0.4.x | Oct 2018|
-| |A Government Director can provide a decision on PVR transactions | backlog | v0.4.x | Oct 2018|
+| **Part 3 Awards, Validation from Fuel Supply and Credit Reductions** |||||
+| |A Government Analyst can provide a recommendation for a decision on transactions | backlog | v0.4.x | Oct 2018|
+| |A Government Director can provide a decision on transactions | backlog | v0.4.x | Oct 2018|
 | **Secure Document Upload** |multiple|backlog|v1.x.x|Date tbd|
 | **User Management Overhaul** |multiple|backlog|v1.x.x|Date tbd|
 
