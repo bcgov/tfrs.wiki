@@ -1,4 +1,4 @@
-page owner: [[tfrs devops specialist]]
+> page owner: [[tfrs devops specialist]]
 
 ## Openshift Platform deployment strategy  
 
