@@ -1,4 +1,7 @@
-## Openshift Platform deployment strategy
+page owner: [[tfrs devops specialist]]
+
+## Openshift Platform deployment strategy  
+
 * Rolling Strategy
     * When you want to take no downtime during an application update.  
     * When your application supports having old code and new code running at the same time.  
