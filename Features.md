@@ -6,10 +6,10 @@
 | **Feature** | **Status** | **Release** | **Target Date** |
 | --- | --- | --- | --- |
 | **User Management** |TEST|[v1.2.3](https://github.com/bcgov/tfrs/releases/tag/v1.2.3)|2018-12-14|
-| **Secure Attachment Submission** |DEV|Target: 1.3.0 Beta:[v1.2.4](https://github.com/bcgov/tfrs/releases/)|2018-12-19|
-| **Fuel Code Management** |Backlog|Target:[v1.4.0](https://github.com/bcgov/tfrs/releases/)|2018-12-19|
-| **Low Carbon Fuel Credit Calculation** |Backlog|Target:[v1.5.0](https://github.com/bcgov/tfrs/releases/)|2018-12-19|
-| **Fuel Supply Record Submission** |Backlog|Target:[v2.0.0](https://github.com/bcgov/tfrs/releases/)|2018-12-19|
+| **Secure Attachment Submission** |DEV|Target: 1.3.0 Beta: [v1.2.4](https://github.com/bcgov/tfrs/releases/)|2018-12-19|
+| **Fuel Code Management** |Backlog|Target: [v1.4.0](https://github.com/bcgov/tfrs/releases/)|2018-12-19|
+| **Low Carbon Fuel Credit Calculation** |Backlog|Target: [v1.5.0](https://github.com/bcgov/tfrs/releases/)|2018-12-19|
+| **Fuel Supply Record Submission** |Backlog|Target: [v2.0.0](https://github.com/bcgov/tfrs/releases/)|2018-12-19|
 
 # Feature Buckets
 ## [[Transactions]] 
