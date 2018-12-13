@@ -1,3 +1,3 @@
 Owns the following pages:
-- [Features](features]
+- [Features](features)
 - [Business Scenarios](business-scenarios)
