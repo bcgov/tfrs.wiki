@@ -10,7 +10,7 @@
 |**UX Researcher** (previous)| [Brian Finn](https://devopspathfinder.slack.com/messages/@brianf) |
 |**DevOps Specialist**|[Kuan Fan](https://devopspathfinder.slack.com/messages/@kuan)|
 |**UX Designer**| [Raj Persram](https://devopspathfinder.slack.com/messages/@raj/) |
-|**Full Stack Developer**| [Richard Tan](https://devopspathfinder.slack.com/messages/D9NKX7SA1) |
+|**[[Full Stack Developer|tfrs-developer]]**| [Richard Tan](https://devopspathfinder.slack.com/messages/D9NKX7SA1) |
 |**Full Stack Developer**| [Robert Johnstone](https://devopspathfinder.slack.com/messages/) - Quartech |
 |**Full Stack Developer** (previous)| [Julian Subda](https://devopspathfinder.slack.com/messages/) |
 |**Full Stack Developer**| [Daine Trinidad](https://devopspathfinder.slack.com/messages/@daine) (on leave) | 
