@@ -5,4 +5,5 @@ Developers owns the following pages:
 * [[Create staging database]]  
 * [[Development Phase: Loading the initial TFRS users]]  
 * [[Dockerfile]]  
-* 
+* [[User-role-and-permission-queries]]  
+*
