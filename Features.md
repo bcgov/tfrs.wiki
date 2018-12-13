@@ -3,23 +3,27 @@
 [Product Roadmap](https://realtimeboard.com/app/board/o9J_ky6SyPI=/)
 
 # New Features Planned
-| **Milestone** | **Status** | **Release** | **Scheduled** |
+| **Feature** | **Status** | **Release** | **Target Date** |
 | --- | --- | --- | --- |
 | **User Management** |TEST|[v1.2.3](https://github.com/bcgov/tfrs/releases/tag/v1.2.3)|2018-12-14|
-| **Secure Attachment Submission** |DEV|[v1.2.4](https://github.com/bcgov/tfrs/releases/)|2018-12-19|
-
+| **Secure Attachment Submission** |DEV|Target: 1.3.0 Beta:[v1.2.4](https://github.com/bcgov/tfrs/releases/)|2018-12-19|
+| **Fuel Code Management** |Backlog|Target:[v1.4.0](https://github.com/bcgov/tfrs/releases/)|2018-12-19|
+| **Low Carbon Fuel Credit Calculation** |Backlog|Target:[v1.5.0](https://github.com/bcgov/tfrs/releases/)|2018-12-19|
+| **Fuel Supply Record Submission** |Backlog|Target:[v2.0.0](https://github.com/bcgov/tfrs/releases/)|2018-12-19|
 
 # Feature Buckets
 ## [[Transactions]] 
-> Carbon credits transfers between Fuel Suppliers to be proposed, authorized, and approved. 
-> PVR (*Part 3 Awards*, *Validations* of credits from the supply of fuel, and credit *Reductions*) transactions
+- Low Carbon Fuel credit transfer Proposals between Fuel Suppliers 
+- Awards of Low Carbon Fuel Credits for the completion of milestones on a Part 3 Agreement
+- Validation of credits from the supply of fuel
+- Credit balance Reductions
 ## [[Notifications]]
-> Permits system users to subscribe to receive email or text messages when the status of a transaction changes
+- User subscription to receive email or in app messages when a transaction event occurs
 ## [[REST API]]
-> It supports all systems interactions with the Database.
+- It supports all systems interactions with the Database.
 ## [[Authorization]]
-> Create and manage users, roles, and permissions.  Integration with Keycloak.
+- Create and manage users, roles, and permissions.  Integration with Keycloak.
 ## [[User Management]]
-> Controls the access to the system and provides security for the user credentials. This includes Authentication through Siteminder
+- Creating and Editing User accounts and Organizations, 
 ## [[Compliance]]
-> Collects fuel supply and fuel transfer information and evaluates compliance
+- Collects fuel supply records and fuel transfer information
