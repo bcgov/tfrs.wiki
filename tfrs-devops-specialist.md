@@ -4,4 +4,5 @@ DevOps Specialist owns the following pages:
 * [Application Deployment Strategy](https://github.com/bcgov/tfrs/wiki/Application-Deployment-Strategy-and-Roll-Back-Method)  
 * [DevOps Pipeline](DevOps-Pipeline)  
 * [Load Fixture Updated](Load-Fixture-Updated)
-* [[Load Fixtures]]
+* [[Load Fixtures]]  
+* [[OpenShift projects backup and restore]]
