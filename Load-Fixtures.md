@@ -1,3 +1,5 @@
+> page owner: [[TFRS DevOps Specialist]]  
+
 ## Verifications before running dataload
 * Verify if need to scale down the tfrs pod
 * Verify if need to turn off archive mode on Postgresql
