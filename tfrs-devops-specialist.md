@@ -8,4 +8,6 @@ DevOps Specialist owns the following pages:
 * [[OpenShift projects backup and restore]]  
 * [[Overview of Testing]]  
 * [[Postgresql-Database-Backup-Restore-and-Issue-Fix]]  
-* []  
+* [[Self-Signed-Certificate]]  
+* [[]]  
+
