@@ -1,3 +1,5 @@
+> page owner: [[TFRS DevOps Specialist]]
+
 # Purpose
 
 [DevOps.com](https://devops.com/) describes the Continuous Delivery Pipeline with these three characteristics: [1]
