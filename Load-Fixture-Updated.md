@@ -1,3 +1,5 @@
+> page owner: [[TFRS DevOps Specialist]]
+
 ### Tables Created/Updated by Migration 0023 (Core Data Load)
 * permission (Tightly coupled to application logic. Supported permissions)
 * credit_trade_status (Tightly coupled to application logic. All possible credit trade statuses)
