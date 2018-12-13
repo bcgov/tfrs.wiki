@@ -4,7 +4,7 @@
 
 # New Features Planned
 | **Milestone** | **Status** | **Release** | **Scheduled** |
-| --- | --- | --- | --- | --- |
+| --- | --- | --- | --- |
 | **User Management** |TEST|[v1.2.3](https://github.com/bcgov/tfrs/releases/tag/v1.2.3)|2018-12-14|
 | **Secure Attachment Submission** |DEV|[v1.2.4](https://github.com/bcgov/tfrs/releases/)|2018-12-19|
 
