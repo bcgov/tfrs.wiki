@@ -1,6 +1,6 @@
 # Available Features
-[Github Releases](https://github.com/bcgov/tfrs/releases)
-[Product Roadmap](https://realtimeboard.com/app/board/o9J_ky6SyPI=/)
+- Individual User Stories are traceable through [Github Releases](https://github.com/bcgov/tfrs/releases)  
+- See the overall [Product Roadmap](https://realtimeboard.com/app/board/o9J_ky6SyPI=/)
 
 # New Features Planned
 | **Feature** | **Status** | **Release** | **Target Date** |
