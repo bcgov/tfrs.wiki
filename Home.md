@@ -30,7 +30,7 @@ TFRS is a web application being built to support the [Low Carbon Fuels Program](
 
 ## How can I collaborate with the TFRS Team?
 * [TFRS Slack Channel](https://devopspathfinder.slack.com/messages/C4J9ST4F3/team/)
-* [[Team Members]]
+* [[Team Members|All-Team-Members]]
 
 ## Information for the Development Team:
 * GitHub Readme: [(README.md)](https://github.com/bcgov/tfrs/blob/master/README.md)
