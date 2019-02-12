@@ -37,7 +37,7 @@ PostgreSQL maintains write ahead logs (WAL) in the pg_xlog directory. The logs r
 * Scale dc/tfrs down to zero
 * Login master
     * Update [pgdatahome]/postgresql.conf
-        * open and change wal_level=archive
+        * open and change wal_level=replica
         * open and change archive_mode=on
         * open and change max_wal_senders=3
         * open and change archive_command='test ! -f /postgresql-backup/walbackup/[env]/%f && cp %p /postgresql-backup/walbackup/[env]/%f'
