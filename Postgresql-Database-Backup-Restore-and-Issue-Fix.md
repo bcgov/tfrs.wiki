@@ -32,6 +32,8 @@ Postgresql provides various backup and restore options. We choose the following 
 ## Continuous Archiving and Point-in-Time Recovery (PITR)
 PostgreSQL maintains write ahead logs (WAL) in the pg_xlog directory. The logs record every change made to the database.  These logs exist primarily for crash-safety purpose: if the system crashes, the database can be restored to consistency by "replaying" the log entries made since the last checkpoint.
 ### Continuous Archiving
+* Referenced materials
+25.3.3. Making a Base Backup Using the Low Level API and 25.3.4. Recovering Using a Continuous Archive Backup at https://www.postgresql.org/docs/9.6/continuous-archiving.html#BACKUP-LOWLEVEL-BASE-BACKUP-DATA
 * Scale dc/tfrs down to zero
 * Login master
     * Update [pgdatahome]/postgresql.conf
