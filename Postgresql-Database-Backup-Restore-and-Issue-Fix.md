@@ -67,7 +67,7 @@ The recovery has two steps including base backup restore and applying WAL log fi
         * cd to /var/lib/pgsql/data and remove the directory userdata
         * restore the basebackup to current folder by running command "tar -xvf /postgresql-backup/basebackup/tfrs-[datatime].tar ."
         * remove all files in userdata/pg_xlog folder but keep the archive_status folder
-        * rename postmaster.pid and postmaster.opts
+        * rename postmaster.pid to postmaster.pid.frombackup and postmaster.opts to postmaster.opts.frombackup
         * if the master folder [pgdatahome]/pg_xlog contains log files, copy them to /postgresql-backup and then copy them to here. This way, we can have the up to date transaction logs which didn't get a chance to be archived.
 * Apply log files on top of base backup
     * still on the debug pod "debug dc/postgresql-standby"
