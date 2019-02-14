@@ -58,6 +58,10 @@ PostgreSQL maintains write ahead logs (WAL) in the pg_xlog directory. The logs r
 -rw-------. 1 1000230000 2178 16777216 Apr  9 21:51 000000010000000000000005  
 -rw-------. 1 1000230000 2178 16777216 Apr  9 21:56 000000010000000000000006  
 -rw-------. 1 1000230000 2178      299 Apr  9 21:56 000000010000000000000006.00000028.backup  
+   * if you receive below errors when run tfrs=# SELECT pg_stop_backup(), verify the achieve command and if the file to be achieved already exists under the target folder
+NOTICE:  pg_stop_backup cleanup done, waiting for required WAL segments to be archived
+WARNING:  pg_stop_backup still waiting for all required WAL segments to be archived (60 seconds elapsed)
+HINT:  Check that your archive_command is executing properly.  pg_stop_backup can be canceled safely, but the database backup will not be usable withoutall the WAL segments.
 
 ### Point-in-Time Recovery (PITR)
 The recovery has two steps including base backup restore and applying WAL log files.
