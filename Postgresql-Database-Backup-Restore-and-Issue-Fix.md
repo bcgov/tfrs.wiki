@@ -115,6 +115,9 @@ Note, this option hasn't been tested a the time of writing this document.
 2018-03-09 20:35:43 UTC postgresFATAL:  the database system is starting up  
 2018-03-09 20:35:44 UTC LOG:  startup process (PID 22) was terminated by signal 6: Aborted  
 2018-03-09 20:35:44 UTC LOG:  aborting startup due to startup process failure  
+# Requested Postgresql Extensions
+* create extension pg_trgm
+* create extension hstore
 # Referenced Material
 * https://www.postgresql.org/docs/9.5/static/backup.html
 * https://www.youtube.com/watch?v=WZps_MYYvV8
