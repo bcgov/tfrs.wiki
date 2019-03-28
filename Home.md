@@ -45,7 +45,7 @@ TFRS is a web application being built to support the [Low Carbon Fuels Program](
 * [Style Guide](https://bcgov.github.io/tfrs-docs/docs/mockups/Master.html)
 * [Specifications for Testing](https://github.com/bcgov/tfrs/tree/master/specifications): Behaviour Driven Design
 * [TFRS-Dev Browsable API](http://dev.lowcarbonfuels.gov.bc.ca/api/doc) allows for users to manual interact with the system through this human friendly html output.
-* [Application Health Check](http://dev.lowcarbonfuels.gov.bc.ca/health/)
+* [Application Health Check](https://monitoring-mem-tfrs-prod.pathfinder.gov.bc.ca/nagios3)
 * Sharepoint site: https://spc-mem.gov.bc.ca/tfrs/SitePages/Home.aspx
 * Product Roadmap: https://realtimeboard.com/app/board/o9J_ky6SyPI=/
 * [Code Quality Scan Dashboard](https://sonarqube-mem-tfrs-tools.pathfinder.gov.bc.ca/projects?sort=-analysis_date)
