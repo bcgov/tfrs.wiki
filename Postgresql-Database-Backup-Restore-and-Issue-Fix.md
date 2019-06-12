@@ -36,11 +36,11 @@ PostgreSQL maintains write ahead logs (WAL) in the pg_xlog directory. The logs r
 25.3.3. Making a Base Backup Using the Low Level API and 25.3.4. Recovering Using a Continuous Archive Backup at https://www.postgresql.org/docs/9.6/continuous-archiving.html#BACKUP-LOWLEVEL-BASE-BACKUP-DATA
 * Scale dc/tfrs down to zero
 * Login master
-    * Update [pgdatahome]/postgresql.conf
-        * open and change wal_level=replica
-        * open and change archive_mode=on
-        * open and change max_wal_senders=3
-        * open and change archive_command='test ! -f /postgresql-backup/walbackup/[env]/%f && cp %p /postgresql-backup/walbackup/[env]/%f'
+    * Update [pgdatahome]/postgresql.conf by run below commands
+        * ALTER SYSTEM SET wal_level=replica
+        * ALTER SYSTEM SET archive_mode=on
+        * ALTER SYSTEM SET max_wal_senders=3
+        * ALTER SYSTEM SET archive_command='test ! -f /postgresql-backup/walbackup/[env]/%f && cp %p /postgresql-backup/walbackup/[env]/%f'
     * Scale master down to 0, wait 10 seconds and scale it up to 1. Make sure /var/lib/pgsql/data/userdata/pg_xlog contains log files.
     * run "psql tfrs" command to connect to database
         * run "SELECT pg_start_backup('[backup-datetime]')"
