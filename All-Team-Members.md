@@ -6,8 +6,9 @@
 | --- | --- |
 |**[Product Owner](TFRS-Product-Owner)**| [Justin Lepitzki](https://chat.pathfinder.gov.bc.ca/direct/justin.lepitzki) |
 |**Product Owner** (previous)| Sean LeRoy |
-|**[Scrum Master](TFRS-Scrum-Master)**| [Katie Menke] | 
-|**Scrum Master** (previous)| [Anton Coetzer]|
+|**[Scrum Master](TFRS-Scrum-Master)**| Katie Menke | 
+|**Scrum Master** (previous)| Anton Coetzer|
+|**Scrum Master** (previous) | Matthew Hall |
 |**Subject Matter Experts**| Jordan Kummerfield |
 |**UX Researcher**| [Al Ring](https://chat.pathfinder.gov.bc.ca/direct/al.ring) |
 |**UX Researcher** (previous)| Kailee Douglas |
