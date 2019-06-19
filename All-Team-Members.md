@@ -5,7 +5,6 @@
 | **Role** | **Name** |
 | --- | --- |
 |**[Product Owner](TFRS-Product-Owner)**| [Justin Lepitzki](https://chat.pathfinder.gov.bc.ca/direct/justin.lepitzki) |
-|**Product Owner** (previous)| Sean LeRoy |
 |**[Scrum Master](TFRS-Scrum-Master)**| Katie Menke | 
 |**Scrum Master** (previous)| Anton Coetzer|
 |**Scrum Master** (previous) | Matthew Hall |
