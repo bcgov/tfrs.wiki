@@ -29,7 +29,6 @@ TFRS is a web application being built to support the [Low Carbon Fuels Program](
 * As part of this project the team is contributing to the development of a DevOps deployment pipeline as well as an [Agile Software Development Life-Cycle](https://github.com/bcgov/agile-sdlc/wiki) approach that works for BC Government scrum teams.
 
 ## How can I collaborate with the TFRS Team?
-* [TFRS Slack Channel](https://devopspathfinder.slack.com/messages/C4J9ST4F3/team/)
 * [[Team Members|All-Team-Members]]
 
 ## Information for the Development Team:
