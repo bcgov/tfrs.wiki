@@ -13,11 +13,11 @@
 |**UX Researcher** (previous)| Kailee Douglas |
 |**UX Researcher** (previous)| [Brian Finn](https://chat.pathfinder.gov.bc.ca/direct/brianf) |
 |**[DevOps Specialist](TFRS-DevOps-Specialist)**|[Kuan Fan](https://devopspathfinder.slack.com/messages/@kuan) |
-|**UX Designer**| Raj Persram |
+|**UX Designer** (previous)| Raj Persram |
 |**[Full Stack Developer](tfrs-developer)**| [Richard Tan](https://chat.pathfinder.gov.bc.ca/direct/richard.tan) |
 |**[Full Stack Developer](tfrs-developer)**| [Robert Johnstone](https://chat.pathfinder.gov.bc.ca/direct/robert.johnstone) |
 |**Full Stack Developer** (previous)| [Julian Subda](https://chat.pathfinder.gov.bc.ca/direct/Julian) |
-|**Full Stack Developer**| Daine Trinidad (on leave) | 
+|**Full Stack Developer** (previous)| Daine Trinidad | 
 |**Community Contribution**| |  
 ||[Nick Phura - Developer, Test Automation](https://chat.pathfinder.gov.bc.ca/direct/nickphura) - Quartech|
 ||Ryan McCue - Back End Dev |  
