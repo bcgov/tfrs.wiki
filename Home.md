@@ -5,7 +5,7 @@
 TFRS is a web application being built to support the [Low Carbon Fuels Program](https://bcdevexchange.org/programs/pro-low-carbon-fuels). 
 
 ## What is the TFRS Project producing?
-* A [Credit Transfer App - Dev](https://dev-lowcarbonfuels.pathfinder.gov.bc.ca/) is being built (https://dev-lowcarbonfuels.pathfinder.gov.bc.ca/) to host the products of this Low Carbon Fuels program.
+* An [online application](https://dev-lowcarbonfuels.pathfinder.gov.bc.ca/) is being built (https://dev-lowcarbonfuels.pathfinder.gov.bc.ca/) for Part 3 fuel suppliers to manage their compliance obligations under BC's low carbon fuel standard (BC-LCFS)
      - [[Business Scenarios]]
      - Enabling Functionality (Business)
           - Planned: 
