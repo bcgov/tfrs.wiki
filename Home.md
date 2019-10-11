@@ -31,9 +31,6 @@ TFRS is a web application being built to support the [Low Carbon Fuels Program](
 * GitHub Readme: [(README.md)](https://github.com/bcgov/tfrs/blob/master/README.md)
 * Import the [YAML API Specification](https://raw.githubusercontent.com/bcgov/tfrs/master/APISpec/TFRSswagger.yaml) Using the [Online Swagger Editor](http://editor.swagger.io/#) to View and Test the API
 * [OpenShift Console](https://console.pathfinder.gov.bc.ca:8443/console/) (Permission Required, need to be in the BCGOV and BCDevOps github organizations.  You can request access through [slack](https://devopspathfinder.slack.com/messages/C42F5AW6S/details/))
-* [Style Guide](https://bcgov.github.io/tfrs-docs/docs/mockups/Master.html)
-* [TFRS-Dev Browsable API](http://dev.lowcarbonfuels.gov.bc.ca/api/doc) allows for users to manual interact with the system through this human friendly html output.
 * Sharepoint site: https://spc-mem.gov.bc.ca/tfrs/SitePages/Home.aspx
 * Product Roadmap: https://realtimeboard.com/app/board/o9J_ky6SyPI=/
-* [Sprint Tracking](https://spc-mem.gov.bc.ca/TFRS/DevOps/Roadmap/SprintTracking.xlsx)
 * [Automated redeployment of the schema spy](https://github.com/bcgov/tfrs/wiki/TFRS-Automated-SchemaSpy-Deployment)
