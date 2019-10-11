@@ -15,7 +15,6 @@ TFRS is a web application being built to support the [Low Carbon Fuels Program](
      - Enabling Solutions (Technology)
           - [[Application-Deployment-Strategy-and-Roll-Back-Method]]
           - [[Authentication-and-Authorization]]
-          - [[Self-Signed-Certificate]]
           - [[Create-staging-database]]
           - [[DevOps-Pipeline]]
           - [[Load-Fixtures]]
