@@ -42,6 +42,3 @@ The last stage deploys the application on Prod environment.
 * checking compliance with Privacy Impact
 * verifying completion of Data Classification
 * verifying generation of schema documentation 
-
-## Footnotes
-[1](https://devops.com/continuous-delivery-pipeline/) _https://devops.com/_  _**The Continuous Delivery Pipeline — What it is and Why it’s so Important in Developing Software**_, Andrew Phillips, JULY 29, 2014
