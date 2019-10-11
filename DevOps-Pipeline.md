@@ -12,7 +12,8 @@
 ### Unit Test
 TFRS Unit Test is the first stage in the pipeline. It includes the isolated tests for Python Api code and runs in a Python pod managed by Kubernetes. When runs the unit tests, a code coverage report is created as well. The report shows how many percentages of the code are covered by the unit test cases. The number is about 91% at the moment of updating this wiki which is quite high.
 ### Quality Check
-Sonarqube is used by Quality Check stage to give TFRS ability to run continuous inspection of code quality. It performs automatic reviews with static code analysis to detect bugs, code smells, security vulnerabilities and etc. The up-to-date quality check information is here http://sonarqube-tfrs-tools.pathfinder.gov.bc.ca/
+Sonarqube is used by Quality Check stage to give TFRS ability to run continuous inspection of code quality. It performs automatic reviews with static code analysis to detect bugs, code smells, security vulnerabilities and etc.
+
 ### Security Vulnerabilities Test
 The OWASP Zed Attack Proxy (ZAP) automatically finds security vulnerabilities in web applications and a Zap report is created in Jenkins after the scan completes.
 
@@ -31,7 +32,7 @@ The last stage deploys the application on Prod environment.
 * Jenkins upgrade to allow multiple pipelines creation
 * Pipeline triggering every night during quiet time
 * Extract Unit Test from build stage to independent stage
-* Run functional test in bddstack container
+* Run functional test in Browser Stack
 * verified deployment to make sure test running against correct release
 * advanced image tagging to simplify tagging process and save image storage
 * Integrate unit test and code coverage report to Jenkins for each build
@@ -42,9 +43,6 @@ The last stage deploys the application on Prod environment.
 * verifying completion of Data Classification
 * verifying generation of schema documentation 
 
-# Initializing data
-* [Development Phase: Loading the initial TFRS users](https://github.com/bcgov/tfrs/wiki/Development-Phase:-Loading-the-initial-TFRS-users)
-
 # TFRS links:
 * Dev TFRS application URL  http://dev-lowcarbonfuels.pathfinder.bcgov
 * Dev TFRS Backend Api Specification URL  http://api-bypass-mem-tfrs-dev.pathfinder.gov.bc.ca/api/doc
@@ -52,7 +50,6 @@ The last stage deploys the application on Prod environment.
 * Sonarqube URL  https://sonarqube-mem-tfrs-tools.pathfinder.gov.bc.ca/projects
 * Jenkins URL  https://jenkins-mem-tfrs-tools.pathfinder.gov.bc.ca 
 * ZAP Security scan URL  https://jenkins-mem-tfrs-tools.pathfinder.gov.bc.ca/job/mem-tfrs-tools-zap-pipeline/
-
 
 ## Footnotes
 [1](https://devops.com/continuous-delivery-pipeline/) _https://devops.com/_  _**The Continuous Delivery Pipeline — What it is and Why it’s so Important in Developing Software**_, Andrew Phillips, JULY 29, 2014
