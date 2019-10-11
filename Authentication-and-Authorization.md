@@ -8,27 +8,13 @@ Each of team members have three BCeID users on BCeID Test server. Each user is m
 * test.lowcarbonfuels.gov.bc.ca   142.34.241.29
 * lowcarbonfuels.gov.bc.ca        142.34.241.30
 
-## Reverse Proxy Settings
-* Dev:
-    * ProxyPass  http://dev-lowcarbonfuels.pathfinder.bcgov/
-    * ProxyPassReverse http://dev-lowcarbonfuels.pathfinder.bcgov/
-* Test:
-    * ProxyPass  http://test-lowcarbonfuels.pathfinder.bcgov/
-    * ProxyPassReverse  http://test-lowcarbonfuels.pathfinder.bcgov/
-* Prod:
-    * ProxyPass  http://lowcarbonfuels.pathfinder.bcgov/
-    * ProxyPassReverse  http://lowcarbonfuels.pathfinder.bcgov/
-
 ## Openshift Routes
 * Dev:
-    * main	http://dev-lowcarbonfuels.pathfinder.bcgov 
-    * api	http://dev-lowcarbonfuels.pathfinder.bcgov/api
+    * main	http://dev-lowcarbonfuels.pathfinder.gov.bc.ca
 * Test:
-    * main	http://test-lowcarbonfuels.pathfinder.bcgov 
-    * api	http://test-lowcarbonfuels.pathfinder.bcgov/api
+    * main	http://test-lowcarbonfuels.pathfinder.gov.bc.ca
 * Prod:
-    * main	http://prod-lowcarbonfuels.pathfinder.bcgov 
-    * api	http://prod-lowcarbonfuels.pathfinder.bcgov/api
+    * main	http://lowcarbonfuels.pathfinder.gov.bc.ca
 
 ## Nginx settings
 Only serve /, don't serve /api  
@@ -58,9 +44,6 @@ location / {
     * Smgov-Businessguid “xxxxx";
     * Smgov-Useremail “First.Last@gmail.com";
     * Smgov-UserDisplayName “First Last";
-
-## Application Handling
-
 
 ## Database Models (TBD)
 See here: https://github.com/bcgov/tfrs/tree/master/backend/api/models  
