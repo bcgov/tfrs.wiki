@@ -31,12 +31,6 @@ TFRS is a web application being built to support the [Low Carbon Fuels Program](
 * GitHub Readme: [(README.md)](https://github.com/bcgov/tfrs/blob/master/README.md)
 * Import the [YAML API Specification](https://raw.githubusercontent.com/bcgov/tfrs/master/APISpec/TFRSswagger.yaml) Using the [Online Swagger Editor](http://editor.swagger.io/#) to View and Test the API
 * [OpenShift Console](https://console.pathfinder.gov.bc.ca:8443/console/) (Permission Required, need to be in the BCGOV and BCDevOps github organizations.  You can request access through [slack](https://devopspathfinder.slack.com/messages/C42F5AW6S/details/))
-* Wireframes:
-    * [HTML Mockups directory on Git](https://github.com/bcgov/tfrs-docs/tree/master/docs/mockups)
-    * [Mockups - Balsamiq Wireframes on Cloudcompass](https://cloudcompass.mybalsamiq.com/projects/tfrs/grid)
-    * [Balsamiq Source versions on Sharepoint](https://spc-mem.gov.bc.ca/TFRS/DevOps). Go to: wireframe archive - Balsamiq source.
-    * [V1 PDFs](https://cloudcompass.mybalsamiq.com/projects/tfrs/grid)
-    * [V2 PDFs](https://github.com/bcgov/tfrs/blob/brian-22-Wireframes/mockups/Wireframe/TFRS%20-%20Wireframe%20-%20CreditTransfers%20-%20v2.xlsx.pdf)
 * [Style Guide](https://bcgov.github.io/tfrs-docs/docs/mockups/Master.html)
 * [TFRS-Dev Browsable API](http://dev.lowcarbonfuels.gov.bc.ca/api/doc) allows for users to manual interact with the system through this human friendly html output.
 * Sharepoint site: https://spc-mem.gov.bc.ca/tfrs/SitePages/Home.aspx
