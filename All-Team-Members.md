@@ -15,15 +15,15 @@
 |**Full Stack Developer**| Kevin Hashimoto |
 |**Previous Team Members**| |  
 ||Katie Menke - Scrum Master | 
-||**Scrum Master** | Anton Coetzer|
-||**Scrum Master** | Matthew Hall |
-||**Subject Matter Expert**| Jordan Kummerfield |
-||**UX Researcher** | Brian Finn |
-||**UX Designer** | Raj Persram |
-||**Full Stack Developer**| Richard Tan
-||**Full Stack Developer**| Robert Johnstone
-||**Full Stack Developer** | Julian Subda
-||**Full Stack Developer** | Daine Trinidad 
+||Anton Coetzer - Scrum Master | 
+||Matthew Hall - Scrum Master |  
+||Jordan Kummerfield - Subject Matter Expert|  
+||Brian Finn - UX Researcher |
+||Raj Persram - UX Designer |  
+||Richard Tan - Full Stack Developer | 
+||Robert Johnstone - Full Stack Developer | 
+||Julian Subda - Full Stack Developer | 
+||Daine Trinidad - Full Stack Developer | 
 |**Community Contribution**| |  
 ||Nick Phura - Developer, Test Automation(previous) Quartech|
 ||Ryan McCue - Back End Dev |  
