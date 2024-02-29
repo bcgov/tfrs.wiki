@@ -4,7 +4,7 @@
 
 | **Role** | **Name** |
 | --- | --- |
-|**TFRS-Product-Owner**| [Justin Lepitzki]
+|**TFRS-Product-Owner**| Justin Lepitzki | 
 |**Scrum Master(previous)**| Katie Menke | 
 |**Scrum Master** (previous)| Anton Coetzer|
 |**Scrum Master** (previous) | Matthew Hall |
@@ -24,12 +24,12 @@
 |**Full Stack Developer** (previous)| Julian Subda
 |**Full Stack Developer** (previous)| Daine Trinidad 
 |**Community Contribution**| |  
-||[Nick Phura - Developer, Test Automation](previous) Quartech|
+||Nick Phura - Developer, Test Automation(previous) Quartech|
 ||Ryan McCue - Back End Dev |  
 ||Shea Phillips - DevOps |  
 ||George Walker - DevOps & Back End Dev|  
 ||Stephen Curran - Agile Coach, Wireframes, and Developer|  
-|Derek Marley, DevOps and Test Automation |   
+|| Derek Marley, DevOps and Test Automation |   
 ||Jeffrey McNally-Dawes - Back End Dev |   
 ||Kieran Summerfeldt - Front End Dev |  
 
