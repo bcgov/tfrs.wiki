@@ -4,25 +4,28 @@
 
 | **Role** | **Name** |
 | --- | --- |
-|**TFRS-Product-Owner**| Justin Lepitzki | 
-|**Scrum Master(previous)**| Katie Menke | 
-|**Scrum Master** (previous)| Anton Coetzer|
-|**Scrum Master** (previous) | Matthew Hall |
+|**TFRS Product Owner**| Justin Lepitzki | 
 |**Subject Matter Expert**| Lindsy Grunert |
-|**Subject Matter Expert**(previous)| Jordan Kummerfield |
 |**UX Practitioner**| Al Ring |
 |**UX Practitioner**| Kailee Douglas |
-|**UX Researcher** (previous)| Brian Finn |
-|**UX Designer** (previous)| Raj Persram |
+
 |**DevOps Specialist**|Kuan Fan |
 |**Lead Developer**| Alex Zorkin |
 |**Full Stack Developer**| Prashanth Venkateshappa |
 |**Full Stack Developer**| Hamed  Valiollahi Bayeki |
 |**Full Stack Developer**| Kevin Hashimoto |
-|**Full Stack Developer (previous)**| Richard Tan
-|**Full Stack Developer (previous)**| Robert Johnstone
-|**Full Stack Developer** (previous)| Julian Subda
-|**Full Stack Developer** (previous)| Daine Trinidad 
+
+|**Previous Team Members**| |  
+||**Scrum Master** | Katie Menke | 
+||**Scrum Master** | Anton Coetzer|
+||**Scrum Master** | Matthew Hall |
+||**Subject Matter Expert**| Jordan Kummerfield |
+||**UX Researcher** | Brian Finn |
+||**UX Designer** | Raj Persram |
+||**Full Stack Developer**| Richard Tan
+||**Full Stack Developer**| Robert Johnstone
+||**Full Stack Developer** | Julian Subda
+||**Full Stack Developer** | Daine Trinidad 
 |**Community Contribution**| |  
 ||Nick Phura - Developer, Test Automation(previous) Quartech|
 ||Ryan McCue - Back End Dev |  
