@@ -8,13 +8,11 @@
 |**Subject Matter Expert**| Lindsy Grunert |
 |**UX Practitioner**| Al Ring |
 |**UX Practitioner**| Kailee Douglas |
-
 |**DevOps Specialist**|Kuan Fan |
 |**Lead Developer**| Alex Zorkin |
 |**Full Stack Developer**| Prashanth Venkateshappa |
 |**Full Stack Developer**| Hamed  Valiollahi Bayeki |
 |**Full Stack Developer**| Kevin Hashimoto |
-
 |**Previous Team Members**| |  
 ||**Scrum Master** | Katie Menke | 
 ||**Scrum Master** | Anton Coetzer|
