@@ -14,7 +14,7 @@
 |**Full Stack Developer**| Hamed  Valiollahi Bayeki |
 |**Full Stack Developer**| Kevin Hashimoto |
 |**Previous Team Members**| |  
-||**Scrum Master** | Katie Menke | 
+||Katie Menke - Scrum Master | 
 ||**Scrum Master** | Anton Coetzer|
 ||**Scrum Master** | Matthew Hall |
 ||**Subject Matter Expert**| Jordan Kummerfield |
