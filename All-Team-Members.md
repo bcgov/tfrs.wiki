@@ -5,21 +5,21 @@
 | **Role** | **Name** |
 | --- | --- |
 |**[Product Owner](TFRS-Product-Owner)**| [Justin Lepitzki](https://chat.pathfinder.gov.bc.ca/direct/justin.lepitzki) |
-|**[Scrum Master](TFRS-Scrum-Master)**| Katie Menke | 
+|**[Scrum Master](previous)**| Katie Menke | 
 |**Scrum Master** (previous)| Anton Coetzer|
 |**Scrum Master** (previous) | Matthew Hall |
 |**Subject Matter Experts**| Jordan Kummerfield |
-|**UX Researcher**| [Al Ring](https://chat.pathfinder.gov.bc.ca/direct/al.ring) |
-|**UX Researcher** (previous)| Kailee Douglas |
+|**UX Practitioner**| [Al Ring](https://chat.pathfinder.gov.bc.ca/direct/al.ring) |
+|**UX Practitioner** (previous)| Kailee Douglas |
 |**UX Researcher** (previous)| [Brian Finn](https://chat.pathfinder.gov.bc.ca/direct/brianf) |
 |**[DevOps Specialist](TFRS-DevOps-Specialist)**|[Kuan Fan](https://devopspathfinder.slack.com/messages/@kuan) |
 |**UX Designer** (previous)| Raj Persram |
-|**[Full Stack Developer](tfrs-developer)**| [Richard Tan](https://chat.pathfinder.gov.bc.ca/direct/richard.tan) |
-|**[Full Stack Developer](tfrs-developer)**| [Robert Johnstone](https://chat.pathfinder.gov.bc.ca/direct/robert.johnstone) |
+|**[Full Stack Developer](previous)**| [Richard Tan](https://chat.pathfinder.gov.bc.ca/direct/richard.tan) |
+|**[Full Stack Developer](previous)**| [Robert Johnstone](https://chat.pathfinder.gov.bc.ca/direct/robert.johnstone) |
 |**Full Stack Developer** (previous)| [Julian Subda](https://chat.pathfinder.gov.bc.ca/direct/Julian) |
 |**Full Stack Developer** (previous)| Daine Trinidad | 
 |**Community Contribution**| |  
-||[Nick Phura - Developer, Test Automation](https://chat.pathfinder.gov.bc.ca/direct/nickphura) - Quartech|
+||[Nick Phura - Developer, Test Automation](previous)(https://chat.pathfinder.gov.bc.ca/direct/nickphura) - Quartech|
 ||Ryan McCue - Back End Dev |  
 ||[Shea Phillips - DevOps](https://chat.pathfinder.gov.bc.ca/direct/shea.phillips) |  
 ||[George Walker - DevOps & Back End Dev](https://chat.pathfinder.gov.bc.ca/direct/George.Walker) |  
